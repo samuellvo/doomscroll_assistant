@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated": "2026-11-24",
+ "generated": "2026-11-30",
  "stats": {
   "reels": 39,
   "insights": 100,
   "tools": 60,
-  "ungrouped": 9
+  "ungrouped": 7
  },
  "topics": [
   {
@@ -764,96 +764,14 @@
    "area": "Software Engineering",
    "insightCount": 18,
    "reelCount": 11,
-   "ungroupedCount": 2,
+   "ungroupedCount": 0,
    "groups": [
     {
-     "name": "High Uncertainty Mitigation",
+     "name": "Organic Traffic Strategies",
      "pinned": false,
      "related": [
-      "Credential Security Management",
-      "Organic Traffic Strategies"
-     ],
-     "insights": [
-      {
-       "id": "ca518e760e",
-       "text": "De-risk high-uncertainty initiatives by attacking the hardest unknown first rather than building solvable supporting infrastructure that creates a false sense of progress.",
-       "kind": "principle",
-       "count": 1,
-       "sources": [
-        "DeKAwyEsCVq"
-       ],
-       "created": "2026-10-07",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "9e27481add",
-       "text": "Design cheap, early experiments aimed at invalidating core project assumptions quickly to avoid sunk-cost traps on unviable ideas.",
-       "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "DeKAwyEsCVq"
-       ],
-       "created": "2026-10-07",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "a333b23102",
-       "text": "Stress test optimized solutions against a naive, guaranteed-correct brute-force implementation using randomized inputs to catch subtle edge-case bugs.",
-       "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "Der3XLgjh4R"
-       ],
-       "created": "2026-10-20",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "c80b017f09",
-       "text": "Internship code quality is tracked by the trajectory of code review cycles, progressing from multiple revision rounds initially to landing pull requests with minimal nits and zero revisions by the end.",
-       "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "DfvBNR9IYCd"
-       ],
-       "created": "2026-11-15",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "db8169ab8f",
-       "text": "Exceeding expectations in an internship involves finishing well-scoped starter projects early and proactively proposing enhancements or subsequent project scopes.",
-       "kind": "principle",
-       "count": 1,
-       "sources": [
-        "DfvBNR9IYCd"
-       ],
-       "created": "2026-11-15",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "13f4b39414",
-       "text": "Engineering productivity and impact are assessed through thorough design documentation and architectural trade-off evaluations rather than raw volume of lines of code.",
-       "kind": "principle",
-       "count": 1,
-       "sources": [
-        "DfvBNR9IYCd"
-       ],
-       "created": "2026-11-15",
-       "nuances": [],
-       "conflicts": []
-      }
-     ]
-    },
-    {
-     "name": "Credential Security Management",
-     "pinned": false,
-     "related": [
-      "High Uncertainty Mitigation",
-      "Organic Traffic Strategies"
+      "AI Agent Workflow Design",
+      "Optical Disc Calibration"
      ],
      "insights": [
       {
@@ -880,61 +798,6 @@
        "nuances": [],
        "conflicts": []
       },
-      {
-       "id": "b34a21ed9f",
-       "text": "Equipping coding agents with structured lifecycle workflows—such as spec definition, incremental implementation, and test-driven development—improves the quality and consistency of generated software.",
-       "kind": "principle",
-       "count": 1,
-       "sources": [
-        "DdXLdluKNwi"
-       ],
-       "created": "2026-09-30",
-       "nuances": [
-        {
-         "text": "Structuring AI coding agent skill packs generally follows one of three paradigms: process-based step-by-step roadmaps, environment-enforced code constraints, or product-clarification interrogations.",
-         "count": 1
-        },
-        {
-         "text": "For existing (brownfield) codebases, embedding constraints into automated CI/CD checks and linting rules is often more resilient than relying solely on prompting guidelines.",
-         "count": 1
-        }
-       ],
-       "conflicts": []
-      },
-      {
-       "id": "a8abd9ea2a",
-       "text": "Recording UI action sequences discovered by an AI agent allows subsequent test runs to replay deterministically without incurring recurring model invocation latency or costs until UI changes invalidate the path.",
-       "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "Dd_qig-AS8Y"
-       ],
-       "created": "2026-10-03",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "59fc34b8c3",
-       "text": "Autonomous fix-and-merge pipelines can use risk-based gating, automatically merging minor fixes while routing larger architectural changes to human review.",
-       "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "DeHphfnxfZg"
-       ],
-       "created": "2026-10-12",
-       "nuances": [],
-       "conflicts": []
-      }
-     ]
-    },
-    {
-     "name": "Organic Traffic Strategies",
-     "pinned": false,
-     "related": [
-      "High Uncertainty Mitigation",
-      "Credential Security Management"
-     ],
-     "insights": [
       {
        "id": "e7745e557e",
        "text": "Do not model SEO strategies after large enterprise brands, as high domain authority often masks poor practices like keyword stuffing that eventually suffer ranking drops.",
@@ -970,13 +833,153 @@
        "created": "2026-10-03",
        "nuances": [],
        "conflicts": []
+      },
+      {
+       "id": "ca518e760e",
+       "text": "De-risk high-uncertainty initiatives by attacking the hardest unknown first rather than building solvable supporting infrastructure that creates a false sense of progress.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "DeKAwyEsCVq"
+       ],
+       "created": "2026-10-07",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "9e27481add",
+       "text": "Design cheap, early experiments aimed at invalidating core project assumptions quickly to avoid sunk-cost traps on unviable ideas.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DeKAwyEsCVq"
+       ],
+       "created": "2026-10-07",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "59fc34b8c3",
+       "text": "Autonomous fix-and-merge pipelines can use risk-based gating, automatically merging minor fixes while routing larger architectural changes to human review.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DeHphfnxfZg"
+       ],
+       "created": "2026-10-12",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "a333b23102",
+       "text": "Stress test optimized solutions against a naive, guaranteed-correct brute-force implementation using randomized inputs to catch subtle edge-case bugs.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "Der3XLgjh4R"
+       ],
+       "created": "2026-10-20",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "13f4b39414",
+       "text": "Engineering productivity and impact are assessed through thorough design documentation and architectural trade-off evaluations rather than raw volume of lines of code.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "DfvBNR9IYCd"
+       ],
+       "created": "2026-11-15",
+       "nuances": [],
+       "conflicts": []
       }
      ]
     },
     {
-     "name": null,
+     "name": "AI Agent Workflow Design",
      "pinned": false,
-     "related": [],
+     "related": [
+      "Organic Traffic Strategies",
+      "Internship Performance Metrics"
+     ],
+     "insights": [
+      {
+       "id": "b34a21ed9f",
+       "text": "Equipping coding agents with structured lifecycle workflows—such as spec definition, incremental implementation, and test-driven development—improves the quality and consistency of generated software.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "DdXLdluKNwi"
+       ],
+       "created": "2026-09-30",
+       "nuances": [
+        {
+         "text": "Structuring AI coding agent skill packs generally follows one of three paradigms: process-based step-by-step roadmaps, environment-enforced code constraints, or product-clarification interrogations.",
+         "count": 1
+        },
+        {
+         "text": "For existing (brownfield) codebases, embedding constraints into automated CI/CD checks and linting rules is often more resilient than relying solely on prompting guidelines.",
+         "count": 1
+        }
+       ],
+       "conflicts": []
+      },
+      {
+       "id": "a8abd9ea2a",
+       "text": "Recording UI action sequences discovered by an AI agent allows subsequent test runs to replay deterministically without incurring recurring model invocation latency or costs until UI changes invalidate the path.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "Dd_qig-AS8Y"
+       ],
+       "created": "2026-10-03",
+       "nuances": [],
+       "conflicts": []
+      }
+     ]
+    },
+    {
+     "name": "Internship Performance Metrics",
+     "pinned": false,
+     "related": [
+      "Organic Traffic Strategies",
+      "AI Agent Workflow Design"
+     ],
+     "insights": [
+      {
+       "id": "c80b017f09",
+       "text": "Internship code quality is tracked by the trajectory of code review cycles, progressing from multiple revision rounds initially to landing pull requests with minimal nits and zero revisions by the end.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DfvBNR9IYCd"
+       ],
+       "created": "2026-11-15",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "db8169ab8f",
+       "text": "Exceeding expectations in an internship involves finishing well-scoped starter projects early and proactively proposing enhancements or subsequent project scopes.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "DfvBNR9IYCd"
+       ],
+       "created": "2026-11-15",
+       "nuances": [],
+       "conflicts": []
+      }
+     ]
+    },
+    {
+     "name": "Optical Disc Calibration",
+     "pinned": false,
+     "related": [
+      "Organic Traffic Strategies",
+      "AI Agent Workflow Design"
+     ],
      "insights": [
       {
        "id": "ca9fc40c9c",
