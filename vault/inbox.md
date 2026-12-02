@@ -15,8 +15,9 @@ Approve (add to taxonomy.md) or remap them.
 Grouped by the weekly regroup, or ask Claude to group them now.
 
 - [game-dev/general](topics/game-dev/general.md): 1
+- [system-design/api-design](topics/system-design/api-design.md): 1
 - [system-design/async-processing](topics/system-design/async-processing.md): 1
-- [system-design/databases](topics/system-design/databases.md): 2
+- [system-design/databases](topics/system-design/databases.md): 3
 - [system-design/distributed-systems](topics/system-design/distributed-systems.md): 1
 - [system-design/real-time](topics/system-design/real-time.md): 1
 - [system-design/reliability](topics/system-design/reliability.md): 1

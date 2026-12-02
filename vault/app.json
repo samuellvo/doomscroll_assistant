@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "stats": {
-  "reels": 39,
-  "insights": 100,
+  "reels": 40,
+  "insights": 105,
   "tools": 60,
-  "ungrouped": 7
+  "ungrouped": 9
  },
  "topics": [
   {
@@ -561,8 +561,8 @@
    "path": "frontend/performance",
    "title": "Performance",
    "area": "Frontend",
-   "insightCount": 2,
-   "reelCount": 1,
+   "insightCount": 3,
+   "reelCount": 2,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -579,7 +579,12 @@
         "Dax66INgK3F"
        ],
        "created": "2026-10-06",
-       "nuances": [],
+       "nuances": [
+        {
+         "text": "Slow front-end page performance can be improved by lazy-loading assets, reducing JavaScript bundle sizes, and shrinking image assets.",
+         "count": 1
+        }
+       ],
        "conflicts": []
       },
       {
@@ -1013,9 +1018,9 @@
    "path": "system-design/api-design",
    "title": "API Design",
    "area": "System Design",
-   "insightCount": 2,
-   "reelCount": 1,
-   "ungroupedCount": 0,
+   "insightCount": 3,
+   "reelCount": 2,
+   "ungroupedCount": 1,
    "groups": [
     {
      "name": "Network Transport Security",
@@ -1047,6 +1052,25 @@
        "conflicts": []
       }
      ]
+    },
+    {
+     "name": null,
+     "pinned": false,
+     "related": [],
+     "insights": [
+      {
+       "id": "62472f44fb",
+       "text": "Overly large API response payloads can be managed by compressing data, trimming unnecessary fields, or streaming responses.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DgG3wdrhjiS"
+       ],
+       "created": "2026-12-02",
+       "nuances": [],
+       "conflicts": []
+      }
+     ]
     }
    ]
   },
@@ -1055,7 +1079,7 @@
    "title": "Async Processing",
    "area": "System Design",
    "insightCount": 2,
-   "reelCount": 2,
+   "reelCount": 3,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -1075,7 +1099,7 @@
        "nuances": [
         {
          "text": "Offloading long-running operations to background worker queues allows APIs to return immediate asynchronous responses to clients.",
-         "count": 1
+         "count": 2
         }
        ],
        "conflicts": []
@@ -1177,9 +1201,9 @@
    "path": "system-design/databases",
    "title": "Databases",
    "area": "System Design",
-   "insightCount": 2,
-   "reelCount": 2,
-   "ungroupedCount": 2,
+   "insightCount": 3,
+   "reelCount": 3,
+   "ungroupedCount": 3,
    "groups": [
     {
      "name": null,
@@ -1207,6 +1231,18 @@
         "DekgklLJ94l"
        ],
        "created": "2026-10-17",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "9084790995",
+       "text": "High database query volume should be mitigated by batching requests, joining datasets, or caching results.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DgG3wdrhjiS"
+       ],
+       "created": "2026-12-02",
        "nuances": [],
        "conflicts": []
       }
@@ -1384,8 +1420,8 @@
    "path": "system-design/scalability",
    "title": "Scalability",
    "area": "System Design",
-   "insightCount": 9,
-   "reelCount": 5,
+   "insightCount": 11,
+   "reelCount": 6,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -1405,7 +1441,12 @@
         "DeSfbOYJrMU"
        ],
        "created": "2026-10-10",
-       "nuances": [],
+       "nuances": [
+        {
+         "text": "Geographic latency between clients and servers can be reduced using edge caching, CDNs, or multi-region infrastructure.",
+         "count": 1
+        }
+       ],
        "conflicts": []
       },
       {
@@ -1497,7 +1538,12 @@
         "Ddec1pfRwwc"
        ],
        "created": "2026-09-28",
-       "nuances": [],
+       "nuances": [
+        {
+         "text": "Slow individual database queries can be optimized by adding database indexes, fetching fewer columns, or applying pagination.",
+         "count": 1
+        }
+       ],
        "conflicts": []
       },
       {
@@ -2529,6 +2575,27 @@
   }
  ],
  "reels": [
+  {
+   "id": "DgG3wdrhjiS",
+   "url": "https://www.instagram.com/reel/DgG3wdrhjiS/",
+   "author": "Siddhant Dubey",
+   "title": "6 Causes of Slow Apps and How to Fix Them",
+   "summary": "This video breaks down the six most common causes of application performance bottlenecks along with practical solutions for each. It covers database query optimization, payload reduction, offloading background work, reducing latency, and front-end page load improvements.",
+   "transcript": "On-screen: Slow apps - something I wish I knew. The same six problems.\n01. Too many queries. Fig. 1. A round trip for every item. [batch, join, cache]\n02. One slow query. Fig. 2. The database reads every row. [index, fewer columns, paginate]\n03. Huge responses. Fig. 3. More bytes than the screen needs. [compress, trim fields, stream]\n04. Slow work in a request. Fig. 4. The user waits on work they never see. [scheduled job, queue, background worker]\n05. Users far from the server. Fig. 5. Every request crosses the world. [edge caching, CDN, second region]\n06. A slow page. Fig. 6. The browser downloads too much. [lazy-load, less JavaScript, shrink images]\n\nSpeech: Something I wish I knew when I started building apps is that slow apps are almost always caused by the same six problems. If you're making too many database queries, batch them, join them, or cache the result. If one query is slow, add an index, fetch fewer columns, or paginate. If your responses are huge, compress them, trim the fields, or stream them. If a request is doing slow work, move it to a scheduled job, a queue, or its own background worker. If your users are far from your server, use edge caching, a CDN, or a second region. If the page itself is slow, lazy load it, use less JavaScript, or shrink your images.",
+   "note": "",
+   "saved": "2026-12-02",
+   "kind": "reel",
+   "items": 1,
+   "insights": [
+    "14b3cc376b",
+    "62472f44fb",
+    "9084790995",
+    "541a92bcc9",
+    "e0f25d9347",
+    "181739f7a1"
+   ],
+   "tools": []
+  },
   {
    "id": "DfcTA74D4Bs",
    "url": "https://www.instagram.com/reel/DfcTA74D4Bs/",
