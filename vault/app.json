@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-02",
+ "generated": "2026-12-07",
  "stats": {
   "reels": 40,
   "insights": 105,
@@ -772,65 +772,17 @@
    "ungroupedCount": 0,
    "groups": [
     {
-     "name": "Organic Traffic Strategies",
+     "name": "Internship Performance Metrics",
      "pinned": false,
      "related": [
       "AI Agent Workflow Design",
-      "Optical Disc Calibration"
+      "Organic Search Traffic Strategy"
      ],
      "insights": [
-      {
-       "id": "ca1135720a",
-       "text": "API keys should be passed to AI assistants via secure environment variables rather than pasted directly into chat prompts to avoid security leaks.",
-       "kind": "principle",
-       "count": 1,
-       "sources": [
-        "Dd4_kY-StGS"
-       ],
-       "created": "2026-09-30",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "5cb4776f2d",
-       "text": "Isolating environment variables in a single dot-env file coupled with git-ignore prevents credential leakage when syncing agent workspaces.",
-       "kind": "principle",
-       "count": 1,
-       "sources": [
-        "Db7Vx2Hhf9c"
-       ],
-       "created": "2026-09-30",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "e7745e557e",
-       "text": "Do not model SEO strategies after large enterprise brands, as high domain authority often masks poor practices like keyword stuffing that eventually suffer ranking drops.",
-       "kind": "pitfall",
-       "count": 1,
-       "sources": [
-        "DagE_4PML7C"
-       ],
-       "created": "2026-10-03",
-       "nuances": [],
-       "conflicts": []
-      },
       {
        "id": "25a0fdf1dd",
        "text": "Optimize target keyword placement by prioritizing the page title, URL slug, H1 heading, and the beginning of the first sentence.",
        "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "DagE_4PML7C"
-       ],
-       "created": "2026-10-03",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
-       "id": "51c2238565",
-       "text": "Build domain authority by acquiring backlinks that drive real referral traffic rather than relying solely on keyword volume.",
-       "kind": "principle",
        "count": 1,
        "sources": [
         "DagE_4PML7C"
@@ -864,18 +816,6 @@
        "conflicts": []
       },
       {
-       "id": "59fc34b8c3",
-       "text": "Autonomous fix-and-merge pipelines can use risk-based gating, automatically merging minor fixes while routing larger architectural changes to human review.",
-       "kind": "pattern",
-       "count": 1,
-       "sources": [
-        "DeHphfnxfZg"
-       ],
-       "created": "2026-10-12",
-       "nuances": [],
-       "conflicts": []
-      },
-      {
        "id": "a333b23102",
        "text": "Stress test optimized solutions against a naive, guaranteed-correct brute-force implementation using randomized inputs to catch subtle edge-case bugs.",
        "kind": "pattern",
@@ -884,6 +824,30 @@
         "Der3XLgjh4R"
        ],
        "created": "2026-10-20",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "c80b017f09",
+       "text": "Internship code quality is tracked by the trajectory of code review cycles, progressing from multiple revision rounds initially to landing pull requests with minimal nits and zero revisions by the end.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DfvBNR9IYCd"
+       ],
+       "created": "2026-11-15",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "db8169ab8f",
+       "text": "Exceeding expectations in an internship involves finishing well-scoped starter projects early and proactively proposing enhancements or subsequent project scopes.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "DfvBNR9IYCd"
+       ],
+       "created": "2026-11-15",
        "nuances": [],
        "conflicts": []
       },
@@ -905,10 +869,34 @@
      "name": "AI Agent Workflow Design",
      "pinned": false,
      "related": [
-      "Organic Traffic Strategies",
-      "Internship Performance Metrics"
+      "Internship Performance Metrics",
+      "Optical Disc Calibration"
      ],
      "insights": [
+      {
+       "id": "ca1135720a",
+       "text": "API keys should be passed to AI assistants via secure environment variables rather than pasted directly into chat prompts to avoid security leaks.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "Dd4_kY-StGS"
+       ],
+       "created": "2026-09-30",
+       "nuances": [],
+       "conflicts": []
+      },
+      {
+       "id": "5cb4776f2d",
+       "text": "Isolating environment variables in a single dot-env file coupled with git-ignore prevents credential leakage when syncing agent workspaces.",
+       "kind": "principle",
+       "count": 1,
+       "sources": [
+        "Db7Vx2Hhf9c"
+       ],
+       "created": "2026-09-30",
+       "nuances": [],
+       "conflicts": []
+      },
       {
        "id": "b34a21ed9f",
        "text": "Equipping coding agents with structured lifecycle workflows—such as spec definition, incremental implementation, and test-driven development—improves the quality and consistency of generated software.",
@@ -941,38 +929,50 @@
        "created": "2026-10-03",
        "nuances": [],
        "conflicts": []
+      },
+      {
+       "id": "59fc34b8c3",
+       "text": "Autonomous fix-and-merge pipelines can use risk-based gating, automatically merging minor fixes while routing larger architectural changes to human review.",
+       "kind": "pattern",
+       "count": 1,
+       "sources": [
+        "DeHphfnxfZg"
+       ],
+       "created": "2026-10-12",
+       "nuances": [],
+       "conflicts": []
       }
      ]
     },
     {
-     "name": "Internship Performance Metrics",
+     "name": "Organic Search Traffic Strategy",
      "pinned": false,
      "related": [
-      "Organic Traffic Strategies",
+      "Internship Performance Metrics",
       "AI Agent Workflow Design"
      ],
      "insights": [
       {
-       "id": "c80b017f09",
-       "text": "Internship code quality is tracked by the trajectory of code review cycles, progressing from multiple revision rounds initially to landing pull requests with minimal nits and zero revisions by the end.",
-       "kind": "pattern",
+       "id": "e7745e557e",
+       "text": "Do not model SEO strategies after large enterprise brands, as high domain authority often masks poor practices like keyword stuffing that eventually suffer ranking drops.",
+       "kind": "pitfall",
        "count": 1,
        "sources": [
-        "DfvBNR9IYCd"
+        "DagE_4PML7C"
        ],
-       "created": "2026-11-15",
+       "created": "2026-10-03",
        "nuances": [],
        "conflicts": []
       },
       {
-       "id": "db8169ab8f",
-       "text": "Exceeding expectations in an internship involves finishing well-scoped starter projects early and proactively proposing enhancements or subsequent project scopes.",
+       "id": "51c2238565",
+       "text": "Build domain authority by acquiring backlinks that drive real referral traffic rather than relying solely on keyword volume.",
        "kind": "principle",
        "count": 1,
        "sources": [
-        "DfvBNR9IYCd"
+        "DagE_4PML7C"
        ],
-       "created": "2026-11-15",
+       "created": "2026-10-03",
        "nuances": [],
        "conflicts": []
       }
@@ -982,7 +982,7 @@
      "name": "Optical Disc Calibration",
      "pinned": false,
      "related": [
-      "Organic Traffic Strategies",
+      "Internship Performance Metrics",
       "AI Agent Workflow Design"
      ],
      "insights": [
