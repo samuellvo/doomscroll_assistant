@@ -1,4 +1,7 @@
-"""Download an Instagram post (reel, single image, or carousel) and its metadata with yt-dlp."""
+"""Download a post (short video, single image, or carousel) and its metadata with yt-dlp.
+
+Platform-agnostic: platform-specific IDs, links, and labels live in `platforms/`.
+"""
 
 import urllib.request
 from dataclasses import dataclass
@@ -9,8 +12,8 @@ from yt_dlp import YoutubeDL
 from . import config
 
 # yt-dlp is video-first: image posts and image slides have no formats. With this option it
-# still returns their metadata, and `thumbnail` is the full uncropped image (the other
-# thumbnails include square crops).
+# still returns their metadata. On Instagram, `thumbnail` is the full uncropped image (the
+# other thumbnails include square crops).
 BASE_OPTS = {
     "quiet": True,
     "no_warnings": True,
@@ -27,10 +30,10 @@ class MediaItem:
 
 
 @dataclass
-class Post:
-    id: str
-    url: str
-    kind: str  # "reel" | "image" | "carousel"
+class Media:
+    id: str  # the platform's own ID; platforms/ turns it into a vault ID
+    url: str  # yt-dlp's webpage_url (may still carry query parameters)
+    kind: str  # "reel" (any short video) | "image" | "carousel"
     items: list[MediaItem]
     author: str
     caption: str
@@ -70,7 +73,7 @@ def _fetch_item(ydl: YoutubeDL, entry: dict, dest: Path, index: int) -> MediaIte
     return MediaItem(_download_image(entry["thumbnail"], dest / f"{index:02d}.jpg"), "image")
 
 
-def download(url: str, dest: Path) -> Post:
+def download(url: str, dest: Path) -> Media:
     with YoutubeDL(_opts(dest)) as ydl:
         info = ydl.extract_info(url, download=False)
         entries = list(info.get("entries") or [])
@@ -81,7 +84,7 @@ def download(url: str, dest: Path) -> Post:
     else:
         kind = "reel" if items[0].kind == "video" else "image"
 
-    return Post(
+    return Media(
         id=info["id"],
         url=info.get("webpage_url", url),
         kind=kind,

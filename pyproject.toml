@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "doomscroll"
 version = "0.1.0"
-description = "Turn saved Instagram reels into a deduplicated, Claude-readable knowledge vault."
+description = "Turn saved Instagram and TikTok posts into a deduplicated, Claude-readable knowledge vault."
 requires-python = ">=3.11"
 dependencies = [
     "google-genai>=1.0",

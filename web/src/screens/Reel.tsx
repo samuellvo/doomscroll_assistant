@@ -1,6 +1,6 @@
 import { askAboutReel } from "../ask";
 import { AskClaude, Empty, InsightItem, PageHeader, Section, ToolRow } from "../components";
-import { formatDate, postLabel, postNoun, type Vault } from "../data";
+import { formatDate, type Vault } from "../data";
 
 export function Reel({ vault, id }: { vault: Vault; id: string }) {
   const reel = vault.reelsById.get(id);
@@ -11,7 +11,7 @@ export function Reel({ vault, id }: { vault: Vault; id: string }) {
     <>
       <PageHeader
         title={reel.title}
-        subtitle={`${postLabel(reel)} · ${reel.author} · saved ${formatDate(reel.saved)}`}
+        subtitle={`${reel.label} · ${reel.author} · saved ${formatDate(reel.saved)}`}
         back={{ label: "Back" }}
       />
       {reel.note && (
@@ -20,9 +20,9 @@ export function Reel({ vault, id }: { vault: Vault; id: string }) {
         </p>
       )}
       <a className="button" href={reel.url} target="_blank" rel="noreferrer">
-        Open in Instagram
+        Open in {reel.platformLabel}
       </a>
-      <AskClaude href={askAboutReel(vault, reel)} label={`Ask Claude about this ${postNoun(reel)}`} />
+      <AskClaude href={askAboutReel(vault, reel)} label={`Ask Claude about this ${reel.kind === "carousel" ? "slideshow" : "post"}`} />
       <Section title="Summary">
         <p className="prose">{reel.summary}</p>
       </Section>

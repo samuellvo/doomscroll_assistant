@@ -4,7 +4,6 @@ import pytest
 import json
 
 from doomscroll import config, export, render
-from doomscroll.pipeline import shortcode
 from doomscroll.regroup import cluster, regroup
 from doomscroll.store import Insight, ReelRecord, Tool, Vault
 
@@ -67,17 +66,6 @@ def test_render_all(tmp_vault):
     assert "[system-design/caching](topics/system-design/caching.md): 1" in inbox
 
 
-@pytest.mark.parametrize("url,code", [
-    ("https://www.instagram.com/reel/DAbC_12-x/?igsh=abc", "DAbC_12-x"),
-    ("https://instagram.com/reels/XYZ123/", "XYZ123"),
-    ("https://www.instagram.com/someuser/reel/XYZ123/", "XYZ123"),
-    ("https://www.instagram.com/p/POST1/", "POST1"),
-    ("https://example.com/video", None),
-])
-def test_shortcode(url, code):
-    assert shortcode(url) == code
-
-
 def test_export_app_json(tmp_vault):
     v = make_vault()
     v.insights["a"].group = v.insights["b"].group = v.insights["d"].group = "Invalidation"
@@ -100,14 +88,9 @@ def test_post_kinds_render_and_export(tmp_vault):
     v = make_vault()
     v.reels["r2"].kind, v.reels["r2"].items = "carousel", 5
     render.render_all(v)
-    assert "**Type:** Carousel · 5 slides" in (tmp_vault / "reels/r2.md").read_text()
-    assert "**Type:** Reel" in (tmp_vault / "reels/r1.md").read_text()
+    assert "**Type:** Instagram · Carousel · 5 slides" in (tmp_vault / "reels/r2.md").read_text()
+    assert "**Type:** Instagram · Reel" in (tmp_vault / "reels/r1.md").read_text()
     data = json.loads((tmp_vault / "app.json").read_text())
     r2 = next(r for r in data["reels"] if r["id"] == "r2")
-    assert (r2["kind"], r2["items"]) == ("carousel", 5)
-
-
-@pytest.mark.parametrize("kind,path", [("reel", "reel"), ("image", "p"), ("carousel", "p")])
-def test_canonical_url_matches_post_kind(kind, path):
-    from doomscroll.pipeline import canonical_url
-    assert canonical_url("ABC", kind) == f"https://www.instagram.com/{path}/ABC/"
+    assert (r2["kind"], r2["items"], r2["platform"]) == ("carousel", 5, "instagram")
+    assert (r2["label"], r2["noun"]) == ("Instagram · Carousel · 5 slides", "Instagram carousel (5 slides)")

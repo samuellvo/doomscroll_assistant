@@ -1,7 +1,7 @@
 // "Ask Claude" deep links: open claude.ai (or the Claude app) with a prefilled prompt that
 // carries the relevant vault context. Uses the viewer's own Claude plan; no API key involved.
 
-import { postNoun, type Vault } from "./data";
+import { type Vault } from "./data";
 import type { Insight, LocatedInsight, Reel, Tool, Topic } from "./types";
 
 const REPO = "https://github.com/samuellvo/doomscroll_assistant";
@@ -38,7 +38,7 @@ export function askAboutInsight(vault: Vault, insight: LocatedInsight): string {
   const siblings = (group?.insights ?? []).filter((i) => i.id !== insight.id).map((i) => i.text + count(i));
   const reel = vault.reelsById.get(insight.sources[0]);
   const head = [
-    `I keep a knowledge vault of insights from Instagram reels I save (full vault: ${REPO}/tree/main/vault). Help me go deeper on this one:`,
+    `I keep a knowledge vault of insights from short-form posts I save on Instagram and TikTok (full vault: ${REPO}/tree/main/vault). Help me go deeper on this one:`,
     `"${insight.text}"${count(insight)}`,
     `Topic: ${insight.topic.area} › ${insight.topic.title}${insight.group ? ` › ${insight.group}` : ""}. Kind: ${insight.kind}.`,
     ...(insight.nuances.length ? ["Nuances I've collected:\n" + bullets(insight.nuances.map((n) => n.text), 5)] : []),
@@ -56,7 +56,7 @@ export function askAboutReel(vault: Vault, reel: Reel): string {
   const insights = reel.insights.map((id) => vault.insightsById.get(id)?.text).filter((t): t is string => !!t);
   const tools = reel.tools.map((id) => vault.toolsById.get(id)?.name).filter((t): t is string => !!t);
   const head = [
-    `I saved this Instagram ${reel.kind === "carousel" ? `carousel (${reel.items} slides)` : postNoun(reel)} to my knowledge vault (${REPO}/tree/main/vault): "${reel.title}" by ${reel.author}.`,
+    `I saved this ${reel.noun} to my knowledge vault (${REPO}/tree/main/vault): "${reel.title}" by ${reel.author}.`,
     ...(reel.note ? [`Why I saved it: ${reel.note}`] : []),
     `Summary: ${reel.summary}`,
     ...(insights.length ? ["Insights extracted:\n" + bullets(insights, 8)] : []),
@@ -75,7 +75,7 @@ export function askAboutTool(vault: Vault, tool: Tool): string {
     return reel ? `${m.claim} (from "${reel.title}" by ${reel.author})` : m.claim;
   });
   const head = [
-    `Creators I follow on Instagram recommended ${tool.name}${tool.link ? ` (${tool.link})` : ""}: ${tool.whatItIs}`,
+    `Creators I follow recommended ${tool.name}${tool.link ? ` (${tool.link})` : ""}: ${tool.whatItIs}`,
     "What they claimed:\n" + bullets(claims, 6),
     ...(tool.notes ? [`My notes so far: ${tool.notes}`] : []),
   ];
@@ -90,7 +90,7 @@ export function askAboutTopic(topic: Topic): string {
     g.insights.map((i) => `${g.name ? `[${g.name}] ` : ""}${i.text}${count(i)}`),
   );
   const head = [
-    `Here's everything I've collected on ${topic.area} › ${topic.title} from Instagram reels (vault: ${REPO}/tree/main/vault):`,
+    `Here's everything I've collected on ${topic.area} › ${topic.title} from short-form posts I've saved (vault: ${REPO}/tree/main/vault):`,
   ];
   const tail = [
     "What am I missing? Point out the most important ideas this doesn't cover, anything here that's misleading or oversimplified, and give me a short learning path to fill the gaps.",

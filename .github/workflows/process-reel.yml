@@ -42,7 +42,7 @@ jobs:
 
       - run: pip install -e .
 
-      - name: Load Instagram cookies (optional)
+      - name: Load Instagram cookies (optional; for blocked downloads)
         env:
           IG_COOKIES: ${{ secrets.IG_COOKIES }}
         run: |
@@ -59,8 +59,10 @@ jobs:
           URL=$(jq -r '.client_payload.url // .inputs.url // ""' "$GITHUB_EVENT_PATH")
           NOTE=$(jq -r '.client_payload.note // .inputs.note // ""' "$GITHUB_EVENT_PATH")
           URL="${URL%%\?*}"
-          if ! [[ "$URL" =~ ^https://(www\.)?instagram\.com/[A-Za-z0-9_/.-]+$ ]]; then
-            echo "::error::Not an Instagram URL"
+          # Coarse allowlist only; the platform adapters in src/doomscroll/platforms/ decide
+          # what's actually supported. This also keeps newlines out of $GITHUB_ENV.
+          if ! [[ "$URL" =~ ^https://([a-z]+\.)?(instagram|tiktok)\.com/[A-Za-z0-9_@/.-]+$ ]]; then
+            echo "::error::Not an Instagram or TikTok URL"
             exit 1
           fi
           echo "REEL_URL=$URL" >> "$GITHUB_ENV"

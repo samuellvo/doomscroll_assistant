@@ -1,6 +1,7 @@
 # doomscroll_assistant
 
-Turn the Instagram reels I save while scrolling into a **deduplicated, self-organizing
+Turn the short-form posts I save while scrolling (Instagram reels, image posts, and
+carousels; TikTok videos and photo slideshows) into a **deduplicated, self-organizing
 knowledge base** that an AI assistant (currently, Claude) can read, curate, and learn my preferences from.
 
 Share a reel on iPhone → ~2 minutes later it's filed into [`vault/`](vault/index.md), merged with
@@ -74,7 +75,8 @@ flowchart LR
 
 ```
 src/doomscroll/
-  fetch.py     yt-dlp download + metadata
+  platforms/   per-site adapters: URL routing, IDs, canonical links, labels (Instagram, TikTok)
+  fetch.py     yt-dlp download + metadata (platform-agnostic)
   gemini.py    video analysis, embeddings, pair judge, group naming (structured output)
   dedup.py     similarity bands → merge / nuance / contradict / new
   regroup.py   stable weekly re-clustering (see module docstring)

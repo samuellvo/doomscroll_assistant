@@ -60,8 +60,9 @@ class ReelRecord:
     caption: str
     confidence: float
     note: str = ""
-    kind: str = "reel"  # reel | image | carousel
+    kind: str = "reel"  # reel (any short video) | image | carousel
     items: int = 1  # slides in a carousel
+    platform: str = "instagram"  # see platforms/
     processed: str = field(default_factory=lambda: date.today().isoformat())
 
 
@@ -77,7 +78,7 @@ def _read_jsonl(path: Path, cls):
     if not path.exists():
         return []
     # Split on "\n" only: json.dumps escapes real newlines, but str.splitlines() would also split
-    # inside strings on characters like U+2028 that Instagram captions contain.
+    # inside strings on characters like U+2028 that social media captions contain.
     return [cls(**json.loads(line)) for line in path.read_text(encoding="utf-8").split("\n") if line.strip()]
 
 

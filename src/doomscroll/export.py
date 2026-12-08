@@ -10,10 +10,11 @@ from collections import defaultdict
 from datetime import date
 
 from . import config
-from .render import related_groups, title_case
+from . import platforms
+from .render import post_kind_label, related_groups, title_case
 from .store import Insight, Vault
 
-SCHEMA = 1
+SCHEMA = 2  # 2: platform, platformLabel, label, noun on reels
 
 
 def _insight(vault: Vault, ins: Insight, children: dict[str, list[Insight]]) -> dict:
@@ -112,6 +113,12 @@ def build(vault: Vault) -> dict:
                 "saved": r.processed,
                 "kind": r.kind,
                 "items": r.items,
+                "platform": r.platform,
+                "platformLabel": platforms.by_name(r.platform).label,
+                # Display strings come from the platform adapter so the web app doesn't
+                # duplicate per-platform naming.
+                "label": post_kind_label(r),
+                "noun": platforms.describe(platforms.by_name(r.platform), r.kind, r.items).split(" ", 1)[1],
                 "insights": reel_insights.get(r.id, []),
                 "tools": reel_tools.get(r.id, []),
             }

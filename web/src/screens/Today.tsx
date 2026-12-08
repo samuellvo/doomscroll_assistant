@@ -1,5 +1,5 @@
 import { Empty, InsightItem, PageHeader, Section } from "../components";
-import { formatDate, plural, postLabel, type Vault } from "../data";
+import { formatDate, plural, type Vault } from "../data";
 import { href } from "../router";
 
 export function Today({ vault }: { vault: Vault }) {
@@ -55,7 +55,7 @@ export function Today({ vault }: { vault: Vault }) {
                 <div className="row-main">
                   <span className="row-title">{r.title}</span>
                   <span className="row-sub">
-                    {postLabel(r)} · {r.author} · {formatDate(r.saved)}
+                    {r.label} · {r.author} · {formatDate(r.saved)}
                     {r.note && <> · “{r.note}”</>}
                   </span>
                 </div>

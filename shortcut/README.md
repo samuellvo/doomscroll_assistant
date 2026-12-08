@@ -41,7 +41,8 @@ GitHub returns `204 No Content` on success. Anything else means the token or URL
 
 ## 3. Use it
 
-Instagram → reel → **Share** (paper plane) → **Share to…** → **Save to Vault**.
+Instagram → post → **Share** (paper plane) → **Share to…** → **Save to Vault**.
+TikTok → post → **Share** → **More** → **Save to Vault** (or **Copy link**, then run it).
 Watch progress in the repo's **Actions** tab.
 
 If you don't see Shortcuts in Instagram's share list, use **Copy link** and run the Shortcut

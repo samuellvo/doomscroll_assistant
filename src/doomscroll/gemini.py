@@ -95,7 +95,7 @@ class GroupName(BaseModel):
 
 # ---------- calls ----------
 
-ANALYZE_PROMPT = """You are cataloguing saved Instagram posts for a software engineer's knowledge base.
+ANALYZE_PROMPT = """You are cataloguing saved social media posts for a software engineer's knowledge base.
 
 This post is {kind_description}. Study every item in order (video frames and audio, images,
 and all text shown on slides) and use the caption for context. If the post isn't teaching
@@ -118,13 +118,6 @@ anything, return no insights rather than inventing some.
 """
 
 
-KIND_DESCRIPTIONS = {
-    "reel": "a short video (reel)",
-    "image": "a single image",
-    "carousel": "a carousel of {n} slides, given in order",
-}
-
-
 def _upload(path: Path):
     c = client()
     f = c.files.upload(file=path)
@@ -136,15 +129,17 @@ def _upload(path: Path):
     return f
 
 
-def analyze_post(paths: list[Path], kind: str, caption: str, taxonomy: str, feedback: str) -> ReelAnalysis:
-    """Analyze a reel, image, or carousel. Every item is uploaded and passed in order."""
+def analyze_post(paths: list[Path], description: str, caption: str, taxonomy: str, feedback: str) -> ReelAnalysis:
+    """Analyze a short video, image, or carousel. Every item is uploaded and passed in order.
+
+    `description` says what the post is, e.g. "a TikTok photo slideshow (6 slides)"."""
     c = client()
     uploaded = []
     try:
         for path in paths:
             uploaded.append(_upload(path))
         prompt = ANALYZE_PROMPT.format(
-            kind_description=KIND_DESCRIPTIONS[kind].format(n=len(paths)),
+            kind_description=description,
             taxonomy=taxonomy, feedback=feedback, caption=caption or "(none)",
         )
         return generate(config.ANALYSIS_MODELS, [*uploaded, prompt], ReelAnalysis)

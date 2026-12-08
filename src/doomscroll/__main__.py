@@ -13,7 +13,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="doomscroll")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
-    p = sub.add_parser("process", help="Download, analyze, dedup, and file one reel")
+    p = sub.add_parser("process", help="Download, analyze, dedup, and file one post (Instagram or TikTok)")
     p.add_argument("url")
     p.add_argument("--note", default="", help="Why you saved it")
 
@@ -25,8 +25,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.cmd == "process":
         from .pipeline import process  # imports yt-dlp; keep other commands light
+        from .platforms import UnsupportedURL
 
-        outcomes = process(args.url, args.note)
+        try:
+            outcomes = process(args.url, args.note)
+        except UnsupportedURL as e:
+            print(f"error: {e}. Supported: Instagram, TikTok.", file=sys.stderr)
+            return 2
         if outcomes is None:
             print("Already processed; skipping.")
             return 0

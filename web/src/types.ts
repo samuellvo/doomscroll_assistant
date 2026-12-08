@@ -1,4 +1,4 @@
-// Mirrors src/doomscroll/export.py (schema 1). Keep the two in sync.
+// Mirrors src/doomscroll/export.py (schema 2). Keep the two in sync.
 
 export interface Nuance {
   text: string;
@@ -54,8 +54,12 @@ export interface Reel {
   transcript: string;
   note: string;
   saved: string;
-  kind: "reel" | "image" | "carousel";
+  kind: "reel" | "image" | "carousel"; // "reel" = any short video
   items: number; // slides in a carousel
+  platform: string; // "instagram" | "tiktok"
+  platformLabel: string; // "Instagram"
+  label: string; // "TikTok · Photo slideshow · 6 slides" (from the platform adapter)
+  noun: string; // "TikTok photo slideshow (6 slides)", for prose
   insights: string[];
   tools: string[];
 }

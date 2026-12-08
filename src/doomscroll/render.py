@@ -9,7 +9,7 @@ import shutil
 from collections import defaultdict
 from datetime import date
 
-from . import config
+from . import config, platforms
 from .store import Insight, Vault
 
 GENERATED_DIRS = ["topics", "tools", "reels"]
@@ -38,9 +38,10 @@ def title_case(slug: str) -> str:
 
 
 def post_kind_label(reel) -> str:
-    if reel.kind == "carousel":
-        return f"Carousel · {plural(reel.items, 'slide')}"
-    return {"image": "Image", "reel": "Reel"}.get(reel.kind, reel.kind.title())
+    """e.g. "Instagram · Reel", "TikTok · Photo slideshow · 6 slides"."""
+    platform = platforms.by_name(reel.platform)
+    label = f"{platform.label} · {platform.kind_label(reel.kind)}"
+    return label + (f" · {plural(reel.items, 'slide')}" if reel.kind == "carousel" else "")
 
 
 def _reel_link(vault: Vault, reel_id: str, depth: int) -> str:

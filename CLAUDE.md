@@ -1,7 +1,7 @@
 # Doomscroll vault — instructions for Claude
 
-This repo turns Instagram reels I save into a deduplicated knowledge base. A GitHub Action
-downloads each reel, Gemini extracts insights and tools, and the results land in `vault/`.
+This repo turns short-form posts I save (Instagram and TikTok) into a deduplicated knowledge
+base. A GitHub Action downloads each post, Gemini extracts insights and tools, and the results land in `vault/`.
 Your job is to **read, curate, and apply my feedback**.
 
 ## Reading the vault
@@ -66,5 +66,9 @@ Merging duplicates: union `sources` into the surviving insight, repoint any `par
 
 ## Code
 
-`src/doomscroll/`: `fetch` (yt-dlp) → `gemini` (analysis, embeddings, judge) → `dedup` →
-`store` → `render`; `regroup` re-clusters weekly (see its module docstring). Tests: `pytest`.
+`src/doomscroll/`: `platforms/` (per-site IDs, links, labels) → `fetch` (yt-dlp) → `gemini`
+(analysis, embeddings, judge) → `dedup` → `store` → `render`/`export`; `regroup` re-clusters
+weekly (see its module docstring). Tests: `pytest`.
+
+Posts in `reels.jsonl` carry `platform` (default `instagram`). Instagram IDs are bare shortcodes;
+TikTok IDs are `tt-<numeric id>`. Despite the file name, `kind: "reel"` means any short video.
