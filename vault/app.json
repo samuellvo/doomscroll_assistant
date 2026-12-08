@@ -1,5 +1,5 @@
 {
- "schema": 1,
+ "schema": 2,
  "generated": "2026-12-07",
  "stats": {
   "reels": 40,
@@ -2586,6 +2586,10 @@
    "saved": "2026-12-02",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "14b3cc376b",
     "62472f44fb",
@@ -2607,6 +2611,10 @@
    "saved": "2026-11-24",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "ca9fc40c9c",
     "717b241b02"
@@ -2626,6 +2634,10 @@
    "saved": "2026-11-15",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "c80b017f09",
     "db8169ab8f",
@@ -2644,6 +2656,10 @@
    "saved": "2026-11-04",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "2ddd0511e1",
     "3f61704d0c",
@@ -2666,6 +2682,10 @@
    "saved": "2026-10-26",
    "kind": "carousel",
    "items": 20,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Carousel · 20 slides",
+   "noun": "Instagram carousel (20 slides)",
    "insights": [
     "d0ba52c099",
     "d1f22e9d2e",
@@ -2691,6 +2711,10 @@
    "saved": "2026-10-25",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "76b90ee949",
     "fdd668f324",
@@ -2709,6 +2733,10 @@
    "saved": "2026-10-23",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "9e444f16f7",
     "5bc915ddab",
@@ -2730,6 +2758,10 @@
    "saved": "2026-10-22",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "d42b0c6eed"
    ],
@@ -2748,6 +2780,10 @@
    "saved": "2026-10-20",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "50d03f1f89",
     "95edea1ed9",
@@ -2772,6 +2808,10 @@
    "saved": "2026-10-20",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "d933c1fe67",
     "f2307cc529"
@@ -2793,6 +2833,10 @@
    "saved": "2026-10-19",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "fb0d081932",
     "18dbefe2b3",
@@ -2811,6 +2855,10 @@
    "saved": "2026-10-19",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "680db55f26",
     "9df80f6284",
@@ -2831,6 +2879,10 @@
    "saved": "2026-10-17",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "5cd8733f35",
     "9e444f16f7"
@@ -2852,6 +2904,10 @@
    "saved": "2026-10-17",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [],
    "tools": [
     "claude"
@@ -2868,6 +2924,10 @@
    "saved": "2026-10-17",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "0edaa25666",
     "b970fe51bf",
@@ -2887,6 +2947,10 @@
    "saved": "2026-10-13",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "349d574f2b",
     "5b9e935657",
@@ -2914,6 +2978,10 @@
    "saved": "2026-10-13",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "b49af72637"
    ],
@@ -2932,6 +3000,10 @@
    "saved": "2026-10-12",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "3ddfd940e8",
     "59fc34b8c3",
@@ -2953,6 +3025,10 @@
    "saved": "2026-10-10",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "dd3ea76d73",
     "14b3cc376b"
@@ -2977,6 +3053,10 @@
    "saved": "2026-10-09",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "b528122d4c",
     "b54d1bf14e"
@@ -2996,6 +3076,10 @@
    "saved": "2026-10-09",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "262453c0a5",
     "640d12727d",
@@ -3014,6 +3098,10 @@
    "saved": "2026-10-08",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "99824bcbd5",
     "f6196276e6",
@@ -3034,6 +3122,10 @@
    "saved": "2026-10-07",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "ca518e760e",
     "9e27481add"
@@ -3051,6 +3143,10 @@
    "saved": "2026-10-06",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "862d947b6a",
     "500585c69b",
@@ -3072,6 +3168,10 @@
    "saved": "2026-10-06",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "1b86c215c0",
     "1c131fe47d"
@@ -3089,6 +3189,10 @@
    "saved": "2026-10-05",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "616cc3447b"
    ],
@@ -3108,6 +3212,10 @@
    "saved": "2026-10-05",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "820487ad31",
     "b9baa0b0b2",
@@ -3131,6 +3239,10 @@
    "saved": "2026-10-03",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "a8abd9ea2a"
    ],
@@ -3149,6 +3261,10 @@
    "saved": "2026-10-03",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "00dd2205bc"
    ],
@@ -3167,6 +3283,10 @@
    "saved": "2026-10-03",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "e7745e557e",
     "25a0fdf1dd",
@@ -3185,6 +3305,10 @@
    "saved": "2026-10-02",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "e2e9a06bef",
     "fbd6d9b8e2"
@@ -3204,6 +3328,10 @@
    "saved": "2026-10-02",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [],
    "tools": [
     "apivault"
@@ -3220,6 +3348,10 @@
    "saved": "2026-10-01",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "8c4da7b539",
     "8cfa855872",
@@ -3242,6 +3374,10 @@
    "saved": "2026-10-01",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "fd5790f084",
     "b6a66c949d",
@@ -3264,6 +3400,10 @@
    "saved": "2026-10-01",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "73e187c0ec"
    ],
@@ -3282,6 +3422,10 @@
    "saved": "2026-09-30",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "f51a04c21f",
     "ca1135720a"
@@ -3303,6 +3447,10 @@
    "saved": "2026-09-30",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "91d3c2ceb1",
     "bf63ab512a",
@@ -3325,6 +3473,10 @@
    "saved": "2026-09-30",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "b34a21ed9f",
     "07123f63c1",
@@ -3349,6 +3501,10 @@
    "saved": "2026-09-30",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "f3afe50d6c"
    ],
@@ -3369,6 +3525,10 @@
    "saved": "2026-09-28",
    "kind": "reel",
    "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
    "insights": [
     "83623bc9cc",
     "8187e7c84b",

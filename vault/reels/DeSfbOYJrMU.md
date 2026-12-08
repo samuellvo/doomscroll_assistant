@@ -2,7 +2,7 @@
 
 # AWS System Design Basics
 
-**Source:** https://www.instagram.com/reel/DeSfbOYJrMU/ · **Type:** Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-10
+**Source:** https://www.instagram.com/reel/DeSfbOYJrMU/ · **Type:** Instagram · Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-10
 
 ## Summary
 

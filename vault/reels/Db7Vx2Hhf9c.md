@@ -2,7 +2,7 @@
 
 # Fix These 20 Common AI Agent Mistakes
 
-**Source:** https://www.instagram.com/reel/Db7Vx2Hhf9c/ · **Type:** Reel · **Author:** Cooper Simson | Actionable AI | Agents | AI Content · **Saved:** 2026-09-30
+**Source:** https://www.instagram.com/reel/Db7Vx2Hhf9c/ · **Type:** Instagram · Reel · **Author:** Cooper Simson | Actionable AI | Agents | AI Content · **Saved:** 2026-09-30
 
 **Why I saved it:** AI workflow architecture tips 
 

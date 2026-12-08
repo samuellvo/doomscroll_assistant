@@ -2,7 +2,7 @@
 
 # 5 Practical Strategies for Practicing DSA Problems
 
-**Source:** https://www.instagram.com/reel/Der3XLgjh4R/ · **Type:** Reel · **Author:** level5esper · **Saved:** 2026-10-20
+**Source:** https://www.instagram.com/reel/Der3XLgjh4R/ · **Type:** Instagram · Reel · **Author:** level5esper · **Saved:** 2026-10-20
 
 ## Summary
 

@@ -2,7 +2,7 @@
 
 # CLI-Anything: Turn Any Desktop App into an AI Agent CLI
 
-**Source:** https://www.instagram.com/reel/Dd9NdbFxJLo/ · **Type:** Reel · **Author:** Neeraj Chemburkar · **Saved:** 2026-10-03
+**Source:** https://www.instagram.com/reel/Dd9NdbFxJLo/ · **Type:** Instagram · Reel · **Author:** Neeraj Chemburkar · **Saved:** 2026-10-03
 
 **Why I saved it:** CLI Anything
 

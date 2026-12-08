@@ -2,7 +2,7 @@
 
 # 3 Trending Open-Source AI Repositories
 
-**Source:** https://www.instagram.com/reel/Dd3pfthsmAq/ · **Type:** Reel · **Author:** Johann Sathianathen · **Saved:** 2026-10-01
+**Source:** https://www.instagram.com/reel/Dd3pfthsmAq/ · **Type:** Instagram · Reel · **Author:** Johann Sathianathen · **Saved:** 2026-10-01
 
 ## Summary
 

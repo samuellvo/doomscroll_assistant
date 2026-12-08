@@ -2,7 +2,7 @@
 
 # High-Performance Assembly API on a $12 Server
 
-**Source:** https://www.instagram.com/reel/De0L0-wN7P8/ · **Type:** Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-23
+**Source:** https://www.instagram.com/reel/De0L0-wN7P8/ · **Type:** Instagram · Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-23
 
 ## Summary
 

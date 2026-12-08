@@ -2,7 +2,7 @@
 
 # Visual Learning Prompts in ChatGPT
 
-**Source:** https://www.instagram.com/reel/DeMprilyH37/ · **Type:** Reel · **Author:** Learn AI | Tools & Tips · **Saved:** 2026-10-22
+**Source:** https://www.instagram.com/reel/DeMprilyH37/ · **Type:** Instagram · Reel · **Author:** Learn AI | Tools & Tips · **Saved:** 2026-10-22
 
 ## Summary
 

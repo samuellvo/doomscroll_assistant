@@ -2,7 +2,7 @@
 
 # Disc Image Studio: Drawing Pictures on Optical Discs Using Burned Data
 
-**Source:** https://www.instagram.com/reel/DfcTA74D4Bs/ · **Type:** Reel · **Author:** Git Hype · **Saved:** 2026-11-24
+**Source:** https://www.instagram.com/reel/DfcTA74D4Bs/ · **Type:** Instagram · Reel · **Author:** Git Hype · **Saved:** 2026-11-24
 
 ## Summary
 

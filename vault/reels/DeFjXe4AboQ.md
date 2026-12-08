@@ -2,7 +2,7 @@
 
 # Open Source Legal Templates on GitHub for AI
 
-**Source:** https://www.instagram.com/reel/DeFjXe4AboQ/ · **Type:** Reel · **Author:** Keeran Jagadesan · **Saved:** 2026-10-05
+**Source:** https://www.instagram.com/reel/DeFjXe4AboQ/ · **Type:** Instagram · Reel · **Author:** Keeran Jagadesan · **Saved:** 2026-10-05
 
 **Why I saved it:** Legal
 

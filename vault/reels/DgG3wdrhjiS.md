@@ -2,7 +2,7 @@
 
 # 6 Causes of Slow Apps and How to Fix Them
 
-**Source:** https://www.instagram.com/reel/DgG3wdrhjiS/ · **Type:** Reel · **Author:** Siddhant Dubey · **Saved:** 2026-12-02
+**Source:** https://www.instagram.com/reel/DgG3wdrhjiS/ · **Type:** Instagram · Reel · **Author:** Siddhant Dubey · **Saved:** 2026-12-02
 
 ## Summary
 

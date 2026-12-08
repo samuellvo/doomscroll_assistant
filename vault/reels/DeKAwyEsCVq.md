@@ -2,7 +2,7 @@
 
 # Google X's 'Monkey First' Principle for De-risking Moonshots
 
-**Source:** https://www.instagram.com/reel/DeKAwyEsCVq/ · **Type:** Reel · **Author:** Jay Barrow · **Saved:** 2026-10-07
+**Source:** https://www.instagram.com/reel/DeKAwyEsCVq/ · **Type:** Instagram · Reel · **Author:** Jay Barrow · **Saved:** 2026-10-07
 
 ## Summary
 

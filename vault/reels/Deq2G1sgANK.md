@@ -2,7 +2,7 @@
 
 # Load Balancing Strategies and Handling Slow Servers
 
-**Source:** https://www.instagram.com/reel/Deq2G1sgANK/ · **Type:** Reel · **Author:** Kamran Ahmed · **Saved:** 2026-10-19
+**Source:** https://www.instagram.com/reel/Deq2G1sgANK/ · **Type:** Instagram · Reel · **Author:** Kamran Ahmed · **Saved:** 2026-10-19
 
 ## Summary
 

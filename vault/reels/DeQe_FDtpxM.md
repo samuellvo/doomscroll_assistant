@@ -2,7 +2,7 @@
 
 # Effective Questions to Ask Interviewers in Behavioral Interviews
 
-**Source:** https://www.instagram.com/reel/DeQe_FDtpxM/ · **Type:** Reel · **Author:** Ethan Do · **Saved:** 2026-10-09
+**Source:** https://www.instagram.com/reel/DeQe_FDtpxM/ · **Type:** Instagram · Reel · **Author:** Ethan Do · **Saved:** 2026-10-09
 
 ## Summary
 

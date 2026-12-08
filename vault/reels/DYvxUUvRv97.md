@@ -2,7 +2,7 @@
 
 # AI Engineering From Scratch Open Source Curriculum
 
-**Source:** https://www.instagram.com/reel/DYvxUUvRv97/ · **Type:** Reel · **Author:** Sohum Patel | Certified AI Demon · **Saved:** 2026-10-01
+**Source:** https://www.instagram.com/reel/DYvxUUvRv97/ · **Type:** Instagram · Reel · **Author:** Sohum Patel | Certified AI Demon · **Saved:** 2026-10-01
 
 **Why I saved it:** A
 

@@ -2,7 +2,7 @@
 
 # Creating Animated Roblox UIs in Figma with Framewisp
 
-**Source:** https://www.instagram.com/reel/DdkCWaDpjIc/ · **Type:** Reel · **Author:** phox · **Saved:** 2026-09-30
+**Source:** https://www.instagram.com/reel/DdkCWaDpjIc/ · **Type:** Instagram · Reel · **Author:** phox · **Saved:** 2026-09-30
 
 **Why I saved it:** Roblox UI 
 

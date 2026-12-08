@@ -2,7 +2,7 @@
 
 # Top Three Sources for Free Game Assets
 
-**Source:** https://www.instagram.com/reel/Derd99tTw_j/ · **Type:** Reel · **Author:** Waterfail · **Saved:** 2026-10-20
+**Source:** https://www.instagram.com/reel/Derd99tTw_j/ · **Type:** Instagram · Reel · **Author:** Waterfail · **Saved:** 2026-10-20
 
 ## Summary
 

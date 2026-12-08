@@ -2,7 +2,7 @@
 
 # Building a High-Performance Web Server in Fortran
 
-**Source:** https://www.instagram.com/reel/DekgklLJ94l/ · **Type:** Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-17
+**Source:** https://www.instagram.com/reel/DekgklLJ94l/ · **Type:** Instagram · Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-17
 
 ## Summary
 

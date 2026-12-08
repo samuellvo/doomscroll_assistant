@@ -2,7 +2,7 @@
 
 # 5 Things You Need To Do Before Publishing Your Roblox Game
 
-**Source:** https://www.instagram.com/reel/DddJLuVBjnZ/ · **Type:** Reel · **Author:** shadarchives · **Saved:** 2026-10-01
+**Source:** https://www.instagram.com/reel/DddJLuVBjnZ/ · **Type:** Instagram · Reel · **Author:** shadarchives · **Saved:** 2026-10-01
 
 ## Summary
 

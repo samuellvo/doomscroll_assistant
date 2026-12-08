@@ -2,7 +2,7 @@
 
 # Automating 3D Asset Import in Roblox with Claude and Open Cloud APIs
 
-**Source:** https://www.instagram.com/reel/Dd4_kY-StGS/ · **Type:** Reel · **Author:** cuhfilme · **Saved:** 2026-09-30
+**Source:** https://www.instagram.com/reel/Dd4_kY-StGS/ · **Type:** Instagram · Reel · **Author:** cuhfilme · **Saved:** 2026-09-30
 
 **Why I saved it:** Roblox game dev
 

@@ -2,7 +2,7 @@
 
 # Continuous Local Screen Recording for AI Agents with Screenpipe
 
-**Source:** https://www.instagram.com/reel/DcJehy0zzAE/ · **Type:** Reel · **Author:** Sean Kochel · **Saved:** 2026-10-13
+**Source:** https://www.instagram.com/reel/DcJehy0zzAE/ · **Type:** Instagram · Reel · **Author:** Sean Kochel · **Saved:** 2026-10-13
 
 ## Summary
 

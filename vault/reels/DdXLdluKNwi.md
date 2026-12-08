@@ -2,7 +2,7 @@
 
 # Top 4 Plugins for Claude Code
 
-**Source:** https://www.instagram.com/reel/DdXLdluKNwi/ · **Type:** Reel · **Author:** PeterCodeLab · **Saved:** 2026-09-30
+**Source:** https://www.instagram.com/reel/DdXLdluKNwi/ · **Type:** Instagram · Reel · **Author:** PeterCodeLab · **Saved:** 2026-09-30
 
 **Why I saved it:** AI orchestration info
 

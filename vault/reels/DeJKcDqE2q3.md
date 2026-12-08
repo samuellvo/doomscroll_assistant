@@ -2,7 +2,7 @@
 
 # Using USACO Guide and CSES for DSA and Coding Interview Prep
 
-**Source:** https://www.instagram.com/reel/DeJKcDqE2q3/ · **Type:** Reel · **Author:** level5esper · **Saved:** 2026-10-06
+**Source:** https://www.instagram.com/reel/DeJKcDqE2q3/ · **Type:** Instagram · Reel · **Author:** level5esper · **Saved:** 2026-10-06
 
 **Why I saved it:** DSA
 

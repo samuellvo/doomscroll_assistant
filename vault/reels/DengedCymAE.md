@@ -2,7 +2,7 @@
 
 # How TCP, TLS, and HTTP Work Together
 
-**Source:** https://www.instagram.com/reel/DengedCymAE/ · **Type:** Reel · **Author:** KodeKloud | DevOps Learning Platform · **Saved:** 2026-10-19
+**Source:** https://www.instagram.com/reel/DengedCymAE/ · **Type:** Instagram · Reel · **Author:** KodeKloud | DevOps Learning Platform · **Saved:** 2026-10-19
 
 ## Summary
 

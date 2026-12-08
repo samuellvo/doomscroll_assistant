@@ -2,7 +2,7 @@
 
 # 3 Essential Questions to Ask in Every Job Interview
 
-**Source:** https://www.instagram.com/reel/Dcz3tE5AnPu/ · **Type:** Reel · **Author:** zachtalksalot_ · **Saved:** 2026-10-25
+**Source:** https://www.instagram.com/reel/Dcz3tE5AnPu/ · **Type:** Instagram · Reel · **Author:** zachtalksalot_ · **Saved:** 2026-10-25
 
 ## Summary
 

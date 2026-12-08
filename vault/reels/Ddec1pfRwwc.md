@@ -2,7 +2,7 @@
 
 # System Design Architecture Patterns Cheat Sheet
 
-**Source:** https://www.instagram.com/reel/Ddec1pfRwwc/ · **Type:** Reel · **Author:** Arjay McCandless · **Saved:** 2026-09-28
+**Source:** https://www.instagram.com/reel/Ddec1pfRwwc/ · **Type:** Instagram · Reel · **Author:** Arjay McCandless · **Saved:** 2026-09-28
 
 **Why I saved it:** testing
 

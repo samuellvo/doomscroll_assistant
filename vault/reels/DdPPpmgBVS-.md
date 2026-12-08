@@ -2,7 +2,7 @@
 
 # How to Answer "Tell Me About Yourself" in a Job Interview
 
-**Source:** https://www.instagram.com/reel/DdPPpmgBVS-/ · **Type:** Reel · **Author:** Marnie | Career Coach · **Saved:** 2026-10-17
+**Source:** https://www.instagram.com/reel/DdPPpmgBVS-/ · **Type:** Instagram · Reel · **Author:** Marnie | Career Coach · **Saved:** 2026-10-17
 
 ## Summary
 

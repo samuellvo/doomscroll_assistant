@@ -2,7 +2,7 @@
 
 # How to get a return offer from a FAANG internship
 
-**Source:** https://www.instagram.com/reel/DfvBNR9IYCd/ · **Type:** Reel · **Author:** Ryan Peterman · **Saved:** 2026-11-15
+**Source:** https://www.instagram.com/reel/DfvBNR9IYCd/ · **Type:** Instagram · Reel · **Author:** Ryan Peterman · **Saved:** 2026-11-15
 
 ## Summary
 

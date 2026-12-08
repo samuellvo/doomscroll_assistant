@@ -2,7 +2,7 @@
 
 # Three Philosophies for Structuring AI Coding Agent Skills
 
-**Source:** https://www.instagram.com/reel/DfTRO1qHAQy/ · **Type:** Reel · **Author:** George Wang · **Saved:** 2026-11-04
+**Source:** https://www.instagram.com/reel/DfTRO1qHAQy/ · **Type:** Instagram · Reel · **Author:** George Wang · **Saved:** 2026-11-04
 
 ## Summary
 

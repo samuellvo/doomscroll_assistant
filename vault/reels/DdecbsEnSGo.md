@@ -2,7 +2,7 @@
 
 # How to Relearn DSA from Zero
 
-**Source:** https://www.instagram.com/reel/DdecbsEnSGo/ · **Type:** Reel · **Author:** level5esper · **Saved:** 2026-10-05
+**Source:** https://www.instagram.com/reel/DdecbsEnSGo/ · **Type:** Instagram · Reel · **Author:** level5esper · **Saved:** 2026-10-05
 
 **Why I saved it:** DSA
 

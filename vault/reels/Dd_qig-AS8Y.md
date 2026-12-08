@@ -2,7 +2,7 @@
 
 # AI-Driven End-to-End Testing with e2e
 
-**Source:** https://www.instagram.com/reel/Dd_qig-AS8Y/ · **Type:** Reel · **Author:** Github Signals · **Saved:** 2026-10-03
+**Source:** https://www.instagram.com/reel/Dd_qig-AS8Y/ · **Type:** Instagram · Reel · **Author:** Github Signals · **Saved:** 2026-10-03
 
 ## Summary
 

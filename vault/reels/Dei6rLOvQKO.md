@@ -2,7 +2,7 @@
 
 # 20 More Animation Styles You Can Ask Claude For
 
-**Source:** https://www.instagram.com/reel/Dei6rLOvQKO/ · **Type:** Reel · **Author:** Byron · **Saved:** 2026-10-17
+**Source:** https://www.instagram.com/reel/Dei6rLOvQKO/ · **Type:** Instagram · Reel · **Author:** Byron · **Saved:** 2026-10-17
 
 ## Summary
 

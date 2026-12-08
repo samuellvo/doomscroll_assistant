@@ -2,7 +2,7 @@
 
 # AI-Native Builder Workflow: 4-Step Process for High-Quality Code Generation
 
-**Source:** https://www.instagram.com/reel/DeZqqXvASHs/ · **Type:** Reel · **Author:** George Wang · **Saved:** 2026-10-13
+**Source:** https://www.instagram.com/reel/DeZqqXvASHs/ · **Type:** Instagram · Reel · **Author:** George Wang · **Saved:** 2026-10-13
 
 ## Summary
 

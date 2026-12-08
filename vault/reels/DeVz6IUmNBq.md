@@ -2,7 +2,7 @@
 
 # Build a Semantic Cache to Cut LLM Costs
 
-**Source:** https://www.instagram.com/p/DeVz6IUmNBq/ · **Type:** Carousel · 20 slides · **Author:** Deepak Jose | Data Science & Gen AI · **Saved:** 2026-10-26
+**Source:** https://www.instagram.com/p/DeVz6IUmNBq/ · **Type:** Instagram · Carousel · 20 slides · **Author:** Deepak Jose | Data Science & Gen AI · **Saved:** 2026-10-26
 
 ## Summary
 

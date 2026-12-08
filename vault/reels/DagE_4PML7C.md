@@ -2,7 +2,7 @@
 
 # Why You Shouldn't Copy Big Brand SEO and How to Beat Them
 
-**Source:** https://www.instagram.com/reel/DagE_4PML7C/ · **Type:** Reel · **Author:** Edward Sturm · **Saved:** 2026-10-03
+**Source:** https://www.instagram.com/reel/DagE_4PML7C/ · **Type:** Instagram · Reel · **Author:** Edward Sturm · **Saved:** 2026-10-03
 
 **Why I saved it:** SEO tips
 

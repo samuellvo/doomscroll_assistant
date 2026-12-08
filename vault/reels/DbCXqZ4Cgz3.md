@@ -2,7 +2,7 @@
 
 # Finding Free Public APIs with ApiVault
 
-**Source:** https://www.instagram.com/reel/DbCXqZ4Cgz3/ · **Type:** Reel · **Author:** Nick Amato · **Saved:** 2026-10-02
+**Source:** https://www.instagram.com/reel/DbCXqZ4Cgz3/ · **Type:** Instagram · Reel · **Author:** Nick Amato · **Saved:** 2026-10-02
 
 **Why I saved it:** Free public APIs
 

@@ -2,7 +2,7 @@
 
 # Building an Autonomous 24/7 AI On-Call Engineer
 
-**Source:** https://www.instagram.com/reel/DeHphfnxfZg/ · **Type:** Reel · **Author:** Thomas Kim · **Saved:** 2026-10-12
+**Source:** https://www.instagram.com/reel/DeHphfnxfZg/ · **Type:** Instagram · Reel · **Author:** Thomas Kim · **Saved:** 2026-10-12
 
 ## Summary
 

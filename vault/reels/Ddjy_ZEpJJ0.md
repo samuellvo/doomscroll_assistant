@@ -2,7 +2,7 @@
 
 # Why Simple Modulo Hashing Breaks Distributed Caches and How Consistent Hashing Solves It
 
-**Source:** https://www.instagram.com/reel/Ddjy_ZEpJJ0/ · **Type:** Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-09
+**Source:** https://www.instagram.com/reel/Ddjy_ZEpJJ0/ · **Type:** Instagram · Reel · **Author:** Arjay McCandless · **Saved:** 2026-10-09
 
 ## Summary
 

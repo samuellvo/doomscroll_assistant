@@ -2,7 +2,7 @@
 
 # Optimizing Page Load Performance with Native HTML Lazy Loading
 
-**Source:** https://www.instagram.com/reel/Dax66INgK3F/ · **Type:** Reel · **Author:** Toushif Ahmed · **Saved:** 2026-10-06
+**Source:** https://www.instagram.com/reel/Dax66INgK3F/ · **Type:** Instagram · Reel · **Author:** Toushif Ahmed · **Saved:** 2026-10-06
 
 **Why I saved it:** Web dev img loading tip
 

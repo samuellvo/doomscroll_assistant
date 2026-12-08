@@ -2,7 +2,7 @@
 
 # Why Your Service Takes Exactly 40ms Longer Than It Should
 
-**Source:** https://www.instagram.com/reel/DeNTHkQgb-a/ · **Type:** Reel · **Author:** Fivenines · **Saved:** 2026-10-08
+**Source:** https://www.instagram.com/reel/DeNTHkQgb-a/ · **Type:** Instagram · Reel · **Author:** Fivenines · **Saved:** 2026-10-08
 
 ## Summary
 
