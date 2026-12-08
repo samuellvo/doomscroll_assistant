@@ -24,11 +24,11 @@ export function Tool({ vault, id }: { vault: Vault; id: string }) {
       <Section title="What creators claimed">
         <ul className="list">
           {tool.mentions.map((m) => (
-            <li key={m.reel} className="insight">
+            <li key={m.post} className="insight">
               <p className="insight-text">{m.claim}</p>
               <div className="insight-meta">
-                <a className="source" href={href("reels", m.reel)}>
-                  {vault.reelsById.get(m.reel)?.title ?? m.reel}
+                <a className="source" href={href("posts", m.post)}>
+                  {vault.postsById.get(m.post)?.title ?? m.post}
                 </a>
               </div>
             </li>

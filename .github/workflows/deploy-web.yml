@@ -4,10 +4,10 @@ on:
   push:
     branches: [main]
     paths: ["web/**", "vault/**", ".github/workflows/deploy-web.yml"]
-  # Vault commits made by "Process reel" use GITHUB_TOKEN, which never triggers push workflows,
+  # Vault commits made by "Process post" use GITHUB_TOKEN, which never triggers push workflows,
   # so also deploy whenever that workflow finishes.
   workflow_run:
-    workflows: ["Process reel"]
+    workflows: ["Process post"]
     types: [completed]
   workflow_dispatch:
 

@@ -1,14 +1,16 @@
-name: Process reel
+name: Process post
 
 on:
   # Sent by the iOS Shortcut: POST /repos/{owner}/{repo}/dispatches
   repository_dispatch:
-    types: [new-reel]
+    # new-reel is what the iOS Shortcut sends (kept so it needs no change); new-post is the
+    # current name.
+    types: [new-reel, new-post]
   # Manual runs from the Actions tab
   workflow_dispatch:
     inputs:
       url:
-        description: Reel URL
+        description: Post URL (Instagram or TikTok)
         required: true
       note:
         description: Why you saved it
@@ -53,7 +55,7 @@ jobs:
 
       # The URL is read from the event file rather than ${{ }} (script injection) or job env
       # (public logs would show share tokens). It's validated, then stripped of its query string.
-      - name: Process reel
+      - name: Process post
         if: github.event_name != 'schedule'
         run: |
           URL=$(jq -r '.client_payload.url // .inputs.url // ""' "$GITHUB_EVENT_PATH")
@@ -65,7 +67,7 @@ jobs:
             echo "::error::Not an Instagram or TikTok URL"
             exit 1
           fi
-          echo "REEL_URL=$URL" >> "$GITHUB_ENV"
+          echo "POST_URL=$URL" >> "$GITHUB_ENV"
           python -m doomscroll process "$URL" --note "$NOTE"
 
       - name: Regroup
@@ -81,6 +83,6 @@ jobs:
             echo "No changes."
             exit 0
           fi
-          git commit -m "vault: ${GITHUB_EVENT_NAME} ${REEL_URL:-}"
+          git commit -m "vault: ${GITHUB_EVENT_NAME} ${POST_URL:-}"
           git pull --rebase
           git push

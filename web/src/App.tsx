@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Empty } from "./components";
 import { useVault, type Vault } from "./data";
 import { href, useRoute } from "./router";
-import { Reel } from "./screens/Reel";
+import { Post } from "./screens/Post";
 import { Search } from "./screens/Search";
 import { Today } from "./screens/Today";
 import { Tool } from "./screens/Tool";
@@ -27,8 +27,9 @@ function Screen({ vault }: { vault: Vault }) {
       return rest.length ? <Topic vault={vault} path={rest.join("/")} /> : <Topics vault={vault} />;
     case "tools":
       return rest.length ? <Tool vault={vault} id={rest[0]} /> : <Tools vault={vault} />;
-    case "reels":
-      return <Reel vault={vault} id={rest[0] ?? ""} />;
+    case "posts":
+    case "reels": // pre-rename links
+      return <Post vault={vault} id={rest[0] ?? ""} />;
     case "search":
       return <Search vault={vault} q={query.get("q") ?? ""} />;
     default:
@@ -61,7 +62,7 @@ export function App() {
       </main>
       <nav className="tabs" aria-label="Sections">
         {TABS.map((t) => (
-          <a key={t.id} href={href(...(t.id ? [t.id] : []))} className={section === t.id || (t.id === "" && section === "reels") ? "active" : ""}>
+          <a key={t.id} href={href(...(t.id ? [t.id] : []))} className={section === t.id || (t.id === "" && (section === "posts" || section === "reels")) ? "active" : ""}>
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d={t.icon} />
             </svg>

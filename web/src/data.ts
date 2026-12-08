@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import type { LocatedInsight, Reel, Tool, Topic, VaultData } from "./types";
+import type { LocatedInsight, Post, Tool, Topic, VaultData } from "./types";
 
 const LAST_VISIT_KEY = "doomscroll:lastVisit";
 
@@ -24,7 +24,7 @@ export interface Vault extends VaultData {
   insightsById: Map<string, LocatedInsight>;
   topicsByPath: Map<string, Topic>;
   toolsById: Map<string, Tool>;
-  reelsById: Map<string, Reel>;
+  postsById: Map<string, Post>;
   /** The date of the previous visit, captured before this visit overwrote it. */
   previousVisit: string | null;
 }
@@ -39,7 +39,7 @@ function index(data: VaultData, previousVisit: string | null): Vault {
     insightsById,
     topicsByPath: new Map(data.topics.map((t) => [t.path, t])),
     toolsById: new Map(data.tools.map((t) => [t.id, t])),
-    reelsById: new Map(data.reels.map((r) => [r.id, r])),
+    postsById: new Map(data.posts.map((r) => [r.id, r])),
     previousVisit,
   };
 }

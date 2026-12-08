@@ -42,7 +42,7 @@ def test_high_similarity_merges_without_judge(vault):
     assert len(v.insights) == 1
 
 
-def test_insights_from_the_same_reel_are_never_matched(vault):
+def test_insights_from_the_same_post_are_never_matched(vault):
     v, base = vault
     # "a" came from r1, so a near-identical insight from r1 is a new idea, not a duplicate.
     out = place_insights(v, [Candidate("x", "tradeoff", "system-design/caching"),

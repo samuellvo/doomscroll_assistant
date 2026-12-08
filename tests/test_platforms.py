@@ -7,7 +7,7 @@ from doomscroll.fetch import Media
 from doomscroll.platforms import UnsupportedURL, describe, for_url
 
 
-def media(id, url, kind="reel", items=1):
+def media(id, url, kind="video", items=1):
     return Media(id=id, url=url, kind=kind, items=[SimpleNamespace()] * items, author="a", caption="")
 
 
@@ -47,13 +47,13 @@ def test_post_id_without_network(url, post_id):
     assert for_url(url).post_id(url) == post_id
 
 
-@pytest.mark.parametrize("kind,path", [("reel", "reel"), ("image", "p"), ("carousel", "p")])
+@pytest.mark.parametrize("kind,path", [("video", "reel"), ("image", "p"), ("carousel", "p")])
 def test_instagram_identify_strips_share_tokens(kind, path):
     m = media("ABC", "https://www.instagram.com/p/ABC/?igsh=tok&stkn=tok", kind)
     assert platforms.by_name("instagram").identify(m) == ("ABC", f"https://www.instagram.com/{path}/ABC/")
 
 
-@pytest.mark.parametrize("kind,path", [("reel", "video"), ("carousel", "photo")])
+@pytest.mark.parametrize("kind,path", [("video", "video"), ("carousel", "photo")])
 def test_tiktok_identify_namespaces_id_and_keeps_handle(kind, path):
     m = media("7351234567890123456", "https://www.tiktok.com/@dev.tips/video/7351234567890123456?_r=1", kind)
     assert platforms.by_name("tiktok").identify(m) == (
@@ -66,9 +66,9 @@ def test_existing_instagram_ids_are_unchanged():
 
 
 @pytest.mark.parametrize("name,kind,items,text", [
-    ("instagram", "reel", 1, "an Instagram reel"),
+    ("instagram", "video", 1, "an Instagram reel"),
     ("instagram", "carousel", 5, "an Instagram carousel (5 slides)"),
-    ("tiktok", "reel", 1, "a TikTok video"),
+    ("tiktok", "video", 1, "a TikTok video"),
     ("tiktok", "carousel", 6, "a TikTok photo slideshow (6 slides)"),
 ])
 def test_describe_for_prompts(name, kind, items, text):

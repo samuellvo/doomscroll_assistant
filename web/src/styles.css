@@ -237,7 +237,7 @@ h2 {
   color: var(--accent);
 }
 
-/* Rows (reels, tools) */
+/* Rows (posts, tools) */
 .rows {
   background: var(--surface);
   border: 1px solid var(--border);

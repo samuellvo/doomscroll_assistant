@@ -7,7 +7,7 @@ from ..fetch import Media
 # Full links carry the numeric ID; short share links (vm./vt.tiktok.com, tiktok.com/t/...)
 # don't, so those are identified after yt-dlp follows the redirect.
 POST = re.compile(r"tiktok\.com/@[^/?#]*/(?:video|photo)/(\d+)")
-KIND_LABELS = {"reel": "Video", "image": "Photo", "carousel": "Photo slideshow"}
+KIND_LABELS = {"video": "Video", "image": "Photo", "carousel": "Photo slideshow"}
 
 
 class TikTok:
@@ -29,7 +29,7 @@ class TikTok:
     def identify(self, media: Media) -> tuple[str, str]:
         m = POST.search(media.url)
         handle = m.group(0).split("/")[1] if m else "@"
-        path = "video" if media.kind == "reel" else "photo"
+        path = "video" if media.kind == "video" else "photo"
         return self.vault_id(media.id), f"https://www.tiktok.com/{handle}/{path}/{media.id}"
 
     def kind_label(self, kind: str) -> str:

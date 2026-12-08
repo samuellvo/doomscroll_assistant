@@ -4,7 +4,7 @@ import { categoryLabel, plural, type Vault } from "./data";
 import { href, topicHref } from "./router";
 import type { Insight, LocatedInsight } from "./types";
 
-/** `back.to` omitted means "go back in history" (a reel can be opened from any screen). */
+/** `back.to` omitted means "go back in history" (a post can be opened from any screen). */
 export function PageHeader({ title, subtitle, back }: { title: string; subtitle?: ReactNode; back?: { to?: string; label: string } }) {
   return (
     <header className="page-header">
@@ -40,11 +40,11 @@ export function Chip({ children, tone = "neutral" }: { children: ReactNode; tone
   return <span className={`chip chip-${tone}`}>{children}</span>;
 }
 
-/** "×3" consensus badge: how many reels said the same thing. Hidden for single mentions. */
+/** "×3" consensus badge: how many posts said the same thing. Hidden for single mentions. */
 export function Consensus({ count }: { count: number }) {
   if (count < 2) return null;
   return (
-    <span className="consensus" title={`Said in ${count} reels`}>
+    <span className="consensus" title={`Said in ${count} posts`}>
       ×{count}
     </span>
   );
@@ -62,8 +62,8 @@ export function InsightItem({ insight, vault, showTopic = false }: { insight: In
         <Chip tone="muted">{insight.kind}</Chip>
         {showTopic && located && <a href={topicHref(located.topic.path)}>{located.topic.title}</a>}
         {insight.sources.map((id) => (
-          <a key={id} href={href("reels", id)} className="source">
-            {vault.reelsById.get(id)?.author ?? id}
+          <a key={id} href={href("posts", id)} className="source">
+            {vault.postsById.get(id)?.author ?? id}
           </a>
         ))}
         {forAsk && <AskClaude compact href={askAboutInsight(vault, forAsk)} />}

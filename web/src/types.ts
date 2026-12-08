@@ -1,4 +1,4 @@
-// Mirrors src/doomscroll/export.py (schema 2). Keep the two in sync.
+// Mirrors src/doomscroll/export.py (schema 3). Keep the two in sync.
 
 export interface Nuance {
   text: string;
@@ -28,7 +28,7 @@ export interface Topic {
   title: string;
   area: string;
   insightCount: number;
-  reelCount: number;
+  postCount: number;
   ungroupedCount: number;
   groups: Group[];
 }
@@ -42,10 +42,10 @@ export interface Tool {
   status: string;
   notes: string;
   firstSeen: string;
-  mentions: { reel: string; claim: string }[];
+  mentions: { post: string; claim: string }[];
 }
 
-export interface Reel {
+export interface Post {
   id: string;
   url: string;
   author: string;
@@ -54,7 +54,7 @@ export interface Reel {
   transcript: string;
   note: string;
   saved: string;
-  kind: "reel" | "image" | "carousel"; // "reel" = any short video
+  kind: "video" | "image" | "carousel"; // "video" = a reel, a TikTok, any short video
   items: number; // slides in a carousel
   platform: string; // "instagram" | "tiktok"
   platformLabel: string; // "Instagram"
@@ -67,10 +67,10 @@ export interface Reel {
 export interface VaultData {
   schema: number;
   generated: string;
-  stats: { reels: number; insights: number; tools: number; ungrouped: number };
+  stats: { posts: number; insights: number; tools: number; ungrouped: number };
   topics: Topic[];
   tools: Tool[];
-  reels: Reel[];
+  posts: Post[];
 }
 
 /** An insight plus where it lives, for cross-screen links. */

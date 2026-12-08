@@ -67,7 +67,7 @@ class ExtractedTool(BaseModel):
     why_mentioned: str = Field(description="The claim or pitch the creator made about it.")
 
 
-class ReelAnalysis(BaseModel):
+class PostAnalysis(BaseModel):
     title: str
     summary: str = Field(description="2-3 sentences.")
     transcript: str = Field(description="Verbatim speech plus on-screen and slide text, in order. For carousels, prefix each slide's text with 'Slide N:'.")
@@ -129,7 +129,7 @@ def _upload(path: Path):
     return f
 
 
-def analyze_post(paths: list[Path], description: str, caption: str, taxonomy: str, feedback: str) -> ReelAnalysis:
+def analyze_post(paths: list[Path], description: str, caption: str, taxonomy: str, feedback: str) -> PostAnalysis:
     """Analyze a short video, image, or carousel. Every item is uploaded and passed in order.
 
     `description` says what the post is, e.g. "a TikTok photo slideshow (6 slides)"."""
@@ -142,7 +142,7 @@ def analyze_post(paths: list[Path], description: str, caption: str, taxonomy: st
             kind_description=description,
             taxonomy=taxonomy, feedback=feedback, caption=caption or "(none)",
         )
-        return generate(config.ANALYSIS_MODELS, [*uploaded, prompt], ReelAnalysis)
+        return generate(config.ANALYSIS_MODELS, [*uploaded, prompt], PostAnalysis)
     finally:
         for f in uploaded:
             c.files.delete(name=f.name)
@@ -176,7 +176,7 @@ JUDGE_PROMPT = """For each numbered pair, decide how NEW relates to EXISTING:
 
 
 def judge_pairs(pairs: list[tuple[str, str]]) -> list[Relation]:
-    """Batch all ambiguous pairs from one reel into a single call to save free-tier quota."""
+    """Batch all ambiguous pairs from one post into a single call to save free-tier quota."""
     if not pairs:
         return []
     listing = "\n".join(f"{i}. NEW: {new}\n   EXISTING: {old}" for i, (new, old) in enumerate(pairs))

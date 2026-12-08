@@ -25,7 +25,7 @@ class Platform(Protocol):
         """(vault ID, canonical link) for downloaded media. Links never keep share tokens."""
 
     def kind_label(self, kind: str) -> str:
-        """What a post kind is called on this platform, e.g. "Reel" or "Video"."""
+        """What a post kind (video | image | carousel) is called here, e.g. "Reel" or "Video"."""
 
 
 class UnsupportedURL(ValueError):

@@ -15,7 +15,7 @@ export function Topic({ vault, path }: { vault: Vault; path: string }) {
     <>
       <PageHeader
         title={topic.title}
-        subtitle={`${topic.area} · ${plural(topic.insightCount, "insight")} from ${plural(topic.reelCount, "reel")}`}
+        subtitle={`${topic.area} · ${plural(topic.insightCount, "insight")} from ${plural(topic.postCount, "post")}`}
         back={{ to: href("topics"), label: "Topics" }}
       />
       <AskClaude href={askAboutTopic(topic)} label="What am I missing on this topic?" />

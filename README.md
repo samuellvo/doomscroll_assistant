@@ -4,14 +4,14 @@ Turn the short-form posts I save while scrolling (Instagram reels, image posts, 
 carousels; TikTok videos and photo slideshows) into a **deduplicated, self-organizing
 knowledge base** that an AI assistant (currently, Claude) can read, curate, and learn my preferences from.
 
-Share a reel on iPhone → ~2 minutes later it's filed into [`vault/`](vault/index.md), merged with
+Share a post on iPhone → ~2 minutes later it's filed into [`vault/`](vault/index.md), merged with
 everything similar I've saved before, and browsable in the
 **[web app](https://samvo.dev/doomscroll_assistant/)** (add it to your Home Screen).
 
 ```mermaid
 flowchart LR
     A[iOS Share Sheet<br/>Shortcut] -- repository_dispatch --> B[GitHub Action]
-    B --> C[yt-dlp<br/>download reel]
+    B --> C[yt-dlp<br/>download post]
     C --> D[Gemini<br/>video → insights + tools]
     D --> E[Embeddings<br/>+ dedup]
     E --> F[(JSONL + vectors)]
@@ -24,7 +24,7 @@ flowchart LR
 
 ## How it works
 
-1. **Capture.** An iOS Shortcut in the share sheet POSTs the reel URL (and an optional
+1. **Capture.** An iOS Shortcut in the share sheet POSTs the post's URL (and an optional
    "why I saved this" note) to GitHub's `repository_dispatch` API. No server to host.
 2. **Extract.** A GitHub Action downloads the video with yt-dlp and sends it to Gemini, which
    watches the frames and audio and returns **structured JSON**: atomic, neutrally-worded
@@ -34,7 +34,7 @@ flowchart LR
    | Cosine similarity | Action |
    |---|---|
    | ≥ 0.95 | Duplicate: attach the source, bump its count |
-   | 0.85–0.95 | Ambiguous: an LLM judge decides *same / nuance / contradicts / different* (batched, one call per reel) |
+   | 0.85–0.95 | Ambiguous: an LLM judge decides *same / nuance / contradicts / different* (batched, one call per post) |
    | < 0.85 | New: lands in the topic's **Ungrouped** section |
 
    Repetition becomes signal: an idea five creators agree on shows up as `(×5)` at the top.
@@ -48,7 +48,7 @@ flowchart LR
    hand-edited, so they can always be rebuilt.
 6. **Browse.** A read-only React + TypeScript web app on GitHub Pages loads `app.json`, works
    offline from the Home Screen, and redeploys after every vault change.
-   **Ask Claude** buttons on insights, reels, tools, and topics open Claude with a prefilled,
+   **Ask Claude** buttons on insights, posts, tools, and topics open Claude with a prefilled,
    context-rich prompt (no API key or backend; it runs on the viewer's own Claude plan).
 7. **Learn from feedback.** I correct Claude in plain English ("that's not caching"). Claude
    edits the data, and records a rule in [`feedback.md`](vault/feedback.md) and
@@ -60,9 +60,9 @@ flowchart LR
 - **GitHub as queue, compute, and database.** `repository_dispatch` is the queue, Actions is the
   compute, and the repo is the storage. It costs nothing and needs no credit card, and every change to
   the knowledge base is a reviewable commit. A `concurrency` group serializes writers.
-- **Two models, two jobs.** Gemini (free tier, native video understanding) does per-reel
+- **Two models, two jobs.** Gemini (free tier, native video understanding) does per-post
   extraction. Claude does slower, judgment-heavy curation over the whole vault.
-- **Atomic insights, not per-reel notes.** Deduplicating at the level of a single idea is what makes
+- **Atomic insights, not per-post notes.** Deduplicating at the level of a single idea is what makes
   topic pages readable instead of an append-only log.
 - **No vector database.** A few thousand 768-d vectors fit in one `.npz`; brute-force cosine
   similarity is milliseconds.
@@ -86,8 +86,8 @@ src/doomscroll/
   present.py   display helpers shared by render and export
   pipeline.py  one URL → updated vault
 vault/
-  data/        source of truth (insights, tools, reels, embeddings)
-  topics/ tools/ reels/ queue.md inbox.md index.md   generated
+  data/        source of truth (insights, tools, posts, groups, embeddings)
+  topics/ tools/ posts/ queue.md inbox.md index.md   generated
   app.json                                           generated, read by the web app
   taxonomy.md feedback.md                            human/Claude-edited, read by Gemini
 web/           React + TypeScript + Vite app (read-only, offline-capable)

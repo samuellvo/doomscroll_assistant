@@ -7,21 +7,21 @@ Your job is to **read, curate, and apply my feedback**.
 ## Reading the vault
 
 Start at `vault/index.md`. Then:
-- `vault/topics/**.md` — insights grouped by similarity. `(×N)` means N reels said it; higher N
+- `vault/topics/**.md` — insights grouped by similarity. `(×N)` means N posts said it; higher N
   = more consensus. Nuances are nested under the idea they refine; ⚠️ marks conflicts.
   **Ungrouped** (last section) holds new arrivals; "See also" links related groups.
 - `vault/queue.md` + `vault/tools/*.md` — tools to investigate, by status.
-- `vault/reels/*.md` — per-reel summary and transcript; cite these when answering.
-- `vault/inbox.md` — low-confidence reels, unapproved topic paths, and conflicts to resolve.
+- `vault/posts/*.md` — per-post summary and transcript; cite these when answering.
+- `vault/inbox.md` — low-confidence posts, unapproved topic paths, and conflicts to resolve.
 
 ## Source of truth: edit data, not markdown
 
-Everything under `vault/topics`, `vault/tools`, `vault/reels`, and `queue.md`/`inbox.md`/
+Everything under `vault/topics`, `vault/tools`, `vault/posts`, and `queue.md`/`inbox.md`/
 `index.md`/`app.json` is **generated** and gets overwritten. (`app.json` feeds the web app in
 `web/`, which redeploys to GitHub Pages after each push.) To change anything, edit:
 - `vault/data/insights.jsonl` — one insight per line (`topic`, `group`, `parent`, `sources`, `contradicts`)
 - `vault/data/tools.jsonl` — tools (`status`: new | investigating | tried | adopted | dropped; `notes`)
-- `vault/data/reels.jsonl` — reels
+- `vault/data/posts.jsonl` — posts
 - `vault/data/groups.jsonl` — one line per group (`topic`, `name`, `pinned`)
 - `vault/taxonomy.md` — allowed topic/category paths (Gemini reads this every run)
 - `vault/feedback.md` — rules Gemini follows every run
@@ -58,7 +58,7 @@ Merging duplicates: union `sources` into the surviving insight, repoint any `par
 ## Weekly curation (when asked to "review the vault")
 
 - Work through `inbox.md`: approve or remap new paths, resolve conflicts (or leave both
-  with a note), and double-check low-confidence reels.
+  with a note), and double-check low-confidence posts.
 - Look for near-duplicate insights the embedding thresholds missed.
 - Suggest taxonomy splits for topics with over ~40 insights, and merges for tiny ones.
 - For tools with status `new` and 2+ mentions, research them and write findings into `notes`;
@@ -71,5 +71,6 @@ Merging duplicates: union `sources` into the surviving insight, repoint any `par
 (shared display helpers in `present`); `regroup` re-clusters
 weekly (see its module docstring). Tests: `pytest`.
 
-Posts in `reels.jsonl` carry `platform` (default `instagram`). Instagram IDs are bare shortcodes;
-TikTok IDs are `tt-<numeric id>`. Despite the file name, `kind: "reel"` means any short video.
+Posts in `posts.jsonl` carry `platform` (default `instagram`) and `kind` (`video` | `image` |
+`carousel`). Instagram IDs are bare shortcodes; TikTok IDs are `tt-<numeric id>`. Instagram calls
+its videos "reels", which is only a display label from the platform adapter.

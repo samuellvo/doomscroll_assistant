@@ -31,7 +31,7 @@ Shortcuts app → **+** → name it **Save to Vault**.
        - `Authorization`: `Bearer <your token>`
        - `Accept`: `application/vnd.github+json`
      - Request Body: **JSON**
-       - `event_type` (Text): `new-reel`
+       - `event_type` (Text): `new-reel` (`new-post` also works)
        - `client_payload` (Dictionary):
          - `url` (Text): *URLs* (the output of Get URLs from Input)
          - `note` (Text): *Provided Input*

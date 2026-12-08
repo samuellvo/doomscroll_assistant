@@ -13,7 +13,7 @@ export function Search({ vault, q }: { vault: Vault; q: string }) {
   const has = (...fields: string[]) => fields.some((f) => f.toLowerCase().includes(needle));
   const insights = needle ? [...vault.insightsById.values()].filter((i) => has(i.text, ...i.nuances.map((n) => n.text))) : [];
   const tools = needle ? vault.tools.filter((t) => has(t.name, t.whatItIs, t.category, ...t.mentions.map((m) => m.claim))) : [];
-  const reels = needle ? vault.reels.filter((r) => has(r.title, r.summary, r.author, r.note, r.transcript)) : [];
+  const posts = needle ? vault.posts.filter((r) => has(r.title, r.summary, r.author, r.note, r.transcript)) : [];
 
   return (
     <>
@@ -22,11 +22,11 @@ export function Search({ vault, q }: { vault: Vault; q: string }) {
         ref={input}
         className="search"
         type="search"
-        placeholder="Insights, tools, reels…"
+        placeholder="Insights, tools, posts…"
         defaultValue={q}
         onChange={(e) => navigate(href("search") + "?q=" + encodeURIComponent(e.target.value), true)}
       />
-      {needle && insights.length + tools.length + reels.length === 0 && <Empty>No matches for “{q}”.</Empty>}
+      {needle && insights.length + tools.length + posts.length === 0 && <Empty>No matches for “{q}”.</Empty>}
       {insights.length > 0 && (
         <Section title="Insights" aside={<span className="muted">{insights.length}</span>}>
           <ul className="list">
@@ -45,11 +45,11 @@ export function Search({ vault, q }: { vault: Vault; q: string }) {
           </div>
         </Section>
       )}
-      {reels.length > 0 && (
-        <Section title="Reels" aside={<span className="muted">{reels.length}</span>}>
+      {posts.length > 0 && (
+        <Section title="Posts" aside={<span className="muted">{posts.length}</span>}>
           <div className="rows">
-            {reels.map((r) => (
-              <a key={r.id} className="row" href={href("reels", r.id)}>
+            {posts.map((r) => (
+              <a key={r.id} className="row" href={href("posts", r.id)}>
                 <div className="row-main">
                   <span className="row-title">{r.title}</span>
                   <span className="row-sub">{r.author}</span>

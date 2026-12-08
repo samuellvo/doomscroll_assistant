@@ -33,7 +33,7 @@ class MediaItem:
 class Media:
     id: str  # the platform's own ID; platforms/ turns it into a vault ID
     url: str  # yt-dlp's webpage_url (may still carry query parameters)
-    kind: str  # "reel" (any short video) | "image" | "carousel"
+    kind: str  # "video" (a reel, a TikTok, any short video) | "image" | "carousel"
     items: list[MediaItem]
     author: str
     caption: str
@@ -82,7 +82,7 @@ def download(url: str, dest: Path) -> Media:
     if entries:
         kind = "carousel"
     else:
-        kind = "reel" if items[0].kind == "video" else "image"
+        kind = "video" if items[0].kind == "video" else "image"
 
     return Media(
         id=info["id"],

@@ -7,7 +7,7 @@ ROOT = Path(os.environ.get("DOOMSCROLL_ROOT", Path(__file__).resolve().parents[2
 VAULT = ROOT / "vault"
 DATA = VAULT / "data"
 
-REELS_FILE = DATA / "reels.jsonl"
+POSTS_FILE = DATA / "posts.jsonl"
 INSIGHTS_FILE = DATA / "insights.jsonl"
 TOOLS_FILE = DATA / "tools.jsonl"
 GROUPS_FILE = DATA / "groups.jsonl"
@@ -28,7 +28,7 @@ EMBEDDING_MODEL = os.environ.get("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001
 EMBEDDING_DIM = 768
 
 # Cosine-similarity bands for dedup. gemini-embedding-001 scores distinct-but-related ideas
-# 0.79-0.89, so these sit above that. Recalibrate after ~20 real reels.
+# 0.79-0.89, so these sit above that. Recalibrate after ~20 real posts.
 DUPLICATE_THRESHOLD = float(os.environ.get("DUPLICATE_THRESHOLD", 0.95))
 AMBIGUOUS_THRESHOLD = float(os.environ.get("AMBIGUOUS_THRESHOLD", 0.85))
 # Weekly regroup: minimum average similarity for insights to share a group, and for an

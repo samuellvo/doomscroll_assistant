@@ -5,7 +5,7 @@ import json
 
 from doomscroll import config, export, render
 from doomscroll.regroup import cluster, regroup
-from doomscroll.store import Insight, ReelRecord, Tool, Vault
+from doomscroll.store import Insight, Post, Tool, Vault
 
 
 def unit(*xs):
@@ -29,10 +29,10 @@ def make_vault():
         Insight("d", "Breaks with many writers", "pitfall", "system-design/caching", ["r2"], parent="a"),
     ]
     vecs = {"a": unit(1, 0.05, 0), "b": unit(1, 0, 0.05), "c": unit(0, 1, 0), "d": unit(1, 0.2, 0)}
-    reels = [ReelRecord(r, f"https://instagram.com/reel/{r}", "someone", f"Title {r}", "s", "t", "", 0.9)
+    posts = [Post(r, f"https://instagram.com/reel/{r}", "someone", f"Title {r}", "s", "t", "", 0.9)
              for r in ("r1", "r2", "r3")]
     tools = [Tool("bun", "Bun", "Fast JS runtime", "dev-tools/runtimes-and-languages", "", ["r1"], ["fast"])]
-    return Vault(reels, ins, tools, vecs)
+    return Vault(posts, ins, tools, vecs)
 
 
 @pytest.fixture
@@ -52,7 +52,7 @@ def test_render_all(tmp_vault):
     assert "## Invalidation" in topic
     assert "**Invalidate on write** (×2)" in topic
     assert "  - Nuance: Breaks with many writers" in topic
-    assert "(../../reels/r1.md)" in topic
+    assert "(../../posts/r1.md)" in topic
     # Most-repeated insight is listed first within its group.
     assert topic.index("Invalidate on write") < topic.index("Delete the key on update")
 
@@ -73,24 +73,31 @@ def test_export_app_json(tmp_vault):
     data = json.loads((tmp_vault / "app.json").read_text())
 
     assert data["schema"] == export.SCHEMA
-    assert data["stats"] == {"reels": 3, "insights": 4, "tools": 1, "ungrouped": 1}
+    assert data["stats"] == {"posts": 3, "insights": 4, "tools": 1, "ungrouped": 1}
     (topic,) = data["topics"]
     assert (topic["title"], topic["area"], topic["ungroupedCount"]) == ("Caching", "System Design", 1)
     assert [g["name"] for g in topic["groups"]] == ["Invalidation", None]  # Ungrouped last
     first = topic["groups"][0]["insights"][0]
     assert first["text"] == "Invalidate on write" and first["count"] == 2
     assert first["nuances"] == [{"text": "Breaks with many writers", "count": 1}]
-    r1 = next(r for r in data["reels"] if r["id"] == "r1")
+    r1 = next(r for r in data["posts"] if r["id"] == "r1")
     assert set(r1["insights"]) == {"a", "c"} and r1["tools"] == ["bun"]
 
 
 def test_post_kinds_render_and_export(tmp_vault):
     v = make_vault()
-    v.reels["r2"].kind, v.reels["r2"].items = "carousel", 5
+    v.posts["r2"].kind, v.posts["r2"].items = "carousel", 5
     render.render_all(v)
-    assert "**Type:** Instagram · Carousel · 5 slides" in (tmp_vault / "reels/r2.md").read_text()
-    assert "**Type:** Instagram · Reel" in (tmp_vault / "reels/r1.md").read_text()
+    assert "**Type:** Instagram · Carousel · 5 slides" in (tmp_vault / "posts/r2.md").read_text()
+    assert "**Type:** Instagram · Reel" in (tmp_vault / "posts/r1.md").read_text()
     data = json.loads((tmp_vault / "app.json").read_text())
-    r2 = next(r for r in data["reels"] if r["id"] == "r2")
+    r2 = next(r for r in data["posts"] if r["id"] == "r2")
     assert (r2["kind"], r2["items"], r2["platform"]) == ("carousel", 5, "instagram")
     assert (r2["label"], r2["noun"]) == ("Instagram · Carousel · 5 slides", "Instagram carousel (5 slides)")
+
+
+def test_stale_pre_rename_reels_pages_are_removed(tmp_vault):
+    (tmp_vault / "reels").mkdir()
+    (tmp_vault / "reels" / "old.md").write_text("stale")
+    render.render_all(make_vault())
+    assert not (tmp_vault / "reels").exists() and (tmp_vault / "posts" / "r1.md").exists()

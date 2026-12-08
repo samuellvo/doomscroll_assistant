@@ -39,8 +39,8 @@ def _best_match(vault: Vault, vec: np.ndarray, exclude: set[str]) -> tuple[str |
     return ids[j], float(sims[j])
 
 
-def _add(vault: Vault, c: Candidate, vec: np.ndarray, reel_id: str, exclude: set[str], **kw) -> Insight:
-    ins = Insight(id=new_id(), text=c.text, kind=c.kind, topic=c.topic, sources=[reel_id], **kw)
+def _add(vault: Vault, c: Candidate, vec: np.ndarray, post_id: str, exclude: set[str], **kw) -> Insight:
+    ins = Insight(id=new_id(), text=c.text, kind=c.kind, topic=c.topic, sources=[post_id], **kw)
     vault.insights[ins.id] = ins
     exclude.add(ins.id)
     vault.vectors[ins.id] = vec
@@ -48,44 +48,44 @@ def _add(vault: Vault, c: Candidate, vec: np.ndarray, reel_id: str, exclude: set
 
 
 def place_insights(vault: Vault, candidates: list[Candidate], vectors: np.ndarray,
-                   reel_id: str, judge: Judge) -> list[Outcome]:
+                   post_id: str, judge: Judge) -> list[Outcome]:
     outcomes: list[Outcome] = []
     ambiguous: list[tuple[Candidate, np.ndarray, str, float]] = []
-    # A reel rarely repeats itself, so its own insights are never duplicate candidates.
-    same_reel = {i for i, ins in vault.insights.items() if reel_id in ins.sources}
+    # A post rarely repeats itself, so its own insights are never duplicate candidates.
+    same_post = {i for i, ins in vault.insights.items() if post_id in ins.sources}
 
     for c, vec in zip(candidates, vectors):
-        match, sim = _best_match(vault, vec, same_reel)
+        match, sim = _best_match(vault, vec, same_post)
         if match and sim >= config.DUPLICATE_THRESHOLD:
             existing = vault.insights[match]
-            if reel_id not in existing.sources:
-                existing.sources.append(reel_id)
+            if post_id not in existing.sources:
+                existing.sources.append(post_id)
             outcomes.append(Outcome(c.text, "merged", match, sim))
         elif match and sim >= config.AMBIGUOUS_THRESHOLD:
             ambiguous.append((c, vec, match, sim))
         else:
-            _add(vault, c, vec, reel_id, same_reel)  # Ungrouped until the weekly regroup or Claude
+            _add(vault, c, vec, post_id, same_post)  # Ungrouped until the weekly regroup or Claude
             outcomes.append(Outcome(c.text, "new", None, sim))
 
     relations = judge([(c.text, vault.insights[m].text) for c, _, m, _ in ambiguous])
     for (c, vec, match, sim), rel in zip(ambiguous, relations):
         existing = vault.insights[match]
         if rel == Relation.same:
-            if reel_id not in existing.sources:
-                existing.sources.append(reel_id)
+            if post_id not in existing.sources:
+                existing.sources.append(post_id)
             outcomes.append(Outcome(c.text, "merged", match, sim))
         elif rel == Relation.nuance:
             # Nuances hang off their parent, so they inherit its topic and group.
             parent = vault.insights[existing.parent] if existing.parent else existing
             c.topic = parent.topic
-            _add(vault, c, vec, reel_id, same_reel, parent=parent.id, group=parent.group)
+            _add(vault, c, vec, post_id, same_post, parent=parent.id, group=parent.group)
             outcomes.append(Outcome(c.text, "nuance", parent.id, sim))
         elif rel == Relation.contradicts:
-            ins = _add(vault, c, vec, reel_id, same_reel, contradicts=[match])
+            ins = _add(vault, c, vec, post_id, same_post, contradicts=[match])
             existing.contradicts.append(ins.id)
             outcomes.append(Outcome(c.text, "contradicts", match, sim))
         else:
-            _add(vault, c, vec, reel_id, same_reel)
+            _add(vault, c, vec, post_id, same_post)
             outcomes.append(Outcome(c.text, "new", None, sim))
 
     return outcomes

@@ -2,7 +2,7 @@
 // carries the relevant vault context. Uses the viewer's own Claude plan; no API key involved.
 
 import { type Vault } from "./data";
-import type { Insight, LocatedInsight, Reel, Tool, Topic } from "./types";
+import type { Insight, LocatedInsight, Post, Tool, Topic } from "./types";
 
 const REPO = "https://github.com/samuellvo/doomscroll_assistant";
 // Prefilled prompts travel in the URL, so keep them well under typical URL limits.
@@ -31,12 +31,12 @@ function bullets(items: string[], limit: number): string {
   return shown.join("\n");
 }
 
-const count = (i: Insight) => (i.count > 1 ? ` (said in ${i.count} reels)` : "");
+const count = (i: Insight) => (i.count > 1 ? ` (said in ${i.count} posts)` : "");
 
 export function askAboutInsight(vault: Vault, insight: LocatedInsight): string {
   const group = insight.topic.groups.find((g) => g.name === insight.group);
   const siblings = (group?.insights ?? []).filter((i) => i.id !== insight.id).map((i) => i.text + count(i));
-  const reel = vault.reelsById.get(insight.sources[0]);
+  const post = vault.postsById.get(insight.sources[0]);
   const head = [
     `I keep a knowledge vault of insights from short-form posts I save on Instagram and TikTok (full vault: ${REPO}/tree/main/vault). Help me go deeper on this one:`,
     `"${insight.text}"${count(insight)}`,
@@ -45,34 +45,34 @@ export function askAboutInsight(vault: Vault, insight: LocatedInsight): string {
     ...(insight.conflicts.length ? ["Conflicting claims I've seen:\n" + bullets(insight.conflicts, 3)] : []),
     ...(siblings.length ? ["Related insights in the same group:\n" + bullets(siblings, 6)] : []),
   ];
-  const source = reel ? `Source reel: "${reel.title}" by ${reel.author}. ${reel.summary}` : "";
+  const source = post ? `Source post: "${post.title}" by ${post.author}. ${post.summary}` : "";
   const tail = [
     "Explain why this is true, when it breaks down or is oversimplified, and give a concrete example. Then tell me what to learn next to build on it.",
   ];
   return link(assemble(head, source, tail));
 }
 
-export function askAboutReel(vault: Vault, reel: Reel): string {
-  const insights = reel.insights.map((id) => vault.insightsById.get(id)?.text).filter((t): t is string => !!t);
-  const tools = reel.tools.map((id) => vault.toolsById.get(id)?.name).filter((t): t is string => !!t);
+export function askAboutPost(vault: Vault, post: Post): string {
+  const insights = post.insights.map((id) => vault.insightsById.get(id)?.text).filter((t): t is string => !!t);
+  const tools = post.tools.map((id) => vault.toolsById.get(id)?.name).filter((t): t is string => !!t);
   const head = [
-    `I saved this ${reel.noun} to my knowledge vault (${REPO}/tree/main/vault): "${reel.title}" by ${reel.author}.`,
-    ...(reel.note ? [`Why I saved it: ${reel.note}`] : []),
-    `Summary: ${reel.summary}`,
+    `I saved this ${post.noun} to my knowledge vault (${REPO}/tree/main/vault): "${post.title}" by ${post.author}.`,
+    ...(post.note ? [`Why I saved it: ${post.note}`] : []),
+    `Summary: ${post.summary}`,
     ...(insights.length ? ["Insights extracted:\n" + bullets(insights, 8)] : []),
     ...(tools.length ? [`Tools mentioned: ${tools.join(", ")}`] : []),
   ];
   const tail = [
     "Help me go deeper: what's accurate, what's oversimplified or missing, and how would I actually apply this? Suggest a small hands-on exercise.",
   ];
-  const label = reel.kind === "reel" ? "Transcript" : "Text from the post";
-  return link(assemble(head, reel.transcript ? `${label}:\n${reel.transcript}` : "", tail));
+  const label = post.kind === "video" ? "Transcript" : "Text from the post";
+  return link(assemble(head, post.transcript ? `${label}:\n${post.transcript}` : "", tail));
 }
 
 export function askAboutTool(vault: Vault, tool: Tool): string {
   const claims = tool.mentions.map((m) => {
-    const reel = vault.reelsById.get(m.reel);
-    return reel ? `${m.claim} (from "${reel.title}" by ${reel.author})` : m.claim;
+    const post = vault.postsById.get(m.post);
+    return post ? `${m.claim} (from "${post.title}" by ${post.author})` : m.claim;
   });
   const head = [
     `Creators I follow recommended ${tool.name}${tool.link ? ` (${tool.link})` : ""}: ${tool.whatItIs}`,

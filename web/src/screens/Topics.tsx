@@ -32,7 +32,7 @@ export function Topics({ vault }: { vault: Vault }) {
                     </div>
                     {top && <p className="card-preview">{top.text}</p>}
                     <span className="card-foot">
-                      {plural(t.reelCount, "reel")}
+                      {plural(t.postCount, "post")}
                       {t.ungroupedCount > 0 && ` · ${t.ungroupedCount} ungrouped`}
                     </span>
                   </a>

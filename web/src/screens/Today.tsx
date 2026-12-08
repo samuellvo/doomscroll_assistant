@@ -7,7 +7,7 @@ export function Today({ vault }: { vault: Vault }) {
   const since = vault.previousVisit;
   const fresh = since ? all.filter((i) => i.created > since) : [];
   const consensus = all.filter((i) => i.count > 1).sort((a, b) => b.count - a.count).slice(0, 3);
-  const recent = vault.reels.slice(0, 5);
+  const recent = vault.posts.slice(0, 5);
 
   return (
     <>
@@ -21,7 +21,7 @@ export function Today({ vault }: { vault: Vault }) {
           <strong>{vault.stats.tools}</strong> tools
         </a>
         <span>
-          <strong>{vault.stats.reels}</strong> posts
+          <strong>{vault.stats.posts}</strong> posts
         </span>
       </div>
 
@@ -47,11 +47,11 @@ export function Today({ vault }: { vault: Vault }) {
 
       <Section title="Recently saved">
         {recent.length === 0 ? (
-          <Empty>No reels yet. Share a reel, image, or carousel to the Save to Vault shortcut.</Empty>
+          <Empty>No posts yet. Share a post, image, or carousel to the Save to Vault shortcut.</Empty>
         ) : (
           <div className="rows">
             {recent.map((r) => (
-              <a key={r.id} className="row" href={href("reels", r.id)}>
+              <a key={r.id} className="row" href={href("posts", r.id)}>
                 <div className="row-main">
                   <span className="row-title">{r.title}</span>
                   <span className="row-sub">

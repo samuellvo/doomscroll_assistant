@@ -17,11 +17,11 @@ def title_case(slug: str) -> str:
     return " ".join(ACRONYMS.get(w, w.capitalize()) for w in slug.split("-"))
 
 
-def post_kind_label(reel) -> str:
+def post_kind_label(post) -> str:
     """e.g. "Instagram · Reel", "TikTok · Photo slideshow · 6 slides"."""
-    platform = platforms.by_name(reel.platform)
-    label = f"{platform.label} · {platform.kind_label(reel.kind)}"
-    return label + (f" · {plural(reel.items, 'slide')}" if reel.kind == "carousel" else "")
+    platform = platforms.by_name(post.platform)
+    label = f"{platform.label} · {platform.kind_label(post.kind)}"
+    return label + (f" · {plural(post.items, 'slide')}" if post.kind == "carousel" else "")
 
 
 def related_groups(vault: Vault, groups: dict[str | None, list[Insight]]) -> dict[str, list[str]]:

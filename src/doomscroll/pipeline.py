@@ -5,7 +5,7 @@ from pathlib import Path
 
 from . import config, fetch, gemini, platforms
 from .dedup import Candidate, Outcome, place_insights, place_tools
-from .store import ReelRecord, Vault
+from .store import Post, Vault
 
 
 def _read(path: Path) -> str:
@@ -17,17 +17,17 @@ def process(url: str, note: str = "") -> list[Outcome] | None:
     platform = platforms.for_url(url)
     vault = Vault.load()
     known = platform.post_id(url)
-    if known and known in vault.reels:
+    if known and known in vault.posts:
         return None
 
     with tempfile.TemporaryDirectory() as tmp:
-        reel = fetch.download(url, Path(tmp))
-        post_id, link = platform.identify(reel)
-        if post_id in vault.reels:  # short links are only identifiable after download
+        media = fetch.download(url, Path(tmp))
+        post_id, link = platform.identify(media)
+        if post_id in vault.posts:  # short links are only identifiable after download
             return None
         analysis = gemini.analyze_post(
-            [item.path for item in reel.items],
-            platforms.describe(platform, reel.kind, len(reel.items)), reel.caption,
+            [item.path for item in media.items],
+            platforms.describe(platform, media.kind, len(media.items)), media.caption,
             _read(config.TAXONOMY_FILE), _read(config.FEEDBACK_FILE),
         )
 
@@ -37,10 +37,10 @@ def process(url: str, note: str = "") -> list[Outcome] | None:
 
     place_tools(vault, analysis.tools, post_id)
 
-    vault.reels[post_id] = ReelRecord(
-        id=post_id, url=link, author=reel.author, title=analysis.title,
-        summary=analysis.summary, transcript=analysis.transcript, caption=reel.caption,
-        confidence=analysis.confidence, note=note, kind=reel.kind, items=len(reel.items),
+    vault.posts[post_id] = Post(
+        id=post_id, url=link, author=media.author, title=analysis.title,
+        summary=analysis.summary, transcript=analysis.transcript, caption=media.caption,
+        confidence=analysis.confidence, note=note, kind=media.kind, items=len(media.items),
         platform=platform.name,
     )
     vault.save()

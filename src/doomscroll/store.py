@@ -28,7 +28,7 @@ class Insight:
     text: str
     kind: str
     topic: str
-    sources: list[str]  # reel ids; len() is how many times this idea was seen
+    sources: list[str]  # post ids; len() is how many times this idea was seen
     group: str | None = None  # None = Ungrouped
     parent: str | None = None  # set when this insight is a nuance of another
     contradicts: list[str] = field(default_factory=list)
@@ -50,7 +50,7 @@ class Tool:
 
 
 @dataclass
-class ReelRecord:
+class Post:
     id: str
     url: str
     author: str
@@ -60,9 +60,13 @@ class ReelRecord:
     caption: str
     confidence: float
     note: str = ""
-    kind: str = "reel"  # reel (any short video) | image | carousel
+    kind: str = "video"  # video (any short video) | image | carousel
     items: int = 1  # slides in a carousel
     platform: str = "instagram"  # see platforms/
+
+    def __post_init__(self):
+        if self.kind == "reel":  # pre-rename records
+            self.kind = "video"
     processed: str = field(default_factory=lambda: date.today().isoformat())
 
 
@@ -88,9 +92,9 @@ def _write_jsonl(path: Path, items) -> None:
 
 
 class Vault:
-    def __init__(self, reels: list[ReelRecord], insights: list[Insight], tools: list[Tool],
+    def __init__(self, posts: list[Post], insights: list[Insight], tools: list[Tool],
                  vectors: dict[str, np.ndarray], groups: list[Group] | None = None):
-        self.reels = {r.id: r for r in reels}
+        self.posts = {p.id: p for p in posts}
         self.insights = {i.id: i for i in insights}
         self.tools = {t.id: t for t in tools}
         self.vectors = vectors  # insight id -> unit vector
@@ -103,7 +107,7 @@ class Vault:
             npz = np.load(config.EMBEDDINGS_FILE)
             vectors = dict(zip(npz["ids"].tolist(), npz["vectors"]))
         return cls(
-            _read_jsonl(config.REELS_FILE, ReelRecord),
+            _read_jsonl(config.POSTS_FILE, Post),
             _read_jsonl(config.INSIGHTS_FILE, Insight),
             _read_jsonl(config.TOOLS_FILE, Tool),
             vectors,
@@ -111,7 +115,7 @@ class Vault:
         )
 
     def save(self) -> None:
-        _write_jsonl(config.REELS_FILE, self.reels.values())
+        _write_jsonl(config.POSTS_FILE, self.posts.values())
         _write_jsonl(config.INSIGHTS_FILE, self.insights.values())
         _write_jsonl(config.TOOLS_FILE, sorted(self.tools.values(), key=lambda t: t.id))
         _write_jsonl(config.GROUPS_FILE, sorted(self.groups.values(), key=lambda g: (g.topic, g.name)))
