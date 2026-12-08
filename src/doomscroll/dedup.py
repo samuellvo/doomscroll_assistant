@@ -10,7 +10,7 @@ import numpy as np
 
 from . import config
 from .gemini import Relation
-from .store import Insight, Vault, new_id
+from .store import Insight, Tool, Vault, new_id, slugify
 
 Judge = Callable[[list[tuple[str, str]]], list[Relation]]
 
@@ -88,4 +88,30 @@ def place_insights(vault: Vault, candidates: list[Candidate], vectors: np.ndarra
             _add(vault, c, vec, reel_id, same_reel)
             outcomes.append(Outcome(c.text, "new", None, sim))
 
+    return outcomes
+
+
+def place_tools(vault: Vault, extracted, post_id: str) -> list[Outcome]:
+    """Merge a post's tools into the vault by name slug ("Bun" and "bun" are one tool).
+
+    `extracted` items need name, what_it_is, category, link, and why_mentioned (Gemini's
+    ExtractedTool). A post is counted once per tool; an existing tool's link is filled in
+    if it had none. Returns one Outcome per tool, using the slug as the target.
+    """
+    outcomes: list[Outcome] = []
+    for t in extracted:
+        slug = slugify(t.name)
+        existing = vault.tools.get(slug)
+        if existing is None:
+            vault.tools[slug] = Tool(
+                id=slug, name=t.name, what_it_is=t.what_it_is, category=t.category,
+                link=t.link, sources=[post_id], mentions=[t.why_mentioned],
+            )
+            outcomes.append(Outcome(t.name, "new", slug, 0.0))
+            continue
+        if post_id not in existing.sources:
+            existing.sources.append(post_id)
+            existing.mentions.append(t.why_mentioned)
+        existing.link = existing.link or t.link
+        outcomes.append(Outcome(t.name, "merged", slug, 1.0))
     return outcomes

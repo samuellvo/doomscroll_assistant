@@ -4,8 +4,8 @@ import tempfile
 from pathlib import Path
 
 from . import config, fetch, gemini, platforms
-from .dedup import Candidate, Outcome, place_insights
-from .store import ReelRecord, Tool, Vault, slugify
+from .dedup import Candidate, Outcome, place_insights, place_tools
+from .store import ReelRecord, Vault
 
 
 def _read(path: Path) -> str:
@@ -35,19 +35,7 @@ def process(url: str, note: str = "") -> list[Outcome] | None:
     vectors = gemini.embed([c.text for c in candidates])
     outcomes = place_insights(vault, candidates, vectors, post_id, gemini.judge_pairs)
 
-    for t in analysis.tools:
-        slug = slugify(t.name)
-        if slug in vault.tools:
-            existing = vault.tools[slug]
-            if post_id not in existing.sources:
-                existing.sources.append(post_id)
-                existing.mentions.append(t.why_mentioned)
-            existing.link = existing.link or t.link
-        else:
-            vault.tools[slug] = Tool(
-                id=slug, name=t.name, what_it_is=t.what_it_is, category=t.category,
-                link=t.link, sources=[post_id], mentions=[t.why_mentioned],
-            )
+    place_tools(vault, analysis.tools, post_id)
 
     vault.reels[post_id] = ReelRecord(
         id=post_id, url=link, author=reel.author, title=analysis.title,

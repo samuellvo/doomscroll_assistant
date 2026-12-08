@@ -67,7 +67,8 @@ Merging duplicates: union `sources` into the surviving insight, repoint any `par
 ## Code
 
 `src/doomscroll/`: `platforms/` (per-site IDs, links, labels) → `fetch` (yt-dlp) → `gemini`
-(analysis, embeddings, judge) → `dedup` → `store` → `render`/`export`; `regroup` re-clusters
+(analysis, embeddings, judge) → `dedup` (insights and tools) → `store` → `render`/`export`
+(shared display helpers in `present`); `regroup` re-clusters
 weekly (see its module docstring). Tests: `pytest`.
 
 Posts in `reels.jsonl` carry `platform` (default `instagram`). Instagram IDs are bare shortcodes;

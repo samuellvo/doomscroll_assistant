@@ -78,11 +78,12 @@ src/doomscroll/
   platforms/   per-site adapters: URL routing, IDs, canonical links, labels (Instagram, TikTok)
   fetch.py     yt-dlp download + metadata (platform-agnostic)
   gemini.py    video analysis, embeddings, pair judge, group naming (structured output)
-  dedup.py     similarity bands → merge / nuance / contradict / new
+  dedup.py     similarity bands → merge / nuance / contradict / new; tools merged by name
   regroup.py   stable weekly re-clustering (see module docstring)
   store.py     JSONL + embeddings persistence
   render.py    markdown generation
   export.py    app.json for the web app
+  present.py   display helpers shared by render and export
   pipeline.py  one URL → updated vault
 vault/
   data/        source of truth (insights, tools, reels, embeddings)

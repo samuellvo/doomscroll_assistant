@@ -9,9 +9,8 @@ import json
 from collections import defaultdict
 from datetime import date
 
-from . import config
-from . import platforms
-from .render import post_kind_label, related_groups, title_case
+from . import config, platforms
+from .present import post_kind_label, related_groups, title_case
 from .store import Insight, Vault
 
 SCHEMA = 2  # 2: platform, platformLabel, label, noun on reels

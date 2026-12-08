@@ -9,7 +9,8 @@ import shutil
 from collections import defaultdict
 from datetime import date
 
-from . import config, platforms
+from . import config, export
+from .present import plural, post_kind_label, related_groups, title_case
 from .store import Insight, Vault
 
 GENERATED_DIRS = ["topics", "tools", "reels"]
@@ -24,24 +25,6 @@ def taxonomy_paths() -> set[str]:
     if not config.TAXONOMY_FILE.exists():
         return set()
     return set(re.findall(r"^\s*-\s*`([^`]+)`", config.TAXONOMY_FILE.read_text(), re.MULTILINE))
-
-
-ACRONYMS = {"api": "API", "ai": "AI", "ml": "ML", "sql": "SQL", "cdn": "CDN", "ci": "CI", "cd": "CD"}
-
-
-def plural(n: int, word: str) -> str:
-    return f"{n} {word}" if n == 1 else f"{n} {word}s"
-
-
-def title_case(slug: str) -> str:
-    return " ".join(ACRONYMS.get(w, w.capitalize()) for w in slug.split("-"))
-
-
-def post_kind_label(reel) -> str:
-    """e.g. "Instagram · Reel", "TikTok · Photo slideshow · 6 slides"."""
-    platform = platforms.by_name(reel.platform)
-    label = f"{platform.label} · {platform.kind_label(reel.kind)}"
-    return label + (f" · {plural(reel.items, 'slide')}" if reel.kind == "carousel" else "")
 
 
 def _reel_link(vault: Vault, reel_id: str, depth: int) -> str:
@@ -90,18 +73,6 @@ def render_topic(vault: Vault, topic: str, insights: list[Insight]) -> str:
                     lines.append(f"  - ⚠️ Conflicts with: {vault.insights[cid].text}")
         lines.append("")
     return "\n".join(lines)
-
-
-def related_groups(vault: Vault, groups: dict[str | None, list[Insight]]) -> dict[str, list[str]]:
-    """Up to two "See also" links per group: other groups in the topic with similar centroids."""
-    centroids = {name: vault.centroid([i.id for i in members if i.id in vault.vectors])
-                 for name, members in groups.items()
-                 if name is not None and any(i.id in vault.vectors for i in members)}
-    related = {}
-    for name, c in centroids.items():
-        ranked = sorted(((float(c @ other), n) for n, other in centroids.items() if n != name), reverse=True)
-        related[name] = [n for sim, n in ranked[:2] if sim >= config.RELATED_THRESHOLD]
-    return related
 
 
 def render_tool(vault: Vault, tool) -> str:
@@ -235,7 +206,4 @@ def render_all(vault: Vault) -> None:
     (config.VAULT / "queue.md").write_text(render_queue(vault))
     (config.VAULT / "inbox.md").write_text(render_inbox(vault))
     (config.VAULT / "index.md").write_text(render_index(vault))
-
-    from . import export  # imported here: export reuses helpers from this module
-
     export.write(vault)
