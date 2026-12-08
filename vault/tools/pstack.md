@@ -13,4 +13,4 @@ A developer agent skill suite for architectural evaluation and repository tasks.
 
 ## What creators claimed
 
-- Mentioned as an adversarial review skill to inspect and clean up AI-generated code. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- Mentioned as an adversarial review skill to inspect and clean up AI-generated code. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

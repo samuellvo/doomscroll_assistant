@@ -15,4 +15,4 @@ Google's developer API for interacting with Gemini multimodal language models.
 
 ## What creators claimed
 
-- Used as the target LLM (gemini-3.5-flash-lite) to generate support agent replies on cache misses. ([DeVz6IUmNBq](../reels/DeVz6IUmNBq.md))
+- Used as the target LLM (gemini-3.5-flash-lite) to generate support agent replies on cache misses. ([DeVz6IUmNBq](../posts/DeVz6IUmNBq.md))

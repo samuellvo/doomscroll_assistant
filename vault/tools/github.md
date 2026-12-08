@@ -15,5 +15,5 @@ A developer platform for version control and code hosting.
 
 ## What creators claimed
 
-- Recommended for providing version control over the agent's file system. ([Db7Vx2Hhf9c](../reels/Db7Vx2Hhf9c.md))
-- Used to host the open-source legal templates repository under a CC0 license. ([DeFjXe4AboQ](../reels/DeFjXe4AboQ.md))
+- Recommended for providing version control over the agent's file system. ([Db7Vx2Hhf9c](../posts/Db7Vx2Hhf9c.md))
+- Used to host the open-source legal templates repository under a CC0 license. ([DeFjXe4AboQ](../posts/DeFjXe4AboQ.md))

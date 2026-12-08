@@ -13,4 +13,4 @@ An agent skill by Kun Chen that applies adversarial checks to pull requests and 
 
 ## What creators claimed
 
-- Referenced as a tool to conduct adversarial code review and maintain high code quality. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- Referenced as a tool to conduct adversarial code review and maintain high code quality. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

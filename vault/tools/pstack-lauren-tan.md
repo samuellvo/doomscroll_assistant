@@ -13,4 +13,4 @@ A plugin and skill configuration repository focused on top-down codebase-level c
 
 ## What creators claimed
 
-- Praised for hardening existing brownfield codebases using CI/CD rules and linters rather than bottom-up prompting. ([DfTRO1qHAQy](../reels/DfTRO1qHAQy.md))
+- Praised for hardening existing brownfield codebases using CI/CD rules and linters rather than bottom-up prompting. ([DfTRO1qHAQy](../posts/DfTRO1qHAQy.md))

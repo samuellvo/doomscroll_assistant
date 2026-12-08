@@ -13,4 +13,4 @@ A prompting skill created by Matt Pocock that conducts an interview to refine pl
 
 ## What creators claimed
 
-- Recommended for nailing down architectural requirements and generating structured PRDs prior to code generation. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- Recommended for nailing down architectural requirements and generating structured PRDs prior to code generation. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

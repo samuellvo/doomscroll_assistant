@@ -15,4 +15,4 @@ An open-source harness that automatically generates command-line interfaces for 
 
 ## What creators claimed
 
-- Highlighted as a tool that converts desktop applications like Blender, OBS, and Obsidian into CLIs so Claude can control them directly. ([Dd9NdbFxJLo](../reels/Dd9NdbFxJLo.md))
+- Highlighted as a tool that converts desktop applications like Blender, OBS, and Obsidian into CLIs so Claude can control them directly. ([Dd9NdbFxJLo](../posts/Dd9NdbFxJLo.md))

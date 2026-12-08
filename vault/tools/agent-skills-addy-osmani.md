@@ -15,4 +15,4 @@ A structured repository of engineering skills and indexed workflows for AI codin
 
 ## What creators claimed
 
-- Highlighted as a prime example of a linear, zero-to-one master index approach to guiding agent engineering tasks. ([DfTRO1qHAQy](../reels/DfTRO1qHAQy.md))
+- Highlighted as a prime example of a linear, zero-to-one master index approach to guiding agent engineering tasks. ([DfTRO1qHAQy](../posts/DfTRO1qHAQy.md))

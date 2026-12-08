@@ -15,4 +15,4 @@ An online game platform and game creation system that allows users to program ga
 
 ## What creators claimed
 
-- The video provides five pre-launch guidelines specifically for developers publishing games on the Roblox platform. ([DddJLuVBjnZ](../reels/DddJLuVBjnZ.md))
+- The video provides five pre-launch guidelines specifically for developers publishing games on the Roblox platform. ([DddJLuVBjnZ](../posts/DddJLuVBjnZ.md))

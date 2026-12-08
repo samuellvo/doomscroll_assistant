@@ -15,4 +15,4 @@ A global content delivery network (CDN) service.
 
 ## What creators claimed
 
-- Used to cache and serve media files globally from edge locations. ([DeSfbOYJrMU](../reels/DeSfbOYJrMU.md))
+- Used to cache and serve media files globally from edge locations. ([DeSfbOYJrMU](../posts/DeSfbOYJrMU.md))

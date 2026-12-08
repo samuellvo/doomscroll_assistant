@@ -15,4 +15,4 @@ A curated directory cataloging free public APIs categorized by domain.
 
 ## What creators claimed
 
-- Presented as a completely free resource to discover public APIs across numerous categories for coding projects. ([DbCXqZ4Cgz3](../reels/DbCXqZ4Cgz3.md))
+- Presented as a completely free resource to discover public APIs across numerous categories for coding projects. ([DbCXqZ4Cgz3](../posts/DbCXqZ4Cgz3.md))

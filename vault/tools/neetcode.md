@@ -13,4 +13,4 @@ An interview preparation platform with problem roadmaps and video explanations.
 
 ## What creators claimed
 
-- Critiqued as a topic list that fails to build deep recognition skills needed for unseen interview questions. ([DdecbsEnSGo](../reels/DdecbsEnSGo.md))
+- Critiqued as a topic list that fails to build deep recognition skills needed for unseen interview questions. ([DdecbsEnSGo](../posts/DdecbsEnSGo.md))

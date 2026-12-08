@@ -15,4 +15,4 @@ A connected workspace for note-taking, project management, and task tracking.
 
 ## What creators claimed
 
-- Used to track open tasks for each project across agent sessions. ([Db7Vx2Hhf9c](../reels/Db7Vx2Hhf9c.md))
+- Used to track open tasks for each project across agent sessions. ([Db7Vx2Hhf9c](../posts/Db7Vx2Hhf9c.md))

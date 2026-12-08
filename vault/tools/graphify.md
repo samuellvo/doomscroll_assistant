@@ -13,4 +13,4 @@ A code analysis tool that builds a queryable knowledge graph out of an existing 
 
 ## What creators claimed
 
-- Prevents AI agents from burning tokens repeatedly rereading repository files. ([DdXLdluKNwi](../reels/DdXLdluKNwi.md))
+- Prevents AI agents from burning tokens repeatedly rereading repository files. ([DdXLdluKNwi](../posts/DdXLdluKNwi.md))

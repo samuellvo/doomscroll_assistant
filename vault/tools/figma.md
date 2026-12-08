@@ -15,4 +15,4 @@ A collaborative web-based interface design tool.
 
 ## What creators claimed
 
-- Used to design the game UI and tag layer names with animation triggers before exporting. ([DdkCWaDpjIc](../reels/DdkCWaDpjIc.md))
+- Used to design the game UI and tag layer names with animation triggers before exporting. ([DdkCWaDpjIc](../posts/DdkCWaDpjIc.md))

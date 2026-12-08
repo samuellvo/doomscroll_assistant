@@ -13,4 +13,4 @@ A collection of 24 modular software engineering workflow prompts and processes f
 
 ## What creators claimed
 
-- Created by former Google AI engineering director Addy Osmani to enforce structured planning, testing, and coding standards. ([DdXLdluKNwi](../reels/DdXLdluKNwi.md))
+- Created by former Google AI engineering director Addy Osmani to enforce structured planning, testing, and coding standards. ([DdXLdluKNwi](../posts/DdXLdluKNwi.md))

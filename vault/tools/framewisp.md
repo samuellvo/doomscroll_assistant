@@ -15,4 +15,4 @@ A plugin for converting Figma UI layouts into Roblox Studio UI components and sc
 
 ## What creators claimed
 
-- Converts Figma layer tags directly into animated Roblox UI components without manual Luau scripting. ([DdkCWaDpjIc](../reels/DdkCWaDpjIc.md))
+- Converts Figma layer tags directly into animated Roblox UI components without manual Luau scripting. ([DdkCWaDpjIc](../posts/DdkCWaDpjIc.md))

@@ -15,4 +15,4 @@ A game development asset repository offering thousands of public domain 2D, 3D, 
 
 ## What creators claimed
 
-- Described as a gold mine offering thousands of high-quality sci-fi, fantasy, and low-poly asset packs. ([Derd99tTw_j](../reels/Derd99tTw_j.md))
+- Described as a gold mine offering thousands of high-quality sci-fi, fantasy, and low-poly asset packs. ([Derd99tTw_j](../posts/Derd99tTw_j.md))

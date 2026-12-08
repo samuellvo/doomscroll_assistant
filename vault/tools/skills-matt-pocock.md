@@ -15,4 +15,4 @@ A repository of agent skills focused on product discovery, requirements clarific
 
 ## What creators claimed
 
-- Featured as the leading example of product-direction-focused agent skills like 'grill-me' to uncover edge cases. ([DfTRO1qHAQy](../reels/DfTRO1qHAQy.md))
+- Featured as the leading example of product-direction-focused agent skills like 'grill-me' to uncover edge cases. ([DfTRO1qHAQy](../posts/DfTRO1qHAQy.md))

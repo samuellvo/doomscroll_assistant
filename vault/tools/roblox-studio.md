@@ -15,4 +15,4 @@ The development environment for creating Roblox experiences.
 
 ## What creators claimed
 
-- Serves as the target game engine where the generated UI code and animations are imported. ([DdkCWaDpjIc](../reels/DdkCWaDpjIc.md))
+- Serves as the target game engine where the generated UI code and animations are imported. ([DdkCWaDpjIc](../posts/DdkCWaDpjIc.md))

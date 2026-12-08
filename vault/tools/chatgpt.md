@@ -15,4 +15,4 @@ A conversational AI platform developed by OpenAI capable of generating text and 
 
 ## What creators claimed
 
-- Demonstrated as the platform executing visual learning prompts to produce diagrams like timelines, exploded views, and cross-sections. ([DeMprilyH37](../reels/DeMprilyH37.md))
+- Demonstrated as the platform executing visual learning prompts to produce diagrams like timelines, exploded views, and cross-sections. ([DeMprilyH37](../posts/DeMprilyH37.md))

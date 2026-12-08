@@ -13,4 +13,4 @@ A fast Python package and project manager written in Rust.
 
 ## What creators claimed
 
-- Recommended for project initialization and dependency management in the setup section. ([DeVz6IUmNBq](../reels/DeVz6IUmNBq.md))
+- Recommended for project initialization and dependency management in the setup section. ([DeVz6IUmNBq](../posts/DeVz6IUmNBq.md))

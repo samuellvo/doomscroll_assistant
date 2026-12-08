@@ -15,4 +15,4 @@ A curated collection of algorithmic competitive programming problems maintained 
 
 ## What creators claimed
 
-- Recommended for practicing short, standardized dynamic programming and graph problems before tackling advanced topics. ([DeJKcDqE2q3](../reels/DeJKcDqE2q3.md))
+- Recommended for practicing short, standardized dynamic programming and graph problems before tackling advanced topics. ([DeJKcDqE2q3](../posts/DeJKcDqE2q3.md))

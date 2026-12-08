@@ -15,4 +15,4 @@ An open-source AI penetration testing agent that identifies and fixes applicatio
 
 ## What creators claimed
 
-- Highlighted as an AI agent capable of running overnight security audits that usually cost thousands of dollars. ([Dd3pfthsmAq](../reels/Dd3pfthsmAq.md))
+- Highlighted as an AI agent capable of running overnight security audits that usually cost thousands of dollars. ([Dd3pfthsmAq](../posts/Dd3pfthsmAq.md))

@@ -15,4 +15,4 @@ An open-source programming language developed by Google.
 
 ## What creators claimed
 
-- Mentioned because its standard network library enables TCP_NODELAY by default. ([DeNTHkQgb-a](../reels/DeNTHkQgb-a.md))
+- Mentioned because its standard network library enables TCP_NODELAY by default. ([DeNTHkQgb-a](../posts/DeNTHkQgb-a.md))

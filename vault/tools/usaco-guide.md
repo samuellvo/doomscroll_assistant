@@ -15,6 +15,6 @@ A free educational website offering structured tutorials and practice problems f
 
 ## What creators claimed
 
-- Recommended for building a strong foundation in core algorithms and learning the reasoning behind each technique. ([DdecbsEnSGo](../reels/DdecbsEnSGo.md))
-- Highlighted as a comprehensive, well-structured resource for learning DSA and coding interview topics. ([DeJKcDqE2q3](../reels/DeJKcDqE2q3.md))
-- Referenced for its complexity guide mapping input sizes (n) to permissible time complexities. ([Der3XLgjh4R](../reels/Der3XLgjh4R.md))
+- Recommended for building a strong foundation in core algorithms and learning the reasoning behind each technique. ([DdecbsEnSGo](../posts/DdecbsEnSGo.md))
+- Highlighted as a comprehensive, well-structured resource for learning DSA and coding interview topics. ([DeJKcDqE2q3](../posts/DeJKcDqE2q3.md))
+- Referenced for its complexity guide mapping input sizes (n) to permissible time complexities. ([Der3XLgjh4R](../posts/Der3XLgjh4R.md))

@@ -15,4 +15,4 @@ A markdown-based knowledge base and note-taking application.
 
 ## What creators claimed
 
-- Recommended as the visual interface for viewing and managing the agent folder hierarchy. ([Db7Vx2Hhf9c](../reels/Db7Vx2Hhf9c.md))
+- Recommended as the visual interface for viewing and managing the agent folder hierarchy. ([Db7Vx2Hhf9c](../posts/Db7Vx2Hhf9c.md))

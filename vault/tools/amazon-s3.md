@@ -15,4 +15,4 @@ An object storage service built to store and retrieve any amount of data.
 
 ## What creators claimed
 
-- Used to store user-uploaded files, images, and videos. ([DeSfbOYJrMU](../reels/DeSfbOYJrMU.md))
+- Used to store user-uploaded files, images, and videos. ([DeSfbOYJrMU](../posts/DeSfbOYJrMU.md))

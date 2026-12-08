@@ -13,4 +13,4 @@ A comprehensive Python data visualization library.
 
 ## What creators claimed
 
-- Used to generate visual comparison plots of cumulative API costs and latency distributions. ([DeVz6IUmNBq](../reels/DeVz6IUmNBq.md))
+- Used to generate visual comparison plots of cumulative API costs and latency distributions. ([DeVz6IUmNBq](../posts/DeVz6IUmNBq.md))

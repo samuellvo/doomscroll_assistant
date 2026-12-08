@@ -15,4 +15,4 @@ An open marketplace for indie digital creators and game developers featuring gam
 
 ## What creators claimed
 
-- Referred to as the 'holy grail' for game assets with contributions from thousands of creators. ([Derd99tTw_j](../reels/Derd99tTw_j.md))
+- Referred to as the 'holy grail' for game assets with contributions from thousands of creators. ([Derd99tTw_j](../posts/Derd99tTw_j.md))

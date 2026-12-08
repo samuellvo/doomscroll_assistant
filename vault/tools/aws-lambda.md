@@ -15,4 +15,4 @@ A serverless compute service that runs code in response to events.
 
 ## What creators claimed
 
-- Used to execute backend logic for serverless APIs and background job processing. ([DeSfbOYJrMU](../reels/DeSfbOYJrMU.md))
+- Used to execute backend logic for serverless APIs and background job processing. ([DeSfbOYJrMU](../posts/DeSfbOYJrMU.md))

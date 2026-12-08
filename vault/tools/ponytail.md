@@ -13,5 +13,5 @@ An optimization plugin designed to compress output and reduce token usage for co
 
 ## What creators claimed
 
-- Claimed to cut Claude Code token usage by over 50% without sacrificing accuracy. ([DdXLdluKNwi](../reels/DdXLdluKNwi.md))
-- Highlighted as an adversarial review tool to simplify and debloat code. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- Claimed to cut Claude Code token usage by over 50% without sacrificing accuracy. ([DdXLdluKNwi](../posts/DdXLdluKNwi.md))
+- Highlighted as an adversarial review tool to simplify and debloat code. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

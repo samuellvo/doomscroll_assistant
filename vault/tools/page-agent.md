@@ -15,4 +15,4 @@ An in-page AI GUI agent created by Alibaba that controls web interfaces via natu
 
 ## What creators claimed
 
-- Showcased for enabling natural language UI control across onboarding, form filling, and support flows with a single script tag. ([Dd3pfthsmAq](../reels/Dd3pfthsmAq.md))
+- Showcased for enabling natural language UI control across onboarding, form filling, and support flows with a single script tag. ([Dd3pfthsmAq](../posts/Dd3pfthsmAq.md))

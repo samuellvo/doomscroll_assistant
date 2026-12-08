@@ -1,8 +1,8 @@
 {
- "schema": 2,
+ "schema": 3,
  "generated": "2026-12-07",
  "stats": {
-  "reels": 40,
+  "posts": 40,
   "insights": 105,
   "tools": 60,
   "ungrouped": 9
@@ -13,7 +13,7 @@
    "title": "Engineering",
    "area": "AI ML",
    "insightCount": 21,
-   "reelCount": 13,
+   "postCount": 13,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -301,7 +301,7 @@
    "title": "Interviews",
    "area": "Career",
    "insightCount": 20,
-   "reelCount": 6,
+   "postCount": 6,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -562,7 +562,7 @@
    "title": "Performance",
    "area": "Frontend",
    "insightCount": 3,
-   "reelCount": 2,
+   "postCount": 2,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -608,7 +608,7 @@
    "title": "General",
    "area": "Game Dev",
    "insightCount": 3,
-   "reelCount": 2,
+   "postCount": 2,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -668,7 +668,7 @@
    "title": "Roblox",
    "area": "Game Dev",
    "insightCount": 6,
-   "reelCount": 4,
+   "postCount": 4,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -768,7 +768,7 @@
    "title": "Practices",
    "area": "Software Engineering",
    "insightCount": 18,
-   "reelCount": 11,
+   "postCount": 11,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -1019,7 +1019,7 @@
    "title": "API Design",
    "area": "System Design",
    "insightCount": 3,
-   "reelCount": 2,
+   "postCount": 2,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -1079,7 +1079,7 @@
    "title": "Async Processing",
    "area": "System Design",
    "insightCount": 2,
-   "reelCount": 3,
+   "postCount": 3,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -1113,7 +1113,7 @@
    "title": "Caching",
    "area": "System Design",
    "insightCount": 6,
-   "reelCount": 3,
+   "postCount": 3,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -1202,7 +1202,7 @@
    "title": "Databases",
    "area": "System Design",
    "insightCount": 3,
-   "reelCount": 3,
+   "postCount": 3,
    "ungroupedCount": 3,
    "groups": [
     {
@@ -1255,7 +1255,7 @@
    "title": "Distributed Systems",
    "area": "System Design",
    "insightCount": 4,
-   "reelCount": 2,
+   "postCount": 2,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -1327,7 +1327,7 @@
    "title": "Real Time",
    "area": "System Design",
    "insightCount": 1,
-   "reelCount": 1,
+   "postCount": 1,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -1356,7 +1356,7 @@
    "title": "Reliability",
    "area": "System Design",
    "insightCount": 4,
-   "reelCount": 4,
+   "postCount": 4,
    "ungroupedCount": 1,
    "groups": [
     {
@@ -1421,7 +1421,7 @@
    "title": "Scalability",
    "area": "System Design",
    "insightCount": 11,
-   "reelCount": 6,
+   "postCount": 6,
    "ungroupedCount": 0,
    "groups": [
     {
@@ -1580,15 +1580,15 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "Dd4_kY-StGS",
+     "post": "Dd4_kY-StGS",
      "claim": "Used to generate 3D models with Blender and automatically import them into Roblox."
     },
     {
-     "reel": "DeFjXe4AboQ",
+     "post": "DeFjXe4AboQ",
      "claim": "Recommended as the AI model to ingest the legal templates and generate customized legal contracts."
     },
     {
-     "reel": "Dei6rLOvQKO",
+     "post": "Dei6rLOvQKO",
      "claim": "Highlighted as a tool capable of generating code for 20 distinct creative animation and simulation styles."
     }
    ]
@@ -1604,15 +1604,15 @@
    "firstSeen": "2026-10-05",
    "mentions": [
     {
-     "reel": "DdecbsEnSGo",
+     "post": "DdecbsEnSGo",
      "claim": "Recommended for building a strong foundation in core algorithms and learning the reasoning behind each technique."
     },
     {
-     "reel": "DeJKcDqE2q3",
+     "post": "DeJKcDqE2q3",
      "claim": "Highlighted as a comprehensive, well-structured resource for learning DSA and coding interview topics."
     },
     {
-     "reel": "Der3XLgjh4R",
+     "post": "Der3XLgjh4R",
      "claim": "Referenced for its complexity guide mapping input sizes (n) to permissible time complexities."
     }
    ]
@@ -1628,11 +1628,11 @@
    "firstSeen": "2026-10-05",
    "mentions": [
     {
-     "reel": "DdecbsEnSGo",
+     "post": "DdecbsEnSGo",
      "claim": "Recommended for randomized, untagged practice near the boundary of solvable difficulty."
     },
     {
-     "reel": "Der3XLgjh4R",
+     "post": "Der3XLgjh4R",
      "claim": "Showcased as an example platform for upsolving missed contest problems using editorials."
     }
    ]
@@ -1648,11 +1648,11 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdXLdluKNwi",
+     "post": "DdXLdluKNwi",
      "claim": "The primary platform discussed for vibe coding and hosting plugins."
     },
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Used to spin up dynamic workflows and sub-agents to research bugs and repo conventions before generating code."
     }
    ]
@@ -1668,11 +1668,11 @@
    "firstSeen": "2026-09-28",
    "mentions": [
     {
-     "reel": "Ddec1pfRwwc",
+     "post": "Ddec1pfRwwc",
      "claim": "Pitched by the creator as a tool to learn and practice system design concepts every day."
     },
     {
-     "reel": "Ddjy_ZEpJJ0",
+     "post": "Ddjy_ZEpJJ0",
      "claim": "Mentioned as a platform to study consistent hashing and other system design concepts through interactive practice questions."
     }
    ]
@@ -1688,11 +1688,11 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "Db7Vx2Hhf9c",
+     "post": "Db7Vx2Hhf9c",
      "claim": "Recommended for providing version control over the agent's file system."
     },
     {
-     "reel": "DeFjXe4AboQ",
+     "post": "DeFjXe4AboQ",
      "claim": "Used to host the open-source legal templates repository under a CC0 license."
     }
    ]
@@ -1708,11 +1708,11 @@
    "firstSeen": "2026-10-05",
    "mentions": [
     {
-     "reel": "DdecbsEnSGo",
+     "post": "DdecbsEnSGo",
      "claim": "Critiqued for broad difficulty categories and repetitiveness that discourage transferable problem-solving skills."
     },
     {
-     "reel": "Der3XLgjh4R",
+     "post": "Der3XLgjh4R",
      "claim": "Used as the example interface displaying problem 53 (Maximum Subarray) to demonstrate hand-solving small inputs."
     }
    ]
@@ -1728,11 +1728,11 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdXLdluKNwi",
+     "post": "DdXLdluKNwi",
      "claim": "Claimed to cut Claude Code token usage by over 50% without sacrificing accuracy."
     },
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Highlighted as an adversarial review tool to simplify and debloat code."
     }
    ]
@@ -1748,11 +1748,11 @@
    "firstSeen": "2026-10-17",
    "mentions": [
     {
-     "reel": "DekgklLJ94l",
+     "post": "DekgklLJ94l",
      "claim": "Employed both as the application's database and as its JSON parser using built-in JSON extraction functions."
     },
     {
-     "reel": "De0L0-wN7P8",
+     "post": "De0L0-wN7P8",
      "claim": "Used as the underlying data store for the high-performance Assembly API implementation."
     }
    ]
@@ -1768,7 +1768,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdXLdluKNwi",
+     "post": "DdXLdluKNwi",
      "claim": "Created by former Google AI engineering director Addy Osmani to enforce structured planning, testing, and coding standards."
     }
    ]
@@ -1784,7 +1784,7 @@
    "firstSeen": "2026-11-04",
    "mentions": [
     {
-     "reel": "DfTRO1qHAQy",
+     "post": "DfTRO1qHAQy",
      "claim": "Highlighted as a prime example of a linear, zero-to-one master index approach to guiding agent engineering tasks."
     }
    ]
@@ -1800,7 +1800,7 @@
    "firstSeen": "2026-10-01",
    "mentions": [
     {
-     "reel": "DYvxUUvRv97",
+     "post": "DYvxUUvRv97",
      "claim": "Featured as a comprehensive 435-lesson viral open-source guide for learning end-to-end AI engineering and multi-agent development."
     }
    ]
@@ -1816,7 +1816,7 @@
    "firstSeen": "2026-10-10",
    "mentions": [
     {
-     "reel": "DeSfbOYJrMU",
+     "post": "DeSfbOYJrMU",
      "claim": "Used to cache and serve media files globally from edge locations."
     }
    ]
@@ -1832,7 +1832,7 @@
    "firstSeen": "2026-10-10",
    "mentions": [
     {
-     "reel": "DeSfbOYJrMU",
+     "post": "DeSfbOYJrMU",
      "claim": "Used to handle user signup, login, and JWT token authentication."
     }
    ]
@@ -1848,7 +1848,7 @@
    "firstSeen": "2026-10-10",
    "mentions": [
     {
-     "reel": "DeSfbOYJrMU",
+     "post": "DeSfbOYJrMU",
      "claim": "Used as the persistent data store for the serverless backend."
     }
    ]
@@ -1864,7 +1864,7 @@
    "firstSeen": "2026-10-10",
    "mentions": [
     {
-     "reel": "DeSfbOYJrMU",
+     "post": "DeSfbOYJrMU",
      "claim": "Used to store user-uploaded files, images, and videos."
     }
    ]
@@ -1880,7 +1880,7 @@
    "firstSeen": "2026-10-10",
    "mentions": [
     {
-     "reel": "DeSfbOYJrMU",
+     "post": "DeSfbOYJrMU",
      "claim": "Used to decouple slow background tasks from synchronous user requests."
     }
    ]
@@ -1896,7 +1896,7 @@
    "firstSeen": "2026-10-02",
    "mentions": [
     {
-     "reel": "DbCXqZ4Cgz3",
+     "post": "DbCXqZ4Cgz3",
      "claim": "Presented as a completely free resource to discover public APIs across numerous categories for coding projects."
     }
    ]
@@ -1912,7 +1912,7 @@
    "firstSeen": "2026-10-10",
    "mentions": [
     {
-     "reel": "DeSfbOYJrMU",
+     "post": "DeSfbOYJrMU",
      "claim": "Used to execute backend logic for serverless APIs and background job processing."
     }
    ]
@@ -1928,7 +1928,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "Dd4_kY-StGS",
+     "post": "Dd4_kY-StGS",
      "claim": "Used in conjunction with Claude to automate the generation of 3D models."
     }
    ]
@@ -1944,7 +1944,7 @@
    "firstSeen": "2026-10-22",
    "mentions": [
     {
-     "reel": "DeMprilyH37",
+     "post": "DeMprilyH37",
      "claim": "Demonstrated as the platform executing visual learning prompts to produce diagrams like timelines, exploded views, and cross-sections."
     }
    ]
@@ -1960,7 +1960,7 @@
    "firstSeen": "2026-10-26",
    "mentions": [
     {
-     "reel": "DeVz6IUmNBq",
+     "post": "DeVz6IUmNBq",
      "claim": "Used as the core storage engine and local embedding provider (via bundled all-MiniLM-L6-v2) to implement the semantic cache."
     }
    ]
@@ -1976,7 +1976,7 @@
    "firstSeen": "2026-10-03",
    "mentions": [
     {
-     "reel": "Dd9NdbFxJLo",
+     "post": "Dd9NdbFxJLo",
      "claim": "Highlighted as a tool that converts desktop applications like Blender, OBS, and Obsidian into CLIs so Claude can control them directly."
     }
    ]
@@ -1992,7 +1992,7 @@
    "firstSeen": "2026-10-02",
    "mentions": [
     {
-     "reel": "Db2FJERS0N_",
+     "post": "Db2FJERS0N_",
      "claim": "It gives AI agents persistent file memory across sessions and minimizes the need to spin up Linux containers for basic file operations."
     }
    ]
@@ -2008,7 +2008,7 @@
    "firstSeen": "2026-10-06",
    "mentions": [
     {
-     "reel": "DeJKcDqE2q3",
+     "post": "DeJKcDqE2q3",
      "claim": "Recommended for practicing short, standardized dynamic programming and graph problems before tackling advanced topics."
     }
    ]
@@ -2024,7 +2024,7 @@
    "firstSeen": "2026-10-12",
    "mentions": [
     {
-     "reel": "DeHphfnxfZg",
+     "post": "DeHphfnxfZg",
      "claim": "Used to spin up autonomous cloud coding agents that reproduce bugs, draft patches, and run verifications."
     }
    ]
@@ -2040,7 +2040,7 @@
    "firstSeen": "2026-11-24",
    "mentions": [
     {
-     "reel": "DfcTA74D4Bs",
+     "post": "DfcTA74D4Bs",
      "claim": "Demoed as a tool to burn visible pictures directly onto CDs, DVDs, and Blu-rays using standard burners."
     }
    ]
@@ -2056,7 +2056,7 @@
    "firstSeen": "2026-10-03",
    "mentions": [
     {
-     "reel": "Dd_qig-AS8Y",
+     "post": "Dd_qig-AS8Y",
      "claim": "Presented as an alternative to brittle scripted end-to-end tests by using plain-English goals and cached replay paths."
     }
    ]
@@ -2072,7 +2072,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdkCWaDpjIc",
+     "post": "DdkCWaDpjIc",
      "claim": "Used to design the game UI and tag layer names with animation triggers before exporting."
     }
    ]
@@ -2088,7 +2088,7 @@
    "firstSeen": "2026-10-17",
    "mentions": [
     {
-     "reel": "DekgklLJ94l",
+     "post": "DekgklLJ94l",
      "claim": "Used to write the core routing, database logic, and response generation for a web API benchmark entry that held 38,000 concurrent users."
     }
    ]
@@ -2104,7 +2104,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdkCWaDpjIc",
+     "post": "DdkCWaDpjIc",
      "claim": "Converts Figma layer tags directly into animated Roblox UI components without manual Luau scripting."
     }
    ]
@@ -2120,7 +2120,7 @@
    "firstSeen": "2026-10-26",
    "mentions": [
     {
-     "reel": "DeVz6IUmNBq",
+     "post": "DeVz6IUmNBq",
      "claim": "Used as the target LLM (gemini-3.5-flash-lite) to generate support agent replies on cache misses."
     }
    ]
@@ -2136,7 +2136,7 @@
    "firstSeen": "2026-10-17",
    "mentions": [
     {
-     "reel": "DekgklLJ94l",
+     "post": "DekgklLJ94l",
      "claim": "Used as the underlying high-performance HTTP server bridged to the Fortran application logic."
     }
    ]
@@ -2152,7 +2152,7 @@
    "firstSeen": "2026-10-08",
    "mentions": [
     {
-     "reel": "DeNTHkQgb-a",
+     "post": "DeNTHkQgb-a",
      "claim": "Mentioned because its standard network library enables TCP_NODELAY by default."
     }
    ]
@@ -2168,7 +2168,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdXLdluKNwi",
+     "post": "DdXLdluKNwi",
      "claim": "Prevents AI agents from burning tokens repeatedly rereading repository files."
     }
    ]
@@ -2184,7 +2184,7 @@
    "firstSeen": "2026-10-13",
    "mentions": [
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Recommended for nailing down architectural requirements and generating structured PRDs prior to code generation."
     }
    ]
@@ -2200,7 +2200,7 @@
    "firstSeen": "2026-10-23",
    "mentions": [
     {
-     "reel": "De0L0-wN7P8",
+     "post": "De0L0-wN7P8",
      "claim": "Used to submit and collect syscalls in batches to reduce user-to-kernel context switching overhead."
     }
    ]
@@ -2216,7 +2216,7 @@
    "firstSeen": "2026-10-20",
    "mentions": [
     {
-     "reel": "Derd99tTw_j",
+     "post": "Derd99tTw_j",
      "claim": "Referred to as the 'holy grail' for game assets with contributions from thousands of creators."
     }
    ]
@@ -2232,7 +2232,7 @@
    "firstSeen": "2026-10-20",
    "mentions": [
     {
-     "reel": "Derd99tTw_j",
+     "post": "Derd99tTw_j",
      "claim": "Described as a gold mine offering thousands of high-quality sci-fi, fantasy, and low-poly asset packs."
     }
    ]
@@ -2248,7 +2248,7 @@
    "firstSeen": "2026-10-26",
    "mentions": [
     {
-     "reel": "DeVz6IUmNBq",
+     "post": "DeVz6IUmNBq",
      "claim": "Used to generate visual comparison plots of cumulative API costs and latency distributions."
     }
    ]
@@ -2264,7 +2264,7 @@
    "firstSeen": "2026-10-01",
    "mentions": [
     {
-     "reel": "Dd3pfthsmAq",
+     "post": "Dd3pfthsmAq",
      "claim": "Recommended for privacy-sensitive industries needing automated meeting summaries without third-party cloud data exposure."
     }
    ]
@@ -2280,7 +2280,7 @@
    "firstSeen": "2026-10-05",
    "mentions": [
     {
-     "reel": "DdecbsEnSGo",
+     "post": "DdecbsEnSGo",
      "claim": "Critiqued as a topic list that fails to build deep recognition skills needed for unseen interview questions."
     }
    ]
@@ -2296,7 +2296,7 @@
    "firstSeen": "2026-10-13",
    "mentions": [
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Referenced as a tool to conduct adversarial code review and maintain high code quality."
     }
    ]
@@ -2312,7 +2312,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "Db7Vx2Hhf9c",
+     "post": "Db7Vx2Hhf9c",
      "claim": "Used to track open tasks for each project across agent sessions."
     }
    ]
@@ -2328,7 +2328,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "Db7Vx2Hhf9c",
+     "post": "Db7Vx2Hhf9c",
      "claim": "Recommended as the visual interface for viewing and managing the agent folder hierarchy."
     }
    ]
@@ -2344,7 +2344,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdXLdluKNwi",
+     "post": "DdXLdluKNwi",
      "claim": "Enables near-unlimited coding sessions by auto-switching models when rate limits are exceeded."
     }
    ]
@@ -2360,7 +2360,7 @@
    "firstSeen": "2026-10-01",
    "mentions": [
     {
-     "reel": "Dd3pfthsmAq",
+     "post": "Dd3pfthsmAq",
      "claim": "Showcased for enabling natural language UI control across onboarding, form filling, and support flows with a single script tag."
     }
    ]
@@ -2376,7 +2376,7 @@
    "firstSeen": "2026-10-13",
    "mentions": [
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Used within an agentic loop to verify user behavior end-to-end and trigger automated fixes on failure."
     }
    ]
@@ -2392,7 +2392,7 @@
    "firstSeen": "2026-10-12",
    "mentions": [
     {
-     "reel": "DeHphfnxfZg",
+     "post": "DeHphfnxfZg",
      "claim": "Used as the error-capturing service that triggers the automated AI on-call repair bot."
     }
    ]
@@ -2408,7 +2408,7 @@
    "firstSeen": "2026-10-13",
    "mentions": [
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Mentioned as an adversarial review skill to inspect and clean up AI-generated code."
     }
    ]
@@ -2424,7 +2424,7 @@
    "firstSeen": "2026-11-04",
    "mentions": [
     {
-     "reel": "DfTRO1qHAQy",
+     "post": "DfTRO1qHAQy",
      "claim": "Praised for hardening existing brownfield codebases using CI/CD rules and linters rather than bottom-up prompting."
     }
    ]
@@ -2440,7 +2440,7 @@
    "firstSeen": "2026-10-13",
    "mentions": [
     {
-     "reel": "DeZqqXvASHs",
+     "post": "DeZqqXvASHs",
      "claim": "Used to test application UI and behavior automatically within the agent eval loop."
     }
    ]
@@ -2456,7 +2456,7 @@
    "firstSeen": "2026-10-01",
    "mentions": [
     {
-     "reel": "DddJLuVBjnZ",
+     "post": "DddJLuVBjnZ",
      "claim": "The video provides five pre-launch guidelines specifically for developers publishing games on the Roblox platform."
     }
    ]
@@ -2472,7 +2472,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "Dd4_kY-StGS",
+     "post": "Dd4_kY-StGS",
      "claim": "Enables Claude to programmatically upload and configure assets within a Roblox game."
     }
    ]
@@ -2488,7 +2488,7 @@
    "firstSeen": "2026-09-30",
    "mentions": [
     {
-     "reel": "DdkCWaDpjIc",
+     "post": "DdkCWaDpjIc",
      "claim": "Serves as the target game engine where the generated UI code and animations are imported."
     }
    ]
@@ -2504,7 +2504,7 @@
    "firstSeen": "2026-10-20",
    "mentions": [
     {
-     "reel": "Derd99tTw_j",
+     "post": "Derd99tTw_j",
      "claim": "Mentioned as a convenient built-in resource where all assets function in-engine, though quality varies."
     }
    ]
@@ -2520,7 +2520,7 @@
    "firstSeen": "2026-10-13",
    "mentions": [
     {
-     "reel": "DcJehy0zzAE",
+     "post": "DcJehy0zzAE",
      "claim": "Demoed as a local screen capture application that feeds screen and audio activity into local LLMs for querying and summarization."
     }
    ]
@@ -2536,7 +2536,7 @@
    "firstSeen": "2026-11-04",
    "mentions": [
     {
-     "reel": "DfTRO1qHAQy",
+     "post": "DfTRO1qHAQy",
      "claim": "Featured as the leading example of product-direction-focused agent skills like 'grill-me' to uncover edge cases."
     }
    ]
@@ -2552,7 +2552,7 @@
    "firstSeen": "2026-10-01",
    "mentions": [
     {
-     "reel": "Dd3pfthsmAq",
+     "post": "Dd3pfthsmAq",
      "claim": "Highlighted as an AI agent capable of running overnight security audits that usually cost thousands of dollars."
     }
    ]
@@ -2568,13 +2568,13 @@
    "firstSeen": "2026-10-26",
    "mentions": [
     {
-     "reel": "DeVz6IUmNBq",
+     "post": "DeVz6IUmNBq",
      "claim": "Recommended for project initialization and dependency management in the setup section."
     }
    ]
   }
  ],
- "reels": [
+ "posts": [
   {
    "id": "DgG3wdrhjiS",
    "url": "https://www.instagram.com/reel/DgG3wdrhjiS/",
@@ -2584,7 +2584,7 @@
    "transcript": "On-screen: Slow apps - something I wish I knew. The same six problems.\n01. Too many queries. Fig. 1. A round trip for every item. [batch, join, cache]\n02. One slow query. Fig. 2. The database reads every row. [index, fewer columns, paginate]\n03. Huge responses. Fig. 3. More bytes than the screen needs. [compress, trim fields, stream]\n04. Slow work in a request. Fig. 4. The user waits on work they never see. [scheduled job, queue, background worker]\n05. Users far from the server. Fig. 5. Every request crosses the world. [edge caching, CDN, second region]\n06. A slow page. Fig. 6. The browser downloads too much. [lazy-load, less JavaScript, shrink images]\n\nSpeech: Something I wish I knew when I started building apps is that slow apps are almost always caused by the same six problems. If you're making too many database queries, batch them, join them, or cache the result. If one query is slow, add an index, fetch fewer columns, or paginate. If your responses are huge, compress them, trim the fields, or stream them. If a request is doing slow work, move it to a scheduled job, a queue, or its own background worker. If your users are far from your server, use edge caching, a CDN, or a second region. If the page itself is slow, lazy load it, use less JavaScript, or shrink your images.",
    "note": "",
    "saved": "2026-12-02",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2609,7 +2609,7 @@
    "transcript": "This picture isn't printed on the disc. It's data. Disc Image Studio makes it. Pick a blank CD, DVD, or Blu-ray, and import an image. The Tone panel turns it into black and white dots. A DVD's data runs along one spiral track, about 46,000 turns. The app walks it, asking which pixel lands here? Dark pixel: byte A5. Light pixel: byte 92. Each burns a different texture, so you see dark or light. Burners scramble data, so the app pre-scrambles it to cancel that. Export an ISO and burn it. First burns bend, because real track spacing varies. Burn a test target, trace its photo, and the app fits your disc. Now lines land straight, and your picture appears. Ordinary discs, ordinary burners: over 7,700 stars. The catch: results vary by disc and by burner. Use spare discs. Disc Image Studio. Link on GitHub.",
    "note": "",
    "saved": "2026-11-24",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2632,7 +2632,7 @@
    "transcript": "How to get a return offer from FAANG internships\nSlide: HOW TO SUCCEED AS AN INTERN?\nWhen you get into that internship, they're going to give you a project. And they're going to see how quickly you can get the project done. If you can do that project in half of your internship's time, obviously that's going to be really good. Another thing is the quality of your work. You can measure that by how many times your code needs to be reviewed until it's submittable. At the beginning of the internship, you write code and then it's trash and it needs to be reviewed many, many times because you don't know the code base yet. But ideally by the end of the internship, your code should be reviewed with nits and landing with one or zero revisions. Lastly, after you finish that project, what is that thing that you do afterwards? If you propose improvements on top of your project, maybe you propose a new project entirely, like that, that's like a really strong internship performance. Most of the time, internship projects should be pretty well scoped. They're really just trying to see if you can do some basic coding. During my junior year, my internship was at Google. I was halfway through the internship and I had submitted like 300 lines of code. And I look at my friend and they've submitted 11K lines of code. And I'm like, oh shit. While lines of code is definitely part of the metrics that people might use to evaluate your productivity, they also look at other things. So for me, I wrote a really complex design doc that explored a lot of pros and cons of different approaches.",
    "note": "",
    "saved": "2026-11-15",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2654,7 +2654,7 @@
    "transcript": "One developer just handed the entire planet the power to replace every engineer alive. Today is week two, day two of me explaining how to be a 10x AI-native builder. My name is George, and I've been a FAANG software engineer for over five years. I have a Master's in AI, and I'm also a tech content creator, and I use AI to make all of my videos. If you've been keeping up with tech Twitter over the past year or so, you'll see a lot of these goated engineers start to build these skills and plug-in packs to where they explain their entire engineering architecture. I have a list of about 10 to 20 repos that I've kept up to date with. I do feel like there are some key engineering philosophy differences between all of them. And for today, I want to focus on Addy Osmani, Lauren Tan's pstack, and Matt Pocock skills. Starting with Addy Osmani, I feel like he probably has the most linear, zero to one structure that is super easy to understand. His GitHub repo is called agent-skills, and if you go into his skills, he actually has this master index, which kind of gives you this like tree-like structure on what to do. So for example, don't know what you want yet, then you can use interview-me. If you're implementing code, then he has a series of steps including front-end UI engineering. Lauren Tan's pstack is a lot more top-down than Addy Osmani's skills. And what I mean by that is that her whole philosophy is really hardening the codebase so that all of the CI/CD, all of the lint rules, everything exists in the codebase so that you don't need to have a bottom-up structure. Now this works extremely well for brownfield projects in my opinion, because you can implement a lot of these rules and guidelines based off of the code that already exists. Finally, you have Matt Pocock skills, which in my opinion is more about figuring out the general direction of your project using the grill-me skill, understanding the PRDs, understanding sort of the edge cases around the general idea of the project, and it's more focused on the product itself. Now, in my opinion, I definitely feel like as the models get better, a lot of these skills will be obsolete because some of them violate the Bitter Lesson rule. And the whole idea with the Bitter Lesson is that you want to establish the rules of the game for the agent so that the agent performs well, but you don't want to over-instruct it. Because of that, I ended up building my own coding agent called George Coding Agent, which is based off of all three of these repos, as well as the other repos who I've looked at. And I kind of wanted to not only take what I felt made the most sense, but also evaluate it with Bitter Lesson so that there is a ranking system of things that will eventually get removed as the models get better. Comment PLUGIN below and I will send you all the repos I've mentioned in this video as well as my own George Coding Agent.",
    "note": "",
    "saved": "2026-11-04",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2709,7 +2709,7 @@
    "transcript": "3 interview questions everyone should ask\n\nHere are the three questions that I ask after every single one of my interviews that have landed me positions at very successful companies. For context, I'm just 21 years old and I've had four different internships, one of those a Fortune 500, one of those a Fortune 100, and one of those the biggest financial institution in America. And make sure to save this for later because I literally ask these three questions word for word. Number one is very simple: 'What is your favorite part about what you do and how did you get to where you are today?' This is the best first question because as humans we naturally want to talk about ourselves, so if you ask a recruiter and they start talking, that's going to go a long way. I like to call the second one the sleeper pick because I don't hear many people talk about it, but it's including something from an online article within your question. For example, you can ask, 'I read in an article [blank], how do you think [blank] affected the company?' Asking a question like that shows that you did your research before you came in for the interview. And to end off your questions with a mic drop style question, it's best to ask the high performer question. Something along the lines of 'How do I become a high performer for the role?' It is a very common question, so I always reword it and ask, 'How do I make a long-lasting impression with peers and management?' or something that shows that you want those challenges. Asking the recruiter something like this shows that you're willing to go above and beyond for the job, you're very ambitious. And of course, I have to give credit where it's due, shoutout to Higher Up Wellness because I remember watching a TikTok literally like three years ago and I used it ever since on every single one of my interviews and have yet to fail with that question. Anyways, good luck interviewing. Peace.",
    "note": "",
    "saved": "2026-10-25",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2731,7 +2731,7 @@
    "transcript": "I asked developers to write their best code to max out a $12 server and somebody did it in Assembly. The results were insane. For context, the server has one vCPU and 2 gigs of RAM, and it's running a small social media API. I provided the specs for this API. Here's how they implemented it. First, they wrote their own HTTP server, JSON handling, and login verification in Assembly. They used SQLite, which is still written in C. Then they used a Linux interface called io_uring to submit and collect operations in batches. This significantly reduces trips between the application and the operating system, which saves you a ton of speed when you have this many operations going on. Several of our fastest implementations across multiple languages use this same trick. Now, they also optimize around something that you might not think about. Most users spend their time doing nothing. When you're reading something like a long post, your connection is idle. This implementation shares a pool of network buffers, so every single user who may be sitting idle doesn't need their own dedicated buffer at the same time. It also batches database work into transactions, grouping multiple writes together and waiting for the response before sending results out. This implementation was able to support 171,000 simultaneous users, or roughly 17,000 requests per second. Under this load, 99% of requests still finished in under 142 milliseconds, and there was zero errors. Yet, somehow, this was still the second best implementation I got. You can check out all the implementations and detailed breakdowns in my YouTube video tomorrow.",
    "note": "",
    "saved": "2026-10-23",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2756,7 +2756,7 @@
    "transcript": "These four codes will help you learn anything faster with visual explanations. The first one is timeline. Enter timeline and then a topic and it will come back to you with a phase by phase chart. I use AI as the topic. Next is explode view plus the name of an object. This gives you a page showing the components arranged according to their actual position. I used a TV remote as the subject. The next one is anatomy. Enter anatomy followed by a body part and you will get an anatomical illustration of that body part. I used foot as the body part. The last one is cross section. ChatGPT will show you a cutaway diagram of what's actually inside an object. I used a cruise liner as the object. For full sized images along with their prompts, comment codes and I'll send you a PDF. Oh, and hit follow and save this video for later. Comment CODES. Follow & Save.",
    "note": "",
    "saved": "2026-10-22",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2778,7 +2778,7 @@
    "transcript": "5 WAYS TO PRACTICE DSA. 5 ways to practice DSA: 1. work small examples by hand, 2. read the constraints first, 3. brute force, then stress test, 4. upsolve what you missed, 5. let ideas marinate. Here are 5 concrete ways you can try on your next DSA problem to improve your studying when you are stuck. Most people don't do the last one. most people skip this. First, make examples small enough to solve by hand. 53. Maximum Subarray. Medium. Constraints: 1 <= nums.length <= 10^5, -10^4 <= nums[i] <= 10^4. 10^5 values. If the statement uses a hundred thousand values, start with four. n = 4, by hand: [-2, 1, -3, 4], answer: 4. Write out the answer and the steps you used to get it. Example 1: Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4], Output: 6, Explanation: The subarray [4, -1, 2, 1] has the largest sum 6. does the idea from n = 4 still give 6 here? Try to use small examples to confirm your idea or generalize it to big inputs. Second, read the constraints before choosing an algorithm. Constraints: 1 <= nums.length <= 10^5, -10^4 <= nums[i] <= 10^4. \"it feels like a...\" sliding window? two pointers? DP? Don't force a \"pattern\" because the problem feels like it. \"find the subarray with the largest sum\" -> \"for each index, what's the best sum that ends here?\" Whatever pattern you use should feel intuitive once you've rephrased or reduced the problem to something simple. USACO Guide: what each n allows. An input size of 20 means you could consider an exponential solution, 2^n is fine, but it doesn't mean it has to be one. Third, write the simplest correct solution you can think of. brute force: every subarray. best = nums[0]; for i in range(n): s = 0; for j in range(i, n): s += nums[j]; best = max(best, s). For a range problem, that might mean checking every subarray. You can also run this correct solution against your fast one on random inputs and compare their outputs. random input: [3, -1, 2], brute: 4, fast: 4; [-5, -2, -1, 3], brute: 4, fast: 4; [-2, -3], brute: -2, fast: 0, outputs differ: bug found. why: best starts at 0, best = 0 # the bug. This is called stress testing. Number four, upsolving. A - ABC400 Party, B - Sum of Geometric Series. It's impossible to know every idea upfront. Upsolving just means going back and solving the problems you couldn't, maybe from a contest or somewhere else. why did I miss it? I never tried small cases. next time: write out n = 4 by hand first. pattern: Kadane. Ask yourself why you missed a particular idea, and what would help you spot it next time. Don't just write down what the \"pattern\" is. Fifth, letting ideas marinate. day 1: stuck, close the tab. People tend to be very impatient with DSA practice, and they want to know the solution instantly. day 2: thinking about it in the shower. However, it's actually beneficial to keep problems in the back of your mind, maybe for hours or even days. day 3: the idea pops up. Many times, a new idea just suddenly pops up after a while. Beginners might not have many ideas yet. Try it anyway. This is called \"mind solving\". Save this for your next practice session, comment below how many of these you've done before, and follow me for more DSA tips.",
    "note": "",
    "saved": "2026-10-20",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2806,7 +2806,7 @@
    "transcript": "FREE ASSETS FOR [Roblox logo] Want millions of free assets for your Roblox game? Here are 3 gold mines and the last one is insane! Number 1: Kenney. This guy is a legend. Thousands of high quality asset packs, sci-fi, fantasy, low poly, you name it. His website is a gold mine. Number 2- Roblox Toolbox. Classic move, everything works in game, but finding quality stuff? Mmm, good luck. That's why I dropped 2 free packs. 60+ models each. Link in bio. Like this video before I show you the best one. 3. itch.io. This is the holy grail. Thousands of creators, insane quality, completely free. You'll find everything you need here. Send this to a person who's still paying for assets.",
    "note": "",
    "saved": "2026-10-20",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2831,7 +2831,7 @@
    "transcript": "A lot of people understand that TCP is to make a connection with the server, and then HTTP is to get the data from the server. But when I ask people how TCP and HTTP work together, and what is the sequence, then they usually get confused. Let's make this clear. You open Chrome and type google.com. Even though you never typed http or https, Chrome normally chooses https, which uses port 443. Now, the browser needs Google's IP address before it can connect. So the browser first checks whether it already knows the address, and if not, it performs a DNS lookup to get the IP address. Once the browser has the IP address, it can establish a connection with Google's server. Now, to connect to the server, TCP is the default choice of the browser and the internet. So, let's follow a connection that uses TCP. The browser sends a small packet called SYN to Google's server. Google replies with SYN-ACK, and the browser responds with ACK. This is called the TCP three-way handshake. But what exactly did we achieve? We have established a reliable connection. If some data packets get lost during the travel, TCP can resend them. And TCP makes sure the receiving application gets the bytes in the correct order. However, there is still a big problem. TCP itself does not encrypt the connection. So before we send our HTTP request to the server, we have to secure this connection. And to do that, we have TLS. Let's see what happens. In TLS, your browser sends a message called Client Hello, telling Google which encryption methods it supports, along with some public key information. Google replies with its own public key information and a certificate. The browser checks that the certificate is valid for google.com, and the certificate comes from a trusted authority. Both the browser and server use the exchanged information to calculate encryption keys without ever sending those keys directly over the network. This process is called the TLS handshake. And this is the first step of HTTPS request. Now, let's follow the actual request. The browser creates an HTTP GET request for Google. First, TLS encrypts this request with those encryption keys. Then, TCP takes those encrypted bytes and divides them into smaller pieces. TCP keeps track of the bytes using sequence numbers, so the receiving server can arrange everything back in the correct order. Then, IP adds the source and destination IP addresses, and routers forward these packets toward Google's server. When these packets reach Google's server, the complete process happens in reverse. Data packets can reach Google in wrong order, so TCP puts the received bytes back in the correct order, then TLS decrypts the data, and finally, Google can read the original HTTP GET request that the browser sent. Google then prepares an HTTP response containing the HTML for the homepage. This response goes through TLS, TCP, and IP again, and travels back to your browser. So remember: for a new HTTPS connection over TCP, DNS finds the server's IP address, TCP makes a reliable connection, TLS secures that connection, and HTTP sends the actual request. If this video helped, hit subscribe and follow.",
    "note": "",
    "saved": "2026-10-19",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2853,7 +2853,7 @@
    "transcript": "interview question. users -> load balancer -> server 1, server 2, server 3. Here's a classic interview question. You have three servers behind a load balancer and one of them is slow. How do you stop it from dragging everything down? When one server can't handle all your traffic, you run several. A load balancer sits in front of them. Every request hits it first and it decides which server handles it. The simplest strategy is round robin. Server 1, 2, 3, then back to 1. same cost, same share. Every server gets the same share. That works when every request costs about the same. But our third server is slow. It still gets a third of all requests, it can't finish them in time, and work piles up there. A better strategy is least connections. The balancer sends each new request to the server with the fewest requests still open. The slow server has more open, so it automatically gets fewer new ones. Sometimes a user should always land on the same server to reuse what it has cached. Hashing the user's ID or IP address picks the same server every time. hash(user ID) -> same server. And if a server stops responding entirely, the balancer should notice. Every few seconds, it calls each server's health check. GET /health. A server that fails is taken out of rotation until it recovers. Balancers also work at different layers. A layer 4 balancer only sees IP addresses and ports. A layer 7 balancer reads the HTTP request so it can send /api to one group of servers and images to another. The key idea: round robin for even traffic, least connections for uneven work, hashing when users must stick, and health checks always.",
    "note": "",
    "saved": "2026-10-19",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2877,7 +2877,7 @@
    "transcript": "I challenged developers to build the fastest app possible on a twelve-dollar server. Somebody did it in Fortran, and it held twice as many users as our best Python submission. For context, Fortran came out in 1957. It's almost 70 years old. It's mostly used for scientific computing, think weather forecasting and fluid dynamics, never web APIs. This person built this using a trick that a lot of the most performant submissions used. The HTTP server isn't actually written in Fortran. It's handled by libmicrohttpd, a web server library from GNU written in C, plus a small C bridge. This is kind of cheating, but again, I asked for the best implementation possible, not pure Fortran. The routing, database logic, and JSON generation are all still in Fortran. Fortran also has no built-in JSON support. So instead of pulling in a third-party JSON library, they used SQLite as their JSON parser. Checking a login token is just one SQL query. They also batched their writes. Every write that came in during a single pass of the event loop shared one database commit. Then everybody got their responses at once. This approach let them support 38,000 concurrent users on the twelve-dollar server, beating Python, Go, and C# implementations that I received. If you want to see the submission, comment Fortran and I'll send the link.",
    "note": "",
    "saved": "2026-10-17",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2902,7 +2902,7 @@
    "transcript": "On-screen: 20 more animation styles you can ask Claude for (Screenshot this)\n\n1. Aurora gradient\n2. Matrix rain\n3. Starfield warp\n4. Chrome metal\n5. Low poly 3D\n6. Fireworks\n7. Wireframe terrain\n8. Origami fold\n9. Isometric city\n10. Water ripples\n11. Infinite tunnel\n12. Stained glass\n13. Ink in water\n14. Kaleidoscope\n15. Spirograph\n16. Voronoi cells\n17. Smoke simulation\n18. Boids flocking\n19. Reaction diffusion\n20. Slime mold\n\nSpeaker: Aurora gradient. Matrix rain. Starfield warp. Chrome metal. Low poly 3D. Fireworks. Wireframe terrain. Origami fold. Isometric city. Water ripples. Infinite tunnel. Stained glass. Ink in water. Kaleidoscope. Spirograph. Voronoi cells. Smoke simulation. Boids flocking. Reaction diffusion. Slime mold.",
    "note": "",
    "saved": "2026-10-17",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2922,7 +2922,7 @@
    "transcript": "how to be less basic in a job interview \"tell me about yourself\"\nHello and welcome back to how to be less basic in a job interview. Today we are talking about the most important question there is. If you've never seen me before, I can guarantee that your interview game is going to be changed forever after you watch this video. Everything I'm going to talk about and more I have in a written breakdown with a deeper dive video. You can comment interview and I will send it to you. I'm going to be thorough here, but we're also going to keep it concise. If you remember one thing from this video, let it be this. When you answer this question, you should be the most obvious candidate for the role. Not just someone who's qualified or could do it. Why did your career lead you perfectly to this moment at hand? In order to craft that story, we're going to give a three-part answer. And each of these three parts, especially one and three, is going to make you stand out from the crowd, because when I tell you no one does this, no one does this. Three sections are thesis, experience, why this role. So for thesis, it's going to be a high-level overview of your career. Just one sentence that includes how many years of experience, industries you've worked across, types of roles you've worked across. Give your career some kind of theme or through-line that's always been important to you in terms of a focus. I have examples in that deep-dive video. Then we get into your experience. You're obviously going to talk about the roles you've had, but some caveats here: we don't need to include everything. You can group things together. So say I spent the early part of my career working at various agencies, create little chapters for yourself. If you've been at a company for a long time, make sure you say how long and specifically how many roles to show growth. Then as you're talking about each role, I want you to talk: what did you learn from those roles? What did you gain in terms of experience or realizations? Maybe you learned XYZ is where you want to focus for the long-term of your career. It should be the why behind your resume, not you just spitting your resume bullets. Last but not least, why this role. We want to end the answer with why the role at hand is the perfect next step. We want to make it obvious, again, that your career led you to this moment. And this makes it super seamless because you get to sneak in why the company, why the role, just a little bit sooner. Again, comment interview if you want the full breakdown on this. It's like a five-minute video, but I promise this is a good starting point and you are going to crush your next interview. Keep me posted, you got this.",
    "note": "",
    "saved": "2026-10-17",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2945,7 +2945,7 @@
    "transcript": "How to become a 10x AI-native builder. Day 1. These are the AI coding skills that I use that allow me to merge 200+ PRs per week while also keeping the code quality extremely high. GitHub contributions: 59 contributions on August 11th. Today is day 1 of me explaining how to be a 10x AI native builder. My name is George, and I've been a FAANG software engineer for over 5 years. Amazon. Georgia Tech. I have a Master's in AI, and I'm also a tech content creator, and I use AI to make all of my videos. One of the top questions that I get is how I keep my code quality extremely high without ever looking at the code. And the answer to this is a combination of skills and coding agents. But let me quickly explain to you my 4-step process. 01 Plan, 02 Review, 03 Define a rubric, 04 Test + repair. Number 1, if I'm planning to do a big architectural change, I always use Matt Pocock's PRD grill-me skill because it helps you create the initial architectural design in a PRD doc that's very easy to read for both you and the agent. Matt Pocock • grill-me. Define the target before asking for code: Question -> PRD -> Coding agent. Number 2, a lot of great engineers out there have made skills such as pstack, Ponytail, No Mistakes by Kun Chen. All of them more or less do an adverse code review of the code that you've made to make it simpler and debloat it. Now there are times where I'm looking for a specific bug, or I want to match the code quality of the repo that I'm already working in. And in scenarios like this, I typically spin up a dynamic workflow from Claude Code so that I spin up a bunch of sub-agents and it does a ton of research before it continues on with the code. Research first. Code with the project's context: Bug context + Repo conventions -> Coding agent. Number 3, for a lot of my big projects, I actually build specific adverse review eval agents for them. And the reason for this is I want it to have a specific vertical stack rubric that goes beyond just the initial code quality and also goes into the vision and philosophy of what the project is about. This is super helpful because it's a context window outside of your original coding agent. Coding agent -> Evaluator with fresh context. Rubric: Code quality, Project vision, Behavior. Finally, if this is a change for user behavior, I usually create a loop between my coding agent and my eval agent so that it is either using Puppeteer, Playwright, or computer use to test my app and make sure that the user behavior vertical stack works from end to end. Code -> Run app -> Evaluate -> Human review. If it finds any issues, that loop restarts, lets the coding agent fix that issue before I ever get involved with the manual testing. Fail -> Fix -> Retest loop. This has helped me catch the majority of UI bugs before I ever look into it manually. Comment SKILLS below and I will send you all the skills I use.",
    "note": "",
    "saved": "2026-10-13",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2976,7 +2976,7 @@
    "transcript": "Somebody just open-sourced a tool called screenpipe, and what it allows you to do is record your screen 24 hours a day, 7 days a week, and then plug it into your local agents. Now the thing that's cool about this is everything is local. All of these clips are stored locally on your machine, and then you can pass it to any agent that you have. Getting started with it is very easy. All you need to do is come down to their install command and then run `npx screenpipe record`. And from there, it is pretty much good to go out of the box. And just to show you what this looks like in practice: I could come in and I could give a command like 'Use screenpipe to pull the conversation I had between 5-7 PM yesterday with my group members inside of my paid vibe coding community.' And so what this thing did is it went through and it found exactly what conversations we were having, with timestamps of every meaningful piece of that conversation. And then what I asked it to do was zoom in on the conversation we were having about general purpose agents. So we were talking a lot of shit about all of the hype around tools like Hermes, and how people think it'll save them from everything, and they're going to have some personal operating system that manages their entire life, but it's really kind of stupid realistically. And so basically what I said was I needed the transcript because I was going to record a YouTube video about it. And what this did is it went through and it pulled the exact transcript and all of the conversation notes that I was having with people in the group. And I was able to basically take this and then extract all of the points about what we talked about and frame it into a script for my YouTube. So this is one really helpful use case, but there's a lot of use cases obviously. With a tool like this, you can just imagine how powerful it would be if you had something that looked at what you were doing all the time and then allowed you to actually move through and query that. So if you are interested, you can comment screenpipe below and I will send you a link to this repo. On-screen text: Comment \"SCREENPIPE\" below",
    "note": "",
    "saved": "2026-10-13",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -2998,7 +2998,7 @@
    "transcript": "How To Become a 10x AI-Native Developer Ep. 4 of 7\nI created a 24/7 AI on call engineer that fixes errors and bugs for me while I sleep, and I want to show you how it works. This is episode 4 of 7 in my How To Become A 10X AI Native Developer series, and in the first three videos, I talked about the importance of creating verification skills so that your models know how to use your application. And when you pair these verification skills with cloud coding agents, this becomes even more powerful because now the cloud coding agents can actually go write code, verify and validate that it works, and merge it without you being involved in the entire process. And this is actually a great pattern that you can use to create an on call engineer that fixes errors for you autonomously so that you can focus on the product work and not the annoying error and bug fixes. So first, you need to have some type of service that will capture errors within your app. This video is not sponsored by anyone at all, and for me, I use PostHog. Whenever PostHog captures an error, it sends it over to my error fix bot right here, and this is essentially the starting point for my 24/7 AI on call engineer. It'll receive the error, and then what it'll do is it'll kick off a cloud coding agent from within Cursor, and then within every single cloud coding agent, it follows a very precise process. Number one, verify that it can reproduce the original error itself on its own computing environment. And only once the cloud coding agent can verify that the error is reproducible in its own local dev environment, it'll then create a fix, verify it works using the actual production data that it used to reproduce the original bug, and verify that the code changes it makes actually works using the verification skills that I talked about in episode one of this series. And then once it's able to verify the fix actually works and fixes the original error, it then determines how big or how small of a risk it is to merge this without me being involved. The general principle that it follows is if it's just a small, one-off bug fix, go ahead and merge it without me. If it's a larger architectural change to fix a larger widespread bug, it does not merge on its own, and instead, it asks it to actually request a review from me first before merging it. And then lastly, before that actually gets merged, it actually gets reviewed by other models as well. So within Cursor cloud coding agents, I use Grok 4.7 to actually do the implementation, then I force the code that Grok 4.7 wrote to get reviewed by both GPT 6.1 as well as Opus 5.5, and only when all three models say that the code is safe to merge, then does a merge on its own. Don't get me wrong, it's not cheap paying for all three AI subscriptions, but it's cheaper than hiring a full engineer to do this work for me, and especially now that the startup that I'm building, Yorby, an AI social media marketing startup, actually makes a decent chunk of revenue, rather than hiring other people, we're trying our best to be as AI native as possible and setting up systems like this to handle the work for us. It's not perfect, and it makes a couple mistakes here and there, but real human engineers aren't perfect either, and they also make mistakes. Now with this setup, I do have quite a bit of code getting merged and written by AI, and I know some of you are wondering how do I keep the code quality high and not bloated, and I'll dive deeper into that in the next video in this series.",
    "note": "",
    "saved": "2026-10-12",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3023,7 +3023,7 @@
    "transcript": "If you take API Gateway, Lambda, and DynamoDB, you can build a simple serverless API. If you add CloudFormation, you can deploy the entire thing using infrastructure as code. If you add S3, you can store files, images, and videos. And if you add CloudFront, you can serve those assets to users around the world. If you add CloudWatch, you can monitor your application and get alerted when something goes wrong. If you add Cognito, you can let users sign up, log in, and authenticate requests to your API. If you add SQS, you can move slow tasks to the background so users don't have to wait for them. If you add Route 53, you can connect everything to your own domain. Congrats, you just built a pretty solid AWS system. Next episode I'll give you a simple stack to do the same thing for free on your own computer. On-screen text: GET /items, 200 OK, template.yaml, photo.jpg, video.mp4, 600+ edge locations, ALARM: errors > 1%, Sign up - Log in, JWT, 202 Accepted, yourapp.com, ubuntu-vm, localhost, $0/mo, Docker, Kong, Node.js, PostgreSQL, MinIO, NGINX, Prometheus, Keycloak, RabbitMQ, Follow for part 2.",
    "note": "",
    "saved": "2026-10-10",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3051,7 +3051,7 @@
    "transcript": "Dude, this is really bad. I just added another cache server and our database is melting down. Okay, walk me through exactly what happened. We had three cache servers sitting in front of our database which were distributing the load fairly well. Cache utilization hit about 80%, so I figured we should add another cache server to reduce the load. Makes sense to me. What happened next? The second I added another cache server to help handle some of that load, our cache hit rate plummeted. It started sending all the requests straight to the database, and our database got overloaded. Wait, how were you deciding which cache server stores each key? We just take a hash of the key mod 4 to make sure the traffic is evenly distributed across all our cache servers. hash(key) % 4. There's your problem. Going from 3 to 4 servers can remap about 75% of your keys. Those requests will hit the wrong cache, miss, and then fall straight through to your database, causing the overload. Okay, that makes sense, but what should we do instead? You could fix this with consistent hashing. Instead of doing modulo by the number of servers, imagine every possible hash arranged around a ring. Then we hash each cache server onto that same ring. When a request comes in, we hash by its key, find that point on the ring, and then move clockwise until we hit a cache server, and that server owns that key. Then, when we add another server, we put that new server somewhere on the ring, and instead of redistributing almost every key, only the keys in that section of the ring move to the new server. The rest of the keys keep going to the same exact cache servers they were using before. How can I practice this stuff? You can study consistent hashing and other advanced system design concepts on my app, Devmaxx.",
    "note": "",
    "saved": "2026-10-09",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3074,7 +3074,7 @@
    "transcript": "Questions to ask your interviewer if you want to land the role. I've never failed a behavioral interview and here are some of the questions that I asked that interviewers always love, like they eat it up. First is: Given your success in the industry, what can a college student like myself do to be on the right path? This one always makes them feel good because you're like just straight up glazing them and letting them know that you want to be like them. Often times they give a really passionate and insightful answer, which I really appreciate. I feel like it makes them instantly like you a lot more. Next is: What are some things I can do during the X weeks to guarantee success as an intern on the team? This one's like low key manipulation, but you're placing yourself in the position where you're already on the team. In their head they're like subconsciously already imagining you in the role. Also depending on their answer, you can kind of use it to like formulate your responses during the interview. Lastly is: What are some of the most common traits amongst the best people you work with? Their response to this question is really important because you should use this to shape the narrative for the rest of your interview and like correlate yourself with that success.",
    "note": "",
    "saved": "2026-10-09",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3096,7 +3096,7 @@
    "transcript": "DAILY DEEP DIVE #72. WHY DOES EVERY CALL IN YOUR SERVICE TAKE EXACTLY 40 MILLISECONDS LONGER THAN IT SHOULD? Latency histogram - 10,000 requests: 41 ms. GET /price 41.2 ms. GET /stock 40.9 ms. POST /cart 41.1 ms. Why does every call in your service take exactly 40 milliseconds longer than it should? p98 41 ms | Nagle on | delayed ACK on | +40 ms | 2 writes | Nagle | delayed ACK | stalemate | NODELAY | sane code, same request. Locally, local 1 ms. In production, production 41 ms. network RTT 0.3 ms | server CPU 2% | missing: 40 ms? SAME 40 MS. EVERY TIME. Locally, a request takes one millisecond. In production, 41. The network is fast, the server is idle, and it's the same 40 milliseconds every time. two writes per request: write(sock, headers) // 180 B, write(sock, body) // 60 B. client | server. headers -> client: Nagle's algorithm. body in Nagle buffer. Nagle, 1984: batch tiny packets. Nagle's algorithm. Your client sends each request in two writes: first the headers, then the body. The headers go out immediately. But the body is small, and TCP runs Nagle's algorithm. While earlier data hasn't been acknowledged, small packets wait in a buffer. server: delayed ACK. headers -> body ? ACK held. delayed ACK: wait, then piggyback. both sides waiting. client: waits for an ACK. server: waits for body? / ACK held. 31 ms... 39 ms... WAITING ON EACH OTHER. timer breaks the tie. 40 ms. Linux delayed-ACK timer. ACK -> body -> 200 OK ->. Now the server. It has the headers, but it can't answer without the body. And TCP also delays its ACKs, hoping to piggyback them on a reply. So, the client waits for an ACK, and the server waits for more data. Nothing moves until the delayed ACK timer fires. On Linux, that's 40 milliseconds. The fix: 1 - turn Nagle off: setsockopt(fd, IPPROTO_TCP, TCP_NODELAY, 1), socket.setNoDelay(true) // Node, conn.SetNoDelay(true) // Go: on by default. 2 - or send it in one write: headers body -> 1 packet, nothing to wait for. 41 ms -> 1 ms. The fix: set TCP_NODELAY on the socket, which turns Nagle off. Or send the headers and body in a single write. 41 milliseconds back to one. SAVE THIS REEL. Save this reel for later.",
    "note": "",
    "saved": "2026-10-08",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3120,7 +3120,7 @@
    "transcript": "Google's secret: \"Monkey First\". The smartest thing Google's moonshot factory does is try to kill its own projects. It involves a monkey, a pedestal, and Shakespeare. Stick with me. Who's fixing the world? #7. This is part seven of a series ranking the teams solving our biggest problems. Imagine someone asks you to get a monkey to recite Shakespeare while standing on a pedestal. The tempting place to start is the pedestal because you know how to build it. Every day it gets a little taller, so you feel like you're making progress. In real life, this looks like hiring a team, raising money, and building the parts of a prototype you already know will work. But all this happens before answering the one question the whole thing depends on: can the monkey actually talk? So X, Google's moonshot factory, built that question into how it works. These are the people who take massive ideas like self-driving cars or making fuel from seawater and ask, could we actually make this work? But when you're attempting things nobody knows how to do yet, you could spend years on an idea that was never going to work. So they start with the thing most likely to kill it. They call this monkey first. Before you pour resources into the parts you already know how to build, test the part you're least sure you can pull off. Find the smallest, cheapest experiment that can actually answer that question. And if the monkey can't talk, stop. If it can, you've got a reason to keep building. And they actually kill incredible work. One project called Foghorn was trying to make that liquid fuel from seawater. And they pulled it off; they made the fuel. But the monkey here was whether they could make it cheaply enough. They couldn't see a viable way to get the cost there. So even after proving the tech worked, they stopped the project, which is a pretty wild decision after you figured out how to do something like that. But the alternative is spending years building shit out and hiring people only to run into the same problem. But some ideas do make it through. Google's self-driving car project grew up at X and eventually became Waymo. Wing's delivery drones came out of X as well. And that's the dope idea behind the moonshot factory. You hear moonshot and you picture throwing a massive amount of money at a crazy idea. But they keep the bets small while uncertainty is high. And as the evidence comes in, uncertainty drops, and they put more people and money behind it. Stop what doesn't work early, and you can afford more big swings. That's why they earn a seat on the Roe index. Follow to see who makes the list. Catch you next time.",
    "note": "",
    "saved": "2026-10-07",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3141,7 +3141,7 @@
    "transcript": "What is USACO Guide? Do you know what USACO Guide is? It's a free site that teaches you DSA in order, and it explains each topic before you touch the problems. Introduction to Prefix Sums. Computing range sum queries in constant time over a fixed 1D array. It has high-quality written solutions, and again, reading an editorial has plenty of benefits over watching someone else think through a video solution. Our Mission: The USACO supports computing education in the USA and worldwide by identifying, motivating, and training high-school computing students at all levels. It's aimed at high schoolers doing USACO, so it's not meant to be hard. And if you think competitive programming doesn't help in interviews, well, a lot of the guide's problems are literally LeetCode problems with a different name: Counting Rooms is 200. Number of Islands, Minimizing Coins is 322. Coin Change, Static Range Sum Queries is 303. Range Sum Query - Immutable. USACO Guide is community-managed and written by top USACO contestants, including Benjamin Qi, who won the IOI twice and worked at Citadel Securities and now at Anthropic. There's also many strong contestants, like William Lin, who's pretty much LGM, perfect score in IOI, and had a couple famous YouTube videos. The topics are more granular. For example, backtracking is just one section of its Complete Search with Recursion module, right after subsets and permutations. Each module lists its prerequisites, and the ones you can skip say optional in the title, like Hashmaps in Gold. It follows USACO's four divisions. Bronze is the basics, like complete search, sorting, and your first graphs. Then Silver adds prefix sums, binary search, and graph traversal. Gold even gives dynamic programming separate modules, like knapsack, bitmasks, and trees, and Platinum is probably stuff you don't have to worry about. Every module explains the idea with code in C++, Java, and Python, and then gives you practice problems. And lots of them have a written solution that explains why it works. Do the starred problems first, because the guide recommends those. Feel free to skip hard problems, and I wouldn't worry about solving problems in order. For interviews, I'd do Bronze and Silver, then the dynamic programming and graph modules in Gold. If Gold is too hard, do the dynamic programming and graph sections on CSES first, since they're short standard problems like counting coin combinations. Send this to a friend who's still grinding a topic list, and follow me for more.",
    "note": "DSA",
    "saved": "2026-10-06",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3166,7 +3166,7 @@
    "transcript": "Have you ever noticed this? When a website has lots of images and you open or reload the page, it can take longer to load. That's because the browser starts downloading every image at once, even the ones you can't see yet. This creates unnecessary network requests, affects page performance, and can hurt your Core Web Vitals. The solution is surprisingly simple: just add one HTML attribute, loading=\"lazy\". And if I add it to my HTML, here's what happens. Now the browser only loads the images that are visible on the screen. As the user scrolls, the remaining images load automatically. One small HTML attribute can make your website much smarter. Follow for more web development tips.",
    "note": "Web dev img loading tip",
    "saved": "2026-10-06",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3187,7 +3187,7 @@
    "transcript": "JP Mohler @jaypmo X.com: \"A lot of folks have asked me: 'why open source your core legal docs -isn't that your IP?' no. our exceptional lawyers are our IP. our massive deal flow is our IP. our precedent docs r like a programming language: underlying scaffolding to enable the work.\"\n\nSpeaker: This lawyer on Twitter just released all of his legal documents completely for free on GitHub. And you can give it to Claude to write any of your legal documents. They have NDAs, privacy policies, offer letters, and that already has 2,000 stars. Comment LEGAL, I'll send this right over.",
    "note": "Legal",
    "saved": "2026-10-05",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3210,7 +3210,7 @@
    "transcript": "Maguri here. If I had to relearn DSA from zero, this is how I would do it. I would use two resources that very few people talk about. Let me explain. LeetCode and NeetCode are popular because they're convenient, but I wouldn't use either as my main way to learn. Easy, Medium, and Hard are coarse labels, so it's hard to track your actual level, and a roadmap tells you the topic before you have to recognize it. That ecosystem compounds the problem: repetitive questions with little transferable reasoning, AI-generated editorials written for engagement, and beginners teaching other beginners bad habits. Start with the USACO Guide. Bronze and core Silver teach reusable tools and techniques: prefix sums, binary search, two pointers, sorting, graph traversal, and why each one works. After each topic, close the guide and solve a few sample problems under that topic. Then gradually introduce untagged problems, and record the observation you missed, because that is what transfers. Then use AtCoder for randomized practice. Its granular difficulty estimates keep you near the boundary where the problems are difficult enough to teach you, but still solvable. You might be thinking, 'I only want to pass interviews. Why are you sending me to competitive programming sites?' Because interviews test whether you can solve unseen problems. USACO teaches the core ideas, and AtCoder tests whether you can apply them without being told the topic. A roadmap only lists the topics. Use it as your entire curriculum, and you miss the depth that makes those ideas transferable. Send this to a friend who swears by NeetCode 150, and follow me if you want to get cracked at DSA.",
    "note": "DSA",
    "saved": "2026-10-05",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3237,7 +3237,7 @@
    "transcript": "GitHub - tester-army/e2e: Next-generation e2e testing framework. github.com/tester-army/e2e. e2e: Open Source AI Testing Framework. MADE BY TESTERARMY. e2e is an end-to-end testing framework for web and mobile apps. Describe a goal in natural language and an agent drives the app to reach it. Check the result with locators and assertions in the same test. Quick start: npx e2e init. e2e is the test framework that lets you drive apps with plain English. Usually writing tests means hard-coding every click, which breaks the moment the design changes. Here, you just tell an AI agent your goal, like upgrade the account, and it figures out the steps to get there. The coolest part is that it records the path it took, so the next run is instant and costs zero money until the app actually changes. It works on both websites and mobile phones, letting you verify complex flows without writing brittle code. If you want tests that think for themselves, this is a game changer. Follow for more open-source projects @GithubSignals",
    "note": "",
    "saved": "2026-10-03",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3259,7 +3259,7 @@
    "transcript": "Let Claude Use ANY software. CLI-Anything: Making ALL Software Agent-Native. [Audio] There's a repo that lets Claude use almost any software on your computer, just by asking. This repo just passed 50,000 stars, and here's the problem that it solves. Most software is built for people clicking buttons, so AI has a tough time using it like Claude. This repo, CLI-Anything, gives each app a text version of its controls. So basically it turns any software into a CLI. That's the thing that AI agents are really good at. And now here's the best part: there's already a hub with dozens of apps ready to go. OBS for recording YouTubes, Zoom, Obsidian, even Blender. Install one of these, and you just tell Claude what you want done. And if your app isn't there yet, you point the repo at the app's code, and it builds the CLI for you. This one is called CLI-Anything. Comment APPS down below, and I'll send you the repo.",
    "note": "CLI Anything",
    "saved": "2026-10-03",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3281,7 +3281,7 @@
    "transcript": "Google has a section in their spam guidelines called Keyword Stuffing: \"It refers to the practice of filling a webpage with keywords in an attempt to manipulate rankings in Google, repeating the same words or phrases so often that it sounds unnatural.\" This is Chewy's dry dog food page. The term dry dog food is used 87 times. This one block paragraph has it used 19 times. The absolute most important places to have the keyword are in: The page title, The URL slug. Put your target keyword in the: Page title, URL slug, H1, Beginning of the first sentence. Chewy doesn't even have it in their URL slug. Chewy gets away with worse SEO because its authority is 78 out of 100. Their rankings, organic traffic spiked for a few days, but then it dropped down. In June 2025, they were at 98,000 clicks a month from Google. Now they are at 21,000 clicks a month. They don't show on page one of Google for dry dog food. A lot of people try to learn SEO from big brands, that is a mistake. If you want to beat the big brands, read over Google's spam policies, put your target keyword in these places, and invest in backlinks that pass referral traffic to build your authority. Keep in mind that most of the behemoths in your industry are easy to unseat.",
    "note": "SEO tips",
    "saved": "2026-10-03",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3303,7 +3303,7 @@
    "transcript": "This is insane. Cloudflare just open sourced a computer for your AI agents. It's called Cloudflare Computer. Fully free, fully open source. Already over 7,000 stars on GitHub. Now what this can do that Claude or ChatGPT can't do right now is it gives your AI agent a filesystem for durable context that doesn't get removed every time you start a new session. Normally when you have a session with AI, it writes some files and the session ends and you can't really access that context. Now what this repo does is it keeps those files in a database. It knows exactly where it left off, and it all happens automatically. Now here's the crazy part about it. Most of these agents actually spin up a Linux container for really simple commands like file sorting or grepping or ls-ing your files. This one doesn't have to and Cloudflare claims that it only needs to spin up a Linux container 10% of the time. Now this is brand new. They just dropped it in preview. If you want the link for this, comment REPO down below and I'll send you my list along with the GitHub link. Now make sure you follow me here, I'm going to teach you a lot more about Claude and AI agents.",
    "note": "",
    "saved": "2026-10-02",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3326,7 +3326,7 @@
    "transcript": "Did you know that to this URL here, you can find a ton of free public APIs grouped by category, and there are a lot of categories here that you can choose from. So for example, why don't I just click on the anime category, and here you can find tons of free public APIs related to anime. The best part is this resource is completely free. Make sure you drop a follow for more free coding resources.",
    "note": "Free public APIs",
    "saved": "2026-10-02",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3346,7 +3346,7 @@
    "transcript": "GitHub · 4 Jul 2026\n3 AI repos blowing up today\n\nThree AI repos are blowing up on GitHub today. And number two is basically a business in a box. First, Strix. It's an open-source AI penetration testing agent. Basically, it hacks your own app before someone else does. It finds vulnerabilities, then it helps fix them. This thing got 1,900 stars today alone. And here's why it matters: Agencies charge $5,000-plus for the kind of security audit this can run overnight. Second, Alibaba page-agent. This one is wild. You add one script tag to a website, and now users can control the interface with plain English. Think client onboarding, form filling, software demos, internal tools, customer support flows. That is not just a cool repo. That is a service you can sell tomorrow. Third, Meetily. It's an AI meeting assistant that runs fully on your own machine. No cloud, no random SaaS storing your calls, no sensitive meeting notes leaving your computer. This matters for law firms, banks, agencies, and any business that actually cares about privacy. It already has over 14,000 stars, and it's still climbing. Follow for tomorrow's 3. @johannships. I post the hottest AI repos every day. Follow so you don't miss tomorrow's.",
    "note": "",
    "saved": "2026-10-01",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3372,7 +3372,7 @@
    "transcript": "5 things you need to do before you publish a Roblox game. Starting with number one: testing the first 5 minutes of your gameplay. Your onboarding within the first 5 minutes is extremely crucial. You want to make sure your player knows what they're supposed to do within the first 5 minutes, why they should keep playing, what they're working towards, and the progression as well. And then number two is testing your game on all platforms. This is something I'm guilty of. The first game I ever published, bro, mobile players struggled a lot. There were certain buttons they couldn't press because I had like a certain tween and then when you press it, it did the little animation. It's just stupid shit like that that really fucked up the process of my game. So make sure you test on console, make sure you test on mobile, PC, VR, anything, bro. Just do everything you can to make sure it's good on all platforms. Coming in at number three is make sure your visuals look really good before the player clicks on your game. This is extremely important. As a graphic designer, I work in the music industry. I work with a lot of rappers, a lot of artists, etc. In the term and the saying that we have is what you see before you hear. The same thing applies to Roblox: what you see before you play. Make sure your icon, your thumbnail, your description, your title is really appealing. And if you have the money or the budget to get a trailer made for your game, I highly recommend that. Like do that. You need to do a trailer for your game. Like it's really good. And at number four is build a really good progression loop. Make sure the core features of your game are really good. Players always need something that they continuously grind and chase within the game, bro, or else it'll be really fucking boring. There's six things and six steps I really follow when it comes to making a new game every single time: 1. Play, 2. Earn, 3. Upgrade, 4. Unlock, 5. Flex, 6. Repeat. Those six things should always be a core fundamental within your game. What that would essentially look like for a simulator, let's say a simulator, people would need better equipment. For a driving game, people want better and faster looking cars. For a fighting game, people want better equipment, better abilities, and better animations. Like y'all got emotes, it's really dope. There's always something for you guys to chase and some something for the players always have to fight... All right. Coming in at number five is break your game before your players do. And if you had a game where it was really vulnerable to exploits, people could duplicate cash, equipment, fly around, just overall just cheat the game, and it really pisses your players off. Hire a QA lead and get a team of 5 to 10 testers depending on how big your game is and how hard it is to find a bug, to go through and test the onboarding process, make sure everything is smooth, and make sure the gameplay is really good, make sure that there's little to no bugs on different platforms. Once you get all that done, they're going to send you a really, really enhanced and really good and detailed report of their findings. And from there, you can feed it to your AI, you can feed it to your programmer, whatever you want to do, you can fix it from there. Other than that, I really been seeing a lot of you guys post content on your Roblox game on my For You page and it genuinely makes me smile. Sometimes I drop a comment, trying to keep you guys going, and you guys reply being like, 'You're the GOAT,' 'You inspire me.' Shit like that really makes my day. This is why I keep doing this. I want you guys to be great. Hey, God is good, man. You guys take care. God bless. Y'all stay safe.",
    "note": "",
    "saved": "2026-10-01",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3398,7 +3398,7 @@
    "transcript": "Who the hell is this guy and why is his GitHub repo going viral? His name is Rohit and he's the ambassador at the biggest computing foundation in the world, and he created AI Engineering from Scratch directly within Claude Code. This repo has 435 lessons to help you build with AI end-to-end. This will help you set up tooling, math foundations, machine learning fundamentals, and deep learning core, deep dives in each section, how to build LLMs from scratch, building autonomous systems and multi-agents, as well as your own capstone project. So if I were you, I would trust this guy. If you want the full guide on this, just comment repo and I'll send it over.",
    "note": "A",
    "saved": "2026-10-01",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3420,7 +3420,7 @@
    "transcript": "Claude Opus 5.5 is genuinely insane at using Blender to make 3D models for your Roblox game. But chances are you're probably using it wrong, or you're just not using it as efficiently. But yeah, if you're looking around this map, everything in here—the terrain isn't loading, that's why it looks weird—but everything in here was made by Claude. It just used Blender, Opus 5.5. But basically, I didn't have to import any of this, like I literally didn't have to do anything, Claude just did it all for me. And so how you do this is, you know, instead of having to import something and then go through all the files, import every single one, and it takes so long time, literally what you can do, you just head over to Roblox. So here, I'm using an alt account, just like make it easier. But yeah, go over to Create. And so once you're on your Creator Dashboard, click All Tools here, and then go down to, here, this API Keys. And once you're here, you want to do Create API Key. If you're under a group, it's going to pop up Create Group Key. Do not do that one, just do the regular API Key. So once you're here, it'll ask for a name. You can just name it whatever, description if you want. But for access permissions, what you want to put, you want to do, this is right here, asset permissions and assets. And then you want to do read and write for assets and for asset permissions, write. And then if you want, you can also add Creator Store products, developer products, game passes, which basically just lets Claude make those as well for you. And then you can add some more security features if you want. But then when you make it, understand, and then just create the key. And basically it's just going to give you like a really long key. You want to make sure you copy that and store somewhere safe. You don't want to just paste it into your Claude, because that's like a security risk. You want to, you can look it up if you want, you want to do make an environment variable and store it there, so that way it's more secure. It takes like 2 seconds, you can literally like ask ChatGPT how to do it if you aren't sure. But yeah, once you do that, you can go over here and you can tell Claude where the key's at, how to access it, and then basically just tell it to import models from now on on its self, and you won't have to do anything. So yeah, hope this video helped you guys.",
    "note": "Roblox game dev",
    "saved": "2026-09-30",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3445,7 +3445,7 @@
    "transcript": "[On-screen text: Fix These 20 Common AI Agent Mistakes (in 53 seconds)] Have one main folder that holds all your projects. A brain folder inside that with a CLAUDE.md at the top with all your rules and preferences. Set up model routing to save on tokens and have five main context files on your business, offer, customers, voice, and goals. Have a memory folder to keep track of all your sessions, an index file to keep track of where everything is, a Tools.md file with all your connected apps, project folders for each thing you're working on, a context file in each so it knows where everything stands. All of that connected to Obsidian, then link to GitHub for version control. Then set up a Now.md file for short-term memory, connected to Notion to organize open tasks for each project across sessions, and a rules file to organize everything so projects don't bleed together. Have all your skills in one folder, all your workflows in another, then a folder with scripts for repeat tests to save on token usage. Have your passwords and keys in one .env file and .gitignore so everything stays secure. And if you comment FILE, I'll send you the whole breakdown plus a guide with every prompt so you can build this yourself.",
    "note": "AI workflow architecture tips ",
    "saved": "2026-09-30",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3471,7 +3471,7 @@
    "transcript": "Don't start vibe coding with Claude Code unless you've installed these four plugins. The first is Ponytail, which optimizes Claude Code's output and cuts your token usage by over 50% without losing you any accuracy at all. The second is Omni Route, which gives Claude Code almost unlimited usage by connecting it to over 300 other free AI providers, so the moment that your usage limit runs out, it'll automatically switch you to the next best model and give you up to 1.6 billion free tokens every single month. The third is Graphify, which turns your entire codebase into a knowledge graph, so your agent doesn't have to waste tokens by rereading files again and again. And finally, there's Agent Skills, which is a pack of 24 skills that let you vibe code like a real senior engineer, built by the former AI engineering director at Google. It has dedicated skills for planning, coding, testing, and publishing, and it activates the right one at the specific stages of coding it needs, all on its own.",
    "note": "AI orchestration info",
    "saved": "2026-09-30",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3499,7 +3499,7 @@
    "transcript": "Today, I'll show you how to create these rich effects on your UI without writing a single line of code yourself. In Figma, add the spin tag to the image you want to spin. Select the text you want to make shimmer in white and give it the gleam tag. Now, select the background of the card, give it a fall tag, upload an image, and the image you uploaded will fall in the background. These are the tags needed for such a button. Now, the jelly tag makes your text or image sway back and forth. Now select the entire UI, click convert, copy the code, paste the code into Roblox Studio. Now you have a UI with effects without writing a single line of code. [On-screen text: FREE plugins: framewisp.com | Discord: framewisp.com/discord | without writing code yourself]",
    "note": "Roblox UI ",
    "saved": "2026-09-30",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",
@@ -3523,7 +3523,7 @@
    "transcript": "Something I wish I knew when I started learning system design is that most systems follow the same exact patterns. If you wanna scale reads, you can reach for caching, read replicas, or database indexing. If you wanna scale writes, you can reach for batching, sharding, or asynchronous writes. If you need real-time data, think WebSockets, server-sent events, or long polling. For long-running processes, you have message queues, worker pools, and workflow engines. For failures and reliability, you want retries with backoff, idempotency, circuit breakers, and self-healing. And if you need to separate reads and writes, you can apply a CQRS pattern. If you want to learn this stuff and practice every single day, you can do it on my app Devmaxx. Hiring for both interns and full-time roles is picking up right now, so it's the perfect time to get sharp on these skills. Comment dev for the link.",
    "note": "testing",
    "saved": "2026-09-28",
-   "kind": "reel",
+   "kind": "video",
    "items": 1,
    "platform": "instagram",
    "platformLabel": "Instagram",

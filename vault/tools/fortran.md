@@ -13,4 +13,4 @@ A compiled imperative programming language historically used for scientific and 
 
 ## What creators claimed
 
-- Used to write the core routing, database logic, and response generation for a web API benchmark entry that held 38,000 concurrent users. ([DekgklLJ94l](../reels/DekgklLJ94l.md))
+- Used to write the core routing, database logic, and response generation for a web API benchmark entry that held 38,000 concurrent users. ([DekgklLJ94l](../posts/DekgklLJ94l.md))

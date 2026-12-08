@@ -15,4 +15,4 @@ An identity management service for user authentication and authorization.
 
 ## What creators claimed
 
-- Used to handle user signup, login, and JWT token authentication. ([DeSfbOYJrMU](../reels/DeSfbOYJrMU.md))
+- Used to handle user signup, login, and JWT token authentication. ([DeSfbOYJrMU](../posts/DeSfbOYJrMU.md))

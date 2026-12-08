@@ -15,4 +15,4 @@ An open-source 3D computer graphics software toolset.
 
 ## What creators claimed
 
-- Used in conjunction with Claude to automate the generation of 3D models. ([Dd4_kY-StGS](../reels/Dd4_kY-StGS.md))
+- Used in conjunction with Claude to automate the generation of 3D models. ([Dd4_kY-StGS](../posts/Dd4_kY-StGS.md))

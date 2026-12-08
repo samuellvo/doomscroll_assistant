@@ -13,4 +13,4 @@ A Node.js library providing a high-level API to control headless Chrome or Chrom
 
 ## What creators claimed
 
-- Used to test application UI and behavior automatically within the agent eval loop. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- Used to test application UI and behavior automatically within the agent eval loop. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

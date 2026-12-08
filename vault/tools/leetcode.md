@@ -15,5 +15,5 @@ A technical interview preparation platform featuring algorithm coding challenges
 
 ## What creators claimed
 
-- Critiqued for broad difficulty categories and repetitiveness that discourage transferable problem-solving skills. ([DdecbsEnSGo](../reels/DdecbsEnSGo.md))
-- Used as the example interface displaying problem 53 (Maximum Subarray) to demonstrate hand-solving small inputs. ([Der3XLgjh4R](../reels/Der3XLgjh4R.md))
+- Critiqued for broad difficulty categories and repetitiveness that discourage transferable problem-solving skills. ([DdecbsEnSGo](../posts/DdecbsEnSGo.md))
+- Used as the example interface displaying problem 53 (Maximum Subarray) to demonstrate hand-solving small inputs. ([Der3XLgjh4R](../posts/Der3XLgjh4R.md))

@@ -15,4 +15,4 @@ A fully managed message queuing service.
 
 ## What creators claimed
 
-- Used to decouple slow background tasks from synchronous user requests. ([DeSfbOYJrMU](../reels/DeSfbOYJrMU.md))
+- Used to decouple slow background tasks from synchronous user requests. ([DeSfbOYJrMU](../posts/DeSfbOYJrMU.md))

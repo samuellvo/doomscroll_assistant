@@ -13,4 +13,4 @@ A Linux kernel interface for asynchronous I/O operations.
 
 ## What creators claimed
 
-- Used to submit and collect syscalls in batches to reduce user-to-kernel context switching overhead. ([De0L0-wN7P8](../reels/De0L0-wN7P8.md))
+- Used to submit and collect syscalls in batches to reduce user-to-kernel context switching overhead. ([De0L0-wN7P8](../posts/De0L0-wN7P8.md))

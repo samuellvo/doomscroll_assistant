@@ -15,4 +15,4 @@ A small C library designed to embed an HTTP server into other applications.
 
 ## What creators claimed
 
-- Used as the underlying high-performance HTTP server bridged to the Fortran application logic. ([DekgklLJ94l](../reels/DekgklLJ94l.md))
+- Used as the underlying high-performance HTTP server bridged to the Fortran application logic. ([DekgklLJ94l](../posts/DekgklLJ94l.md))

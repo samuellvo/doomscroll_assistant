@@ -15,4 +15,4 @@ A virtual filesystem and execution environment for AI agents that maintains auth
 
 ## What creators claimed
 
-- It gives AI agents persistent file memory across sessions and minimizes the need to spin up Linux containers for basic file operations. ([Db2FJERS0N_](../reels/Db2FJERS0N_.md))
+- It gives AI agents persistent file memory across sessions and minimizes the need to spin up Linux containers for basic file operations. ([Db2FJERS0N_](../posts/Db2FJERS0N_.md))

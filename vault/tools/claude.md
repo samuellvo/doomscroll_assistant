@@ -15,6 +15,6 @@ An AI assistant and LLM family developed by Anthropic.
 
 ## What creators claimed
 
-- Used to generate 3D models with Blender and automatically import them into Roblox. ([Dd4_kY-StGS](../reels/Dd4_kY-StGS.md))
-- Recommended as the AI model to ingest the legal templates and generate customized legal contracts. ([DeFjXe4AboQ](../reels/DeFjXe4AboQ.md))
-- Highlighted as a tool capable of generating code for 20 distinct creative animation and simulation styles. ([Dei6rLOvQKO](../reels/Dei6rLOvQKO.md))
+- Used to generate 3D models with Blender and automatically import them into Roblox. ([Dd4_kY-StGS](../posts/Dd4_kY-StGS.md))
+- Recommended as the AI model to ingest the legal templates and generate customized legal contracts. ([DeFjXe4AboQ](../posts/DeFjXe4AboQ.md))
+- Highlighted as a tool capable of generating code for 20 distinct creative animation and simulation styles. ([Dei6rLOvQKO](../posts/Dei6rLOvQKO.md))

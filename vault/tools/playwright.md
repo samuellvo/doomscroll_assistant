@@ -13,4 +13,4 @@ A cross-browser end-to-end automation and testing framework.
 
 ## What creators claimed
 
-- Used within an agentic loop to verify user behavior end-to-end and trigger automated fixes on failure. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- Used within an agentic loop to verify user behavior end-to-end and trigger automated fixes on failure. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

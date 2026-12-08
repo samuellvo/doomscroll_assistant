@@ -15,4 +15,4 @@ An open-source end-to-end testing framework for web and mobile applications powe
 
 ## What creators claimed
 
-- Presented as an alternative to brittle scripted end-to-end tests by using plain-English goals and cached replay paths. ([Dd_qig-AS8Y](../reels/Dd_qig-AS8Y.md))
+- Presented as an alternative to brittle scripted end-to-end tests by using plain-English goals and cached replay paths. ([Dd_qig-AS8Y](../posts/Dd_qig-AS8Y.md))

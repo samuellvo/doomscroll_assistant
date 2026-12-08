@@ -15,4 +15,4 @@ An open-source C# application that encodes visual images into optical disc data 
 
 ## What creators claimed
 
-- Demoed as a tool to burn visible pictures directly onto CDs, DVDs, and Blu-rays using standard burners. ([DfcTA74D4Bs](../reels/DfcTA74D4Bs.md))
+- Demoed as a tool to burn visible pictures directly onto CDs, DVDs, and Blu-rays using standard burners. ([DfcTA74D4Bs](../posts/DfcTA74D4Bs.md))

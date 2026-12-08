@@ -13,5 +13,5 @@ An agentic command-line interface tool for automated coding and project editing.
 
 ## What creators claimed
 
-- The primary platform discussed for vibe coding and hosting plugins. ([DdXLdluKNwi](../reels/DdXLdluKNwi.md))
-- Used to spin up dynamic workflows and sub-agents to research bugs and repo conventions before generating code. ([DeZqqXvASHs](../reels/DeZqqXvASHs.md))
+- The primary platform discussed for vibe coding and hosting plugins. ([DdXLdluKNwi](../posts/DdXLdluKNwi.md))
+- Used to spin up dynamic workflows and sub-agents to research bugs and repo conventions before generating code. ([DeZqqXvASHs](../posts/DeZqqXvASHs.md))

@@ -15,4 +15,4 @@ An AI-powered code editor with support for background and cloud coding agents.
 
 ## What creators claimed
 
-- Used to spin up autonomous cloud coding agents that reproduce bugs, draft patches, and run verifications. ([DeHphfnxfZg](../reels/DeHphfnxfZg.md))
+- Used to spin up autonomous cloud coding agents that reproduce bugs, draft patches, and run verifications. ([DeHphfnxfZg](../posts/DeHphfnxfZg.md))

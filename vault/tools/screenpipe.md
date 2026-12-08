@@ -15,4 +15,4 @@ An open-source desktop tool for 24/7 local screen and audio recording integrated
 
 ## What creators claimed
 
-- Demoed as a local screen capture application that feeds screen and audio activity into local LLMs for querying and summarization. ([DcJehy0zzAE](../reels/DcJehy0zzAE.md))
+- Demoed as a local screen capture application that feeds screen and audio activity into local LLMs for querying and summarization. ([DcJehy0zzAE](../posts/DcJehy0zzAE.md))

@@ -13,5 +13,5 @@ A mobile learning application designed for daily system design practice and inte
 
 ## What creators claimed
 
-- Pitched by the creator as a tool to learn and practice system design concepts every day. ([Ddec1pfRwwc](../reels/Ddec1pfRwwc.md))
-- Mentioned as a platform to study consistent hashing and other system design concepts through interactive practice questions. ([Ddjy_ZEpJJ0](../reels/Ddjy_ZEpJJ0.md))
+- Pitched by the creator as a tool to learn and practice system design concepts every day. ([Ddec1pfRwwc](../posts/Ddec1pfRwwc.md))
+- Mentioned as a platform to study consistent hashing and other system design concepts through interactive practice questions. ([Ddjy_ZEpJJ0](../posts/Ddjy_ZEpJJ0.md))

@@ -13,4 +13,4 @@ An AI routing plugin that connects coding agents to hundreds of alternative free
 
 ## What creators claimed
 
-- Enables near-unlimited coding sessions by auto-switching models when rate limits are exceeded. ([DdXLdluKNwi](../reels/DdXLdluKNwi.md))
+- Enables near-unlimited coding sessions by auto-switching models when rate limits are exceeded. ([DdXLdluKNwi](../posts/DdXLdluKNwi.md))

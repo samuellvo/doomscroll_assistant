@@ -15,4 +15,4 @@ An open-source, comprehensive 20-phase curriculum and repository covering full-s
 
 ## What creators claimed
 
-- Featured as a comprehensive 435-lesson viral open-source guide for learning end-to-end AI engineering and multi-agent development. ([DYvxUUvRv97](../reels/DYvxUUvRv97.md))
+- Featured as a comprehensive 435-lesson viral open-source guide for learning end-to-end AI engineering and multi-agent development. ([DYvxUUvRv97](../posts/DYvxUUvRv97.md))

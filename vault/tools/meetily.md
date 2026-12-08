@@ -15,4 +15,4 @@ A privacy-first AI meeting assistant that processes and stores meeting data comp
 
 ## What creators claimed
 
-- Recommended for privacy-sensitive industries needing automated meeting summaries without third-party cloud data exposure. ([Dd3pfthsmAq](../reels/Dd3pfthsmAq.md))
+- Recommended for privacy-sensitive industries needing automated meeting summaries without third-party cloud data exposure. ([Dd3pfthsmAq](../posts/Dd3pfthsmAq.md))

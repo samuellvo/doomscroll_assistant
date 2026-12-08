@@ -15,4 +15,4 @@ A set of REST APIs allowing external services to interact with Roblox resources 
 
 ## What creators claimed
 
-- Enables Claude to programmatically upload and configure assets within a Roblox game. ([Dd4_kY-StGS](../reels/Dd4_kY-StGS.md))
+- Enables Claude to programmatically upload and configure assets within a Roblox game. ([Dd4_kY-StGS](../posts/Dd4_kY-StGS.md))

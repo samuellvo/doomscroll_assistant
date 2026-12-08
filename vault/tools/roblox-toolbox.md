@@ -15,4 +15,4 @@ Roblox Studio's integrated marketplace for models, audio, meshes, and plugins.
 
 ## What creators claimed
 
-- Mentioned as a convenient built-in resource where all assets function in-engine, though quality varies. ([Derd99tTw_j](../reels/Derd99tTw_j.md))
+- Mentioned as a convenient built-in resource where all assets function in-engine, though quality varies. ([Derd99tTw_j](../posts/Derd99tTw_j.md))

@@ -15,5 +15,5 @@ A lightweight, in-process, serverless relational database engine.
 
 ## What creators claimed
 
-- Employed both as the application's database and as its JSON parser using built-in JSON extraction functions. ([DekgklLJ94l](../reels/DekgklLJ94l.md))
-- Used as the underlying data store for the high-performance Assembly API implementation. ([De0L0-wN7P8](../reels/De0L0-wN7P8.md))
+- Employed both as the application's database and as its JSON parser using built-in JSON extraction functions. ([DekgklLJ94l](../posts/DekgklLJ94l.md))
+- Used as the underlying data store for the high-performance Assembly API implementation. ([De0L0-wN7P8](../posts/De0L0-wN7P8.md))

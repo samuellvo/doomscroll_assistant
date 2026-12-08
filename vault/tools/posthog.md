@@ -15,4 +15,4 @@ An open-source product analytics, error monitoring, and session recording platfo
 
 ## What creators claimed
 
-- Used as the error-capturing service that triggers the automated AI on-call repair bot. ([DeHphfnxfZg](../reels/DeHphfnxfZg.md))
+- Used as the error-capturing service that triggers the automated AI on-call repair bot. ([DeHphfnxfZg](../posts/DeHphfnxfZg.md))

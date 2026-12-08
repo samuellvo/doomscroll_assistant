@@ -15,4 +15,4 @@ A fully managed NoSQL key-value and document database service.
 
 ## What creators claimed
 
-- Used as the persistent data store for the serverless backend. ([DeSfbOYJrMU](../reels/DeSfbOYJrMU.md))
+- Used as the persistent data store for the serverless backend. ([DeSfbOYJrMU](../posts/DeSfbOYJrMU.md))
