@@ -1,10 +1,10 @@
 {
  "schema": 3,
- "generated": "2026-12-15",
+ "generated": "2026-12-19",
  "stats": {
-  "posts": 40,
+  "posts": 41,
   "insights": 105,
-  "tools": 60,
+  "tools": 62,
   "ungrouped": 9
  },
  "topics": [
@@ -2228,6 +2228,22 @@
    ]
   },
   {
+   "id": "materia-ui",
+   "name": "materia-ui",
+   "whatItIs": "An open-source React component library themed after the Final Fantasy VII interface.",
+   "category": "dev-tools/runtimes-and-languages",
+   "link": "@bruceblay/materia-ui",
+   "status": "new",
+   "notes": "",
+   "firstSeen": "2026-12-19",
+   "mentions": [
+    {
+     "post": "DhAI3MWoYw9",
+     "claim": "Featured as a retro FF7-themed React component library with 45 components, sound effects, and customizable window themes."
+    }
+   ]
+  },
+  {
    "id": "matplotlib",
    "name": "matplotlib",
    "whatItIs": "A comprehensive Python data visualization library.",
@@ -2516,6 +2532,22 @@
    ]
   },
   {
+   "id": "shadcn-ui",
+   "name": "shadcn/ui",
+   "whatItIs": "A popular open-source React component collection architecture.",
+   "category": "dev-tools/runtimes-and-languages",
+   "link": "",
+   "status": "new",
+   "notes": "",
+   "firstSeen": "2026-12-19",
+   "mentions": [
+    {
+     "post": "DhAI3MWoYw9",
+     "claim": "Mentioned as the API design style used by materia-ui components."
+    }
+   ]
+  },
+  {
    "id": "skills-matt-pocock",
    "name": "skills (Matt Pocock)",
    "whatItIs": "A repository of agent skills focused on product discovery, requirements clarification, and PRD drafting.",
@@ -2565,6 +2597,27 @@
   }
  ],
  "posts": [
+  {
+   "id": "DhAI3MWoYw9",
+   "url": "https://www.instagram.com/reel/DhAI3MWoYw9/",
+   "author": "Orc Dev",
+   "title": "materia-ui: Final Fantasy VII React Component Library",
+   "summary": "materia-ui is a free, open-source React component library featuring 45 components styled after the classic 1997 Final Fantasy VII PlayStation menus. It includes built-in sound effects, customizable 4-corner window gradient themes, and the signature gloved hand cursor for focus and hover states.",
+   "transcript": "The Final Fantasy VII menu is now a React component library. It's called materia-ui. Completely free and fully open source. You get 45 components with shadcn-style APIs, like buttons, dialogs, menus, tables, and charts, all styled like the 1997 PlayStation menus. The classic Final Fantasy VII menu sound effects are built-in too. The cursor blip, confirm, cancel, and save. You can switch between 6 window color themes or pick your own colors for each corner of the window. And the gloved hand cursor points at whatever you hover or focus, just like in the game. I really love these game-inspired UI libraries. If you have something like this, send it to me, please.",
+   "note": "",
+   "saved": "2026-12-19",
+   "kind": "video",
+   "items": 1,
+   "platform": "instagram",
+   "platformLabel": "Instagram",
+   "label": "Instagram · Reel",
+   "noun": "Instagram reel",
+   "insights": [],
+   "tools": [
+    "materia-ui",
+    "shadcn-ui"
+   ]
+  },
   {
    "id": "DgG3wdrhjiS",
    "url": "https://www.instagram.com/reel/DgG3wdrhjiS/",

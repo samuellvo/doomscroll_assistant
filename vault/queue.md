@@ -2,7 +2,7 @@
 
 # Tool queue
 
-## New (60)
+## New (62)
 
 | Tool | Category | Mentions | What it is |
 |---|---|---|---|
@@ -45,6 +45,7 @@
 | [io_uring](tools/io-uring.md) | `dev-tools/infra` | 1 | A Linux kernel interface for asynchronous I/O operations. |
 | [itch.io](tools/itch-io.md) | `dev-tools/game-dev` | 1 | An open marketplace for indie digital creators and game developers featuring games and game assets. |
 | [Kenney](tools/kenney.md) | `dev-tools/game-dev` | 1 | A game development asset repository offering thousands of public domain 2D, 3D, and audio assets. |
+| [materia-ui](tools/materia-ui.md) | `dev-tools/runtimes-and-languages` | 1 | An open-source React component library themed after the Final Fantasy VII interface. |
 | [matplotlib](tools/matplotlib.md) | `dev-tools/productivity` | 1 | A comprehensive Python data visualization library. |
 | [meetily](tools/meetily.md) | `dev-tools/ai` | 1 | A privacy-first AI meeting assistant that processes and stores meeting data completely on the local machine. |
 | [NeetCode](tools/neetcode.md) | `dev-tools/productivity` | 1 | An interview preparation platform with problem roadmaps and video explanations. |
@@ -63,6 +64,7 @@
 | [Roblox Studio](tools/roblox-studio.md) | `dev-tools/game-dev` | 1 | The development environment for creating Roblox experiences. |
 | [Roblox Toolbox](tools/roblox-toolbox.md) | `dev-tools/game-dev` | 1 | Roblox Studio's integrated marketplace for models, audio, meshes, and plugins. |
 | [Screenpipe](tools/screenpipe.md) | `dev-tools/ai` | 1 | An open-source desktop tool for 24/7 local screen and audio recording integrated with AI workflows. |
+| [shadcn/ui](tools/shadcn-ui.md) | `dev-tools/runtimes-and-languages` | 1 | A popular open-source React component collection architecture. |
 | [skills (Matt Pocock)](tools/skills-matt-pocock.md) | `dev-tools/ai` | 1 | A repository of agent skills focused on product discovery, requirements clarification, and PRD drafting. |
 | [Strix](tools/strix.md) | `dev-tools/ai` | 1 | An open-source AI penetration testing agent that identifies and fixes application security vulnerabilities. |
 | [uv](tools/uv.md) | `dev-tools/runtimes-and-languages` | 1 | A fast Python package and project manager written in Rust. |
